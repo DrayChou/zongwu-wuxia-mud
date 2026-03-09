@@ -1,0 +1,483 @@
+{
+  "version": "2.0",
+  "description": "综武世界地图配置 - 根据小说原文校正",
+  "notes": "方位标准：左西右东，上北下南。大明在最东边，大隋在最西边，中间隔着昆仑山、天山、百断山三座山脉。蒙元在北方横贯东西。",
+  "countries": [
+    {
+      "id": "dasui",
+      "name": "大隋",
+      "description": "最西边的国家，被百断山脉与大宋隔开。魔门两派六道、慈航静斋所在地。",
+      "capital": "长安",
+      "color": "#8B4513",
+      "location": { "x": 20, "y": 120, "width": 80, "height": 100 },
+      "relationships": {
+        "dasong": 30,
+        "mengyuan": 0,
+        "dalia": 0
+      }
+    },
+    {
+      "id": "dasong",
+      "name": "大宋",
+      "description": "位于百断山脉以东，天山山脉以西。少林、丐帮威震天下。",
+      "capital": "汴京",
+      "color": "#4444FF",
+      "location": { "x": 120, "y": 100, "width": 80, "height": 120 },
+      "relationships": {
+        "dasui": 30,
+        "daming": 50,
+        "dajin": 40,
+        "mengyuan": -60
+      }
+    },
+    {
+      "id": "dajin",
+      "name": "大金",
+      "description": "位于西北方，西夏之北，可通过天山与大宋接壤。",
+      "capital": "会宁",
+      "color": "#FFD700",
+      "location": { "x": 140, "y": 40, "width": 60, "height": 50 },
+      "relationships": {
+        "dasong": 40,
+        "xixia": 30,
+        "mengyuan": 20
+      }
+    },
+    {
+      "id": "xixia",
+      "name": "西夏",
+      "description": "位于中部，被天山山脉和昆仑山脉包围。西夏一品堂、灵鹫宫所在地。",
+      "capital": "兴庆",
+      "color": "#9932CC",
+      "location": { "x": 220, "y": 80, "width": 60, "height": 80 },
+      "relationships": {
+        "tufan": 50,
+        "dajin": 30,
+        "dali": 40
+      }
+    },
+    {
+      "id": "tufan",
+      "name": "吐蕃",
+      "description": "位于中部，昆仑山脉以西，天山山脉以东。高原佛国，密宗武学独步天下。",
+      "capital": "逻些",
+      "color": "#FFAA00",
+      "location": { "x": 220, "y": 180, "width": 60, "height": 80 },
+      "relationships": {
+        "xixia": 50,
+        "dali": 60,
+        "dasong": 20
+      }
+    },
+    {
+      "id": "dali",
+      "name": "大理",
+      "description": "位于吐蕃之南，天山山脉以东。段氏皇族，一阳指、六脉神剑发源地。",
+      "capital": "大理城",
+      "color": "#32CD32",
+      "location": { "x": 300, "y": 200, "width": 50, "height": 60 },
+      "relationships": {
+        "tufan": 60,
+        "xixia": 40,
+        "daming": 50
+      }
+    },
+    {
+      "id": "daming",
+      "name": "大明",
+      "description": "最东边的国家，东临大海。武林势力错综复杂，武当、少林、日月神教等云集。",
+      "capital": "京城",
+      "color": "#FF4444",
+      "location": { "x": 380, "y": 120, "width": 80, "height": 100 },
+      "relationships": {
+        "dasong": 50,
+        "dali": 50,
+        "mengyuan": -50,
+        "dalia": -20
+      }
+    },
+    {
+      "id": "mengyuan",
+      "name": "蒙元",
+      "description": "独居北方，疆域辽阔横贯东西，几乎与所有国家接壤。草原帝国，密宗金刚宗所在地。",
+      "capital": "大都",
+      "color": "#AA44FF",
+      "location": { "x": 100, "y": 0, "width": 300, "height": 30 },
+      "relationships": {
+        "daming": -50,
+        "dasong": -60,
+        "dalia": 40,
+        "dasui": 0
+      }
+    },
+    {
+      "id": "dalia",
+      "name": "大辽",
+      "description": "位于东北方（大明/大宋的东北），萧峰故里。草原游牧民族。",
+      "capital": "上京",
+      "color": "#44FF44",
+      "location": { "x": 380, "y": 30, "width": 60, "height": 40 },
+      "relationships": {
+        "mengyuan": 40,
+        "daming": -20,
+        "dasong": -30
+      }
+    }
+  ],
+  "mountains": [
+    {
+      "id": "baiduan",
+      "name": "百断山脉",
+      "description": "分隔大隋与大宋的天然屏障，比天山和昆仑山更加险恶高耸",
+      "location": { "x": 100, "y": 90, "width": 20, "height": 140 },
+      "type": "barrier",
+      "connects": ["dasui", "dasong"]
+    },
+    {
+      "id": "tianshan",
+      "name": "天山山脉",
+      "description": "南北走向，绵延数百里，几乎将吐蕃和西夏的最西侧全部覆盖。分隔西部国家与大宋/大金",
+      "location": { "x": 200, "y": 40, "width": 20, "height": 200 },
+      "type": "barrier",
+      "connects": ["dasong", "xixia", "tufan"]
+    },
+    {
+      "id": "kunlun",
+      "name": "昆仑山脉",
+      "description": "分隔大明与吐蕃/西夏/大理。明教光明顶、昆仑派所在地",
+      "location": { "x": 360, "y": 100, "width": 20, "height": 160 },
+      "type": "barrier",
+      "connects": ["daming", "tufan", "xixia", "dali"]
+    }
+  ],
+  "locations": [
+    {
+      "id": "qixiazhen",
+      "name": "七侠镇",
+      "pinyin": "qixia",
+      "description": "边陲小镇，同福客栈所在地。隶属于广阳府平谷县，是大明境内武林人士歇脚的好去处。",
+      "location_type": "town",
+      "country": "daming",
+      "x": 400,
+      "y": 150,
+      "danger_level": 1,
+      "connections": {
+        "jingcheng": 300,
+        "wudangshan": 600,
+        "shaolin_dasong": 650
+      },
+      "npcs": ["zhouxing", "tangjiu", "bailing"]
+    },
+    {
+      "id": "jingcheng",
+      "name": "京城",
+      "pinyin": "capital",
+      "description": "大明天子脚下，繁华热闹，也是东厂和护龙山庄的势力范围。",
+      "location_type": "city",
+      "country": "daming",
+      "x": 420,
+      "y": 130,
+      "danger_level": 3,
+      "connections": {
+        "qixiazhen": 300,
+        "hulongshanzhuang": 100,
+        "dongchang": 50
+      },
+      "npcs": ["caozhengchun", "zhuwushi"]
+    },
+    {
+      "id": "hulongshanzhuang",
+      "name": "护龙山庄",
+      "pinyin": "hulong",
+      "description": "铁胆神侯朱无视的地盘，四大密探训练之地。",
+      "location_type": "sect",
+      "country": "daming",
+      "x": 410,
+      "y": 110,
+      "danger_level": 4,
+      "connections": {
+        "jingcheng": 100
+      },
+      "npcs": ["zhuwushi", "duantianya", "guihaiyidao"]
+    },
+    {
+      "id": "dongchang",
+      "name": "东厂",
+      "pinyin": "east",
+      "description": "曹正淳的地盘，让人闻风丧胆。",
+      "location_type": "building",
+      "country": "daming",
+      "x": 430,
+      "y": 120,
+      "danger_level": 5,
+      "connections": {
+        "jingcheng": 50
+      },
+      "npcs": ["caozhengchun"]
+    },
+    {
+      "id": "heimuya",
+      "name": "黑木崖",
+      "pinyin": "heimu",
+      "description": "日月神教总坛，东方不败的居所。此处险峻异常，易守难攻。",
+      "location_type": "mountain",
+      "country": "daming",
+      "x": 390,
+      "y": 170,
+      "danger_level": 8,
+      "connections": {
+        "qixiazhen": 400,
+        "shaolin_dasong": 550
+      },
+      "npcs": ["dongfangbubai", "renwoxing"]
+    },
+    {
+      "id": "wudangshan",
+      "name": "武当山",
+      "pinyin": "wudang",
+      "description": "道教圣地，张三丰真人开创武当派。太极拳剑名扬天下。",
+      "location_type": "sect",
+      "country": "dasong",
+      "x": 160,
+      "y": 140,
+      "danger_level": 2,
+      "connections": {
+        "shaolin_dasong": 150,
+        "bianjing": 250,
+        "qixiazhen": 600
+      },
+      "npcs": ["zhangsanfeng"]
+    },
+    {
+      "id": "shaolin_dasong",
+      "name": "大宋少林寺",
+      "pinyin": "shaolin",
+      "description": "武林泰山北斗，七十二绝技威震江湖。扫地僧隐居于此。",
+      "location_type": "sect",
+      "country": "dasong",
+      "x": 140,
+      "y": 170,
+      "danger_level": 2,
+      "connections": {
+        "wudangshan": 150,
+        "songshan": 100,
+        "bianjing": 200
+      },
+      "npcs": ["saodiseng"]
+    },
+    {
+      "id": "songshan",
+      "name": "嵩山派",
+      "pinyin": "song",
+      "description": "五岳剑派盟主所在地，左冷禅的地盘。",
+      "location_type": "sect",
+      "country": "dasong",
+      "x": 150,
+      "y": 160,
+      "danger_level": 4,
+      "connections": {
+        "shaolin_dasong": 100,
+        "bianjing": 200
+      },
+      "npcs": ["zuolengchan"]
+    },
+    {
+      "id": "bianjing",
+      "name": "汴京",
+      "pinyin": "kaifeng",
+      "description": "大宋都城，繁华富庶。",
+      "location_type": "city",
+      "country": "dasong",
+      "x": 170,
+      "y": 150,
+      "danger_level": 2,
+      "connections": {
+        "wudangshan": 250,
+        "songshan": 200,
+        "leigushan": 300
+      },
+      "npcs": []
+    },
+    {
+      "id": "leigushan",
+      "name": "擂鼓山",
+      "pinyin": "leigu",
+      "description": "珍珑棋局所在地，无崖子隐居之所。",
+      "location_type": "mountain",
+      "country": "dasong",
+      "x": 200,
+      "y": 130,
+      "danger_level": 3,
+      "connections": {
+        "bianjing": 300,
+        "lingjiugong": 400
+      },
+      "npcs": ["wuyazi"]
+    },
+    {
+      "id": "lingjiugong",
+      "name": "天山缥缈峰",
+      "pinyin": "lingjiu",
+      "description": "灵鹫宫所在地，天山童姥的势力范围。位于天山山脉深处。",
+      "location_type": "sect",
+      "country": "xixia",
+      "x": 240,
+      "y": 100,
+      "danger_level": 6,
+      "connections": {
+        "leigushan": 400,
+        "dad": 500
+      },
+      "npcs": ["tonglao", "xuzhu"]
+    },
+    {
+      "id": "shangjing",
+      "name": "上京",
+      "pinyin": "shangjing",
+      "description": "大辽都城，萧峰的故乡。位于大明东北方向。",
+      "location_type": "city",
+      "country": "dalia",
+      "x": 400,
+      "y": 45,
+      "danger_level": 3,
+      "connections": {
+        "dad": 400
+      },
+      "npcs": ["xiaofeng"]
+    },
+    {
+      "id": "dad",
+      "name": "大都",
+      "pinyin": "dadu",
+      "description": "蒙元都城，繁华与荒凉并存。",
+      "location_type": "city",
+      "country": "mengyuan",
+      "x": 250,
+      "y": 15,
+      "danger_level": 4,
+      "connections": {
+        "lingjiugong": 500,
+        "shangjing": 400,
+        "chang_an": 600
+      },
+      "npcs": ["jinlunfawang"]
+    },
+    {
+      "id": "chang_an",
+      "name": "长安",
+      "pinyin": "changan",
+      "description": "大隋都城，杨公宝库所在地。魔门两派六道活跃之地。",
+      "location_type": "city",
+      "country": "dasui",
+      "x": 60,
+      "y": 140,
+      "danger_level": 4,
+      "connections": {
+        "dad": 600,
+        "bianjing": 800
+      },
+      "npcs": ["zhuyan", "wanwan"]
+    },
+    {
+      "id": "luoxie",
+      "name": "逻些",
+      "pinyin": "luoxie",
+      "description": "吐蕃都城，高原圣城，大昭寺所在地。鸠摩智所在。",
+      "location_type": "city",
+      "country": "tufan",
+      "x": 250,
+      "y": 220,
+      "danger_level": 3,
+      "connections": {
+        "dali_city": 300
+      },
+      "npcs": ["jiumozhi"]
+    },
+    {
+      "id": "dali_city",
+      "name": "大理城",
+      "pinyin": "dali",
+      "description": "大理国都城，段氏皇族所在地。",
+      "location_type": "city",
+      "country": "dali",
+      "x": 325,
+      "y": 230,
+      "danger_level": 2,
+      "connections": {
+        "luoxie": 300,
+        "tianlongsi": 50
+      },
+      "npcs": ["duanyu", "duanzhengchun"]
+    },
+    {
+      "id": "tianlongsi",
+      "name": "天龙寺",
+      "pinyin": "tianlong",
+      "description": "大理皇室寺庙，六脉神剑、一阳指发源地。",
+      "location_type": "sect",
+      "country": "dali",
+      "x": 320,
+      "y": 220,
+      "danger_level": 3,
+      "connections": {
+        "dali_city": 50
+      },
+      "npcs": ["bengseng"]
+    },
+    {
+      "id": "guangmingding",
+      "name": "光明顶",
+      "pinyin": "mingjiao",
+      "description": "明教总坛，位于昆仑山脉。",
+      "location_type": "mountain",
+      "country": "daming",
+      "x": 370,
+      "y": 160,
+      "danger_level": 7,
+      "connections": {
+        "kunlunpai": 100,
+        "qixiazhen": 300
+      },
+      "npcs": ["zhangwuji"]
+    },
+    {
+      "id": "kunlunpai",
+      "name": "昆仑派",
+      "pinyin": "kunlun",
+      "description": "昆仑派所在地，位于昆仑山脉。",
+      "location_type": "sect",
+      "country": "daming",
+      "x": 365,
+      "y": 150,
+      "danger_level": 4,
+      "connections": {
+        "guangmingding": 100,
+        "qixiazhen": 250
+      },
+      "npcs": []
+    }
+  ],
+  "travel_routes": [
+    {
+      "from": "daming",
+      "to": "dasong",
+      "via": ["kunlun", "tianshan"],
+      "duration_days": 60,
+      "description": "从大明前往大宋，要接连翻越昆仑山脉和天山山脉两座山脉，动辄耗时两三个月"
+    },
+    {
+      "from": "dasong",
+      "to": "dasui",
+      "via": ["baiduan"],
+      "duration_days": 90,
+      "description": "从大宋前往大隋，要穿过比天山和昆仑山更加险恶高耸的百断山脉，耗时至少三四个月"
+    },
+    {
+      "from": "daming",
+      "to": "dasui",
+      "via": ["mengyuan"],
+      "duration_days": 75,
+      "description": "北上入蒙元境内，骑马一路奔驰，不出三个月，便能够抵达大隋境内。这是最快的法子，可绕过天山、昆仑山以及百断山脉"
+    }
+  ]
+}

@@ -1,0 +1,86 @@
+{
+  "version": "1.0",
+  "description": "随机事件配置",
+  "event_categories": {
+    "lucky": "幸运事件",
+    "unlucky": "不幸事件",
+    "encounter": "遭遇事件",
+    "discovery": "发现事件",
+    "weather": "天气事件"
+  },
+  "events": [
+    {
+      "id": "found_money",
+      "name": "意外之财",
+      "category": "lucky",
+      "description": "你在路边发现了一些散落的银两",
+      "probability": 0.05,
+      "effect": {"money": "random(10, 100)"}
+    },
+    {
+      "id": "injured",
+      "name": "意外受伤",
+      "category": "unlucky",
+      "description": "你不小心扭伤了脚，气血减少",
+      "probability": 0.03,
+      "effect": {"hp": -20}
+    },
+    {
+      "id": "wandering_merchant",
+      "name": "流浪商人",
+      "category": "encounter",
+      "description": "一位行脚商人路过此地，似乎有些稀有物品",
+      "probability": 0.08,
+      "spawn_shop": "secret_shop",
+      "duration_minutes": 10
+    },
+    {
+      "id": "ancient_ruin",
+      "name": "古老遗迹",
+      "category": "discovery",
+      "description": "你发现了一处被遗忘的遗迹，里面可能有宝物",
+      "probability": 0.02,
+      "requires_level": 20,
+      "effect": {"exp": 500, "item_chance": 0.3}
+    },
+    {
+      "id": "storm",
+      "name": "暴风雨",
+      "category": "weather",
+      "description": "天空突然乌云密布，暴风雨即将来临",
+      "probability": 0.1,
+      "effect": {"movement_speed": -0.5, "visibility": -0.3},
+      "duration_minutes": 15
+    },
+    {
+      "id": "injured_traveler",
+      "name": "受伤的旅人",
+      "category": "encounter",
+      "description": "你发现一位受伤的路人，看起来需要帮助",
+      "probability": 0.06,
+      "choices": [
+        {
+          "text": "救助",
+          "effect": {"karma": 10, "exp": 50}
+        },
+        {
+          "text": "无视",
+          "effect": {"karma": -5}
+        },
+        {
+          "text": "搜刮",
+          "effect": {"karma": -20, "money": 30}
+        }
+      ]
+    },
+    {
+      "id": "mysterious_stranger",
+      "name": "神秘人",
+      "category": "encounter",
+      "description": "一位蒙面人出现在你面前，似乎想说什么",
+      "probability": 0.04,
+      "requires_level": 15,
+      "effect": {"quest_trigger": "mystery_quest"}
+    }
+  ]
+}

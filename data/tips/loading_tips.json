@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "description": "游戏加载提示语",
+  "tips": [
+    {
+      "id": "tip_001",
+      "category": "combat",
+      "content": "战斗中注意观察敌人的状态，有些敌人会在生命值低时狂暴。",
+      "weight": 10
+    },
+    {
+      "id": "tip_002",
+      "category": "combat",
+      "content": "内功是施展武功的基础，内力耗尽将无法使用高级武功。",
+      "weight": 10
+    },
+    {
+      "id": "tip_003",
+      "category": "social",
+      "content": "与NPC建立良好的关系可以解锁特殊任务和武功。",
+      "weight": 10
+    },
+    {
+      "id": "tip_004",
+      "category": "social",
+      "content": "送礼是提升关系的好方法，不同NPC喜欢不同的礼物。",
+      "weight": 10
+    },
+    {
+      "id": "tip_005",
+      "category": "exploration",
+      "content": "有些地方只在特定时间出现，比如子时才能看到幽灵。",
+      "weight": 8
+    },
+    {
+      "id": "tip_006",
+      "category": "exploration",
+      "content": "地图上有隐藏的宝藏，需要仔细观察环境线索。",
+      "weight": 8
+    },
+    {
+      "id": "tip_007",
+      "category": "progression",
+      "content": "加入门派可以学习独特的武功，但也会受到门规约束。",
+      "weight": 10
+    },
+    {
+      "id": "tip_008",
+      "category": "progression",
+      "content": "日常任务是稳定的经验来源，不要错过。",
+      "weight": 10
+    },
+    {
+      "id": "tip_009",
+      "category": "crafting",
+      "content": "收集的材料可以在铁匠铺或医馆制作装备和丹药。",
+      "weight": 8
+    },
+    {
+      "id": "tip_010",
+      "category": "economy",
+      "content": "低买高卖是经商之道，不同地区的物价有所不同。",
+      "weight": 8
+    },
+    {
+      "id": "tip_011",
+      "category": "combat",
+      "content": "逃跑并不丢人，留得青山在，不怕没柴烧。",
+      "weight": 5
+    },
+    {
+      "id": "tip_012",
+      "category": "lore",
+      "content": "武林至尊，宝刀屠龙，号令天下，莫敢不从。倚天不出，谁与争锋。",
+      "weight": 3
+    },
+    {
+      "id": "tip_013",
+      "category": "lore",
+      "content": "江湖不是打打杀杀，江湖是人情世故。",
+      "weight": 5
+    },
+    {
+      "id": "tip_014",
+      "category": "system",
+      "content": "按F5可以快速存档，F6可以快速读档。",
+      "weight": 10
+    },
+    {
+      "id": "tip_015",
+      "category": "system",
+      "content": "使用'save'命令可以手动存档，'load'命令可以读档。",
+      "weight": 10
+    }
+  ]
+}

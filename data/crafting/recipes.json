@@ -1,0 +1,139 @@
+{
+  "version": "1.0",
+  "description": "合成/制造配方配置",
+  "recipe_types": {
+    "smithing": "锻造",
+    "alchemy": "炼药",
+    "cooking": "烹饪",
+    "tailoring": "裁缝",
+    "enchanting": "附魔"
+  },
+  "recipes": [
+    {
+      "id": "iron_sword",
+      "name": "铁剑锻造",
+      "type": "smithing",
+      "description": "用铁矿石打造一把铁剑",
+      "required_level": 1,
+      "materials": [
+        {"item_id": "iron_ore", "amount": 3}
+      ],
+      "tools": ["hammer", "furnace"],
+      "output": {
+        "item_id": "jian",
+        "amount": 1,
+        "quality_bonus": 0
+      },
+      "exp_reward": 10,
+      "success_rate": 0.9,
+      "time_seconds": 5
+    },
+    {
+      "id": "health_potion_small",
+      "name": "炼制小还丹",
+      "type": "alchemy",
+      "description": "用普通药材炼制恢复气血的丹药",
+      "required_level": 1,
+      "materials": [
+        {"item_id": "herb_ginseng", "amount": 1},
+        {"item_id": "wolf_fang", "amount": 1}
+      ],
+      "tools": ["alchemy_furnace"],
+      "output": {
+        "item_id": "health_potion_small",
+        "amount": 2
+      },
+      "exp_reward": 15,
+      "success_rate": 0.85,
+      "time_seconds": 3
+    },
+    {
+      "id": "health_potion_medium",
+      "name": "炼制大还丹",
+      "type": "alchemy",
+      "description": "用珍贵药材炼制强效恢复丹药",
+      "required_level": 10,
+      "materials": [
+        {"item_id": "herb_ginseng", "amount": 3},
+        {"item_id": "tiger_bone", "amount": 1},
+        {"item_id": "snake_gall", "amount": 1}
+      ],
+      "tools": ["alchemy_furnace"],
+      "output": {
+        "item_id": "health_potion_medium",
+        "amount": 1
+      },
+      "exp_reward": 50,
+      "success_rate": 0.75,
+      "time_seconds": 10
+    },
+    {
+      "id": "leather_armor",
+      "name": "皮甲制作",
+      "type": "tailoring",
+      "description": "用兽皮缝制皮甲",
+      "required_level": 5,
+      "materials": [
+        {"item_id": "wolf_pelt", "amount": 2},
+        {"item_id": "snake_skin", "amount": 2}
+      ],
+      "tools": ["needle", "thread"],
+      "output": {
+        "item_id": "leather_armor",
+        "amount": 1
+      },
+      "exp_reward": 25,
+      "success_rate": 0.8,
+      "time_seconds": 8
+    },
+    {
+      "id": "roasted_meat",
+      "name": "烤肉",
+      "type": "cooking",
+      "description": "将生肉烤熟，恢复更多气血",
+      "required_level": 1,
+      "materials": [
+        {"item_id": "meat", "amount": 1}
+      ],
+      "tools": ["fire"],
+      "output": {
+        "item_id": "roasted_meat",
+        "amount": 1,
+        "custom_item": {
+          "name": "烤肉",
+          "type": "consumable",
+          "effects": {"heal_hp": 30},
+          "description": "香喷喷的烤肉"
+        }
+      },
+      "exp_reward": 5,
+      "success_rate": 0.95,
+      "time_seconds": 2
+    },
+    {
+      "id": "enhanced_iron_sword",
+      "name": "精铁剑强化",
+      "type": "enchanting",
+      "description": "用特殊材料强化铁剑",
+      "required_level": 15,
+      "materials": [
+        {"item_id": "jian", "amount": 1},
+        {"item_id": "wolf_fang", "amount": 3},
+        {"item_id": "iron_ore", "amount": 5}
+      ],
+      "tools": ["enchanting_table"],
+      "output": {
+        "item_id": "qingfengjian",
+        "amount": 1,
+        "quality_bonus": 1
+      },
+      "exp_reward": 100,
+      "success_rate": 0.6,
+      "time_seconds": 15,
+      "failure_result": {
+        "destroy_materials": true,
+        "destroy_tool": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "category": "wealth",
+  "updated_at": 1771700863.7875211,
+  "entries": [
+    {
+      "player_name": "测试侠",
+      "value": 117,
+      "extra_data": {
+        "sect": ""
+      },
+      "updated_at": 1771680328.5916958
+    },
+    {
+      "player_name": "周大",
+      "value": 100,
+      "extra_data": {
+        "sect": ""
+      },
+      "updated_at": 1771700863.787519
+    }
+  ]
+}

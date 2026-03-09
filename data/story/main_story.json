@@ -1,0 +1,187 @@
+{
+  "version": "1.0",
+  "description": "主线剧情配置",
+  "chapters": [
+    {
+      "id": "chapter_1",
+      "title": "初入江湖",
+      "description": "你从家乡出发，来到七侠镇，开始了江湖生涯。",
+      "requirements": {
+        "level": 1
+      },
+      "scenes": [
+        {
+          "id": "scene_1_1",
+          "title": "缘起",
+          "content": "你原本是一个普通的乡村少年，直到那天遇到了改变你一生的人...",
+          "choices": [
+            {
+              "text": "听前辈讲述江湖故事",
+              "next_scene": "scene_1_2",
+              "effects": {"exp": 50}
+            }
+          ]
+        },
+        {
+          "id": "scene_1_2",
+          "title": "七侠镇",
+          "content": "你来到了七侠镇，这里虽然是个小镇，却聚集着各路江湖人士。",
+          "auto_trigger": "enter_location:qixiazhen",
+          "dialogue": {
+            "npc": "zhouxing",
+            "text": "年轻人，看你印堂发亮，是个练武的好材料。可愿意跟我学几手医术？"
+          },
+          "choices": [
+            {
+              "text": "愿意学习",
+              "next_scene": "scene_1_3",
+              "effects": {"quest_start": "wine_for_secret"}
+            },
+            {
+              "text": "暂时不想",
+              "next_scene": "scene_1_4"
+            }
+          ]
+        },
+        {
+          "id": "scene_1_3",
+          "title": "拜师学艺",
+          "content": "周神医看你态度诚恳，决定传授你医术。",
+          "requirements": {
+            "quest_completed": "wine_for_secret"
+          },
+          "rewards": {
+            "skill": "医术",
+            "skill_level": 10,
+            "relationship": {"zhouxing": 30}
+          },
+          "next_chapter": "chapter_2"
+        }
+      ]
+    },
+    {
+      "id": "chapter_2",
+      "title": "武林入门",
+      "description": "你在江湖上小有名气，各大门派开始注意到你。",
+      "requirements": {
+        "level": 10,
+        "chapter_completed": "chapter_1"
+      },
+      "scenes": [
+        {
+          "id": "scene_2_1",
+          "title": "门派抉择",
+          "content": "现在你已具备加入门派的资格，需要选择一个门派拜师。",
+          "choices": [
+            {
+              "text": "前往武当山",
+              "condition": {"reputation": {"good": 50}},
+              "next_scene": "scene_2_wudang"
+            },
+            {
+              "text": "前往少林寺",
+              "condition": {"gender": "male", "reputation": {"good": 100}},
+              "next_scene": "scene_2_shaolin"
+            },
+            {
+              "text": "寻找丐帮",
+              "condition": {"completed_quest": "beggar_intro"},
+              "next_scene": "scene_2_gaibang"
+            }
+          ]
+        },
+        {
+          "id": "scene_2_wudang",
+          "title": "武当考验",
+          "content": "张三丰看着你，眼中闪过一丝赞赏。",
+          "dialogue": {
+            "npc": "zhangsanfeng",
+            "text": "小友，我观你骨骼清奇，可愿入我武当门下？"
+          },
+          "choices": [
+            {
+              "text": "愿意拜师",
+              "effects": {"join_sect": "wudang", "learn_skill": "太极拳"},
+              "next_chapter": "chapter_3"
+            },
+            {
+              "text": "再考虑考虑",
+              "next_scene": "scene_2_1"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter_3",
+      "title": "江湖风云",
+      "description": "你已在江湖上崭露头角，各方势力都在关注你。",
+      "requirements": {
+        "level": 30,
+        "chapter_completed": "chapter_2"
+      },
+      "scenes": [
+        {
+          "id": "scene_3_1",
+          "title": "正邪抉择",
+          "content": "随着你的实力增长，正邪两道都在拉拢你。",
+          "dialogue": {
+            "npc": "system",
+            "text": "你要选择站在正义一方，还是投身魔教？"
+          },
+          "choices": [
+            {
+              "text": "坚守正义",
+              "effects": {"alignment": "good", "reputation": {"wudang": 50, "shaolin": 50}},
+              "next_chapter": "chapter_4_good"
+            },
+            {
+              "text": "投身魔教",
+              "effects": {"alignment": "evil", "join_sect": "riyueshengjiao"},
+              "next_chapter": "chapter_4_evil"
+            },
+            {
+              "text": "保持中立",
+              "effects": {"alignment": "neutral"},
+              "next_chapter": "chapter_4_neutral"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "chapter_4_good",
+      "title": "正道栋梁",
+      "description": "你成为了正道的代表人物，与魔教展开最终对决。",
+      "requirements": {
+        "level": 60,
+        "alignment": "good"
+      },
+      "final_boss": {
+        "name": "东方不败",
+        "location": "heimuya",
+        "rewards": {
+          "title": "武林盟主",
+          "item": "yitianjian"
+        }
+      }
+    },
+    {
+      "id": "chapter_4_evil",
+      "title": "魔道至尊",
+      "description": "你统一了魔教，成为了江湖上人人畏惧的存在。",
+      "requirements": {
+        "level": 60,
+        "alignment": "evil"
+      },
+      "final_boss": {
+        "name": "张三丰",
+        "location": "wudangshan",
+        "rewards": {
+          "title": "魔教教主",
+          "item": "tulongdao"
+        }
+      }
+    }
+  ]
+}

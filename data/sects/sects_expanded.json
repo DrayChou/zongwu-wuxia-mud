@@ -1,0 +1,452 @@
+{
+  "version": "2.0",
+  "description": "综武世界完整门派配置 - 包含金庸、古龙等武侠世界",
+  "authors": ["金庸", "古龙", "梁羽生", "温瑞安"],
+  "sects": [
+    {
+      "id": "wudang",
+      "name": "武当派",
+      "description": "道教圣地，以太极拳剑闻名天下。讲究以柔克刚，后发制人。张三丰真人所创，与少林并称武林泰山北斗。",
+      "founder": "张三丰",
+      "location": "wudangshan",
+      "alignment": "正义",
+      "specialties": ["内功", "剑法", "拳掌"],
+      "entry_requirements": {
+        "min_level": 10,
+        "max_evil": 50,
+        "reputation_required": 0,
+        "gender": "any"
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["基础内功", "武当剑法"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["太极拳", "梯云纵"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["太极剑", "纯阳无极功"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["真武七截阵", "太极神功"]},
+        {"level": 5, "title": "长老", "benefits": ["管理权限", "收徒资格"]},
+        {"level": 6, "title": "掌门", "benefits": ["全派管理权", "武当紫霄功"]}
+      ],
+      "skills": ["太极拳", "太极剑", "纯阳无极功", "梯云纵", "武当剑法", "真武七截阵", "绕指柔剑", "神门十三剑"],
+      "daily_tasks": ["打坐", "练剑", "扫地", "诵经"],
+      "forbidden_actions": ["滥杀无辜", "欺师灭祖", "勾结魔教"],
+      "rewards": {
+        "daily_contribution": 10,
+        "task_exp_multiplier": 1.2,
+        "defense_bonus": 0.1
+      }
+    },
+    {
+      "id": "shaolin",
+      "name": "少林寺",
+      "description": "武林泰山北斗，七十二绝技威震江湖。达摩祖师所创，千年古刹，武学正宗。",
+      "founder": "达摩祖师",
+      "location": "shaolin",
+      "alignment": "正义",
+      "specialties": ["拳掌", "棍法", "内功"],
+      "entry_requirements": {
+        "min_level": 15,
+        "must_be_male": true,
+        "reputation_required": 100
+      },
+      "ranks": [
+        {"level": 1, "title": "沙弥", "benefits": ["罗汉拳", "基础棍法"]},
+        {"level": 2, "title": "武僧", "benefits": ["韦陀杖法", "金钟罩"]},
+        {"level": 3, "title": "达摩院弟子", "benefits": ["般若掌", "一指禅"]},
+        {"level": 4, "title": "罗汉堂首座", "benefits": ["易筋经", "洗髓经"]},
+        {"level": 5, "title": "方丈", "benefits": ["全寺管理权", "七十二绝技"]}
+      ],
+      "skills": ["罗汉拳", "韦陀杖法", "般若掌", "一指禅", "易筋经", "金钟罩", "大慈大悲掌", "金刚不坏体", "袈裟伏魔功"],
+      "daily_tasks": ["诵经", "打坐", "挑水", "练功"],
+      "forbidden_actions": ["饮酒", "吃肉", "近女色", "杀生"],
+      "rewards": {
+        "daily_contribution": 15,
+        "defense_bonus": 0.15,
+        "hp_bonus": 0.1
+      }
+    },
+    {
+      "id": "emei",
+      "name": "峨眉派",
+      "description": "郭襄女侠所创，地处四川峨眉山。门下多为女弟子，武功以剑法和轻功见长，与少林、武当并称武林三大正派。",
+      "founder": "郭襄",
+      "location": "emeishan",
+      "alignment": "正义",
+      "specialties": ["剑法", "轻功", "掌法"],
+      "entry_requirements": {
+        "min_level": 10,
+        "max_evil": 60,
+        "reputation_required": 50
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["峨眉剑法", "峨眉心法"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["回风拂柳剑", "飘雪穿云掌"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["金顶绵掌", "峨眉九阳功"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["灭绝剑法", "佛光普照"]},
+        {"level": 5, "title": "掌门", "benefits": ["全派管理权", "倚天剑诀"]}
+      ],
+      "skills": ["峨眉剑法", "回风拂柳剑", "金顶绵掌", "飘雪穿云掌", "峨眉九阳功", "灭绝剑法", "佛光普照"],
+      "daily_tasks": ["练剑", "打坐", "采药"],
+      "forbidden_actions": ["滥杀无辜", "勾结魔教"],
+      "rewards": {
+        "daily_contribution": 10,
+        "speed_bonus": 0.1,
+        "female_bonus": true
+      }
+    },
+    {
+      "id": "huashan",
+      "name": "华山派",
+      "description": "五岳剑派之一，以剑法著称。分为气宗和剑宗两派，气宗重内功，剑宗重剑招。",
+      "founder": "华山真人",
+      "location": "huashan",
+      "alignment": "正义",
+      "specialties": ["剑法", "内功"],
+      "entry_requirements": {
+        "min_level": 10,
+        "reputation_required": 50
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["华山剑法", "华山心法"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["太岳三青峰", "紫霞神功"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["夺命连环三仙剑", "华山混元功"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["独孤九剑", "紫霞神功大成"]},
+        {"level": 5, "title": "掌门", "benefits": ["全派管理权", "五岳盟主资格"]}
+      ],
+      "skills": ["华山剑法", "太岳三青峰", "夺命连环三仙剑", "紫霞神功", "华山混元功", "独孤九剑"],
+      "daily_tasks": ["练剑", "打坐", "论剑"],
+      "forbidden_actions": ["欺师灭祖", "勾结魔教"],
+      "rewards": {
+        "daily_contribution": 10,
+        "crit_chance": 0.05
+      }
+    },
+    {
+      "id": "gaibang",
+      "name": "丐帮",
+      "description": "天下第一大帮，弟子遍布江湖。以降龙十八掌和打狗棒法闻名，帮规严明，行侠仗义。",
+      "founder": "未知",
+      "location": "shangjing",
+      "alignment": "中立",
+      "specialties": ["拳掌", "棍法", "轻功"],
+      "entry_requirements": {
+        "min_level": 10,
+        "special_requirement": "完成乞丐任务线"
+      },
+      "ranks": [
+        {"level": 1, "title": "一袋弟子", "benefits": ["丐帮心法"]},
+        {"level": 2, "title": "三袋弟子", "benefits": ["打狗棒法基础"]},
+        {"level": 3, "title": "五袋弟子", "benefits": ["降龙十八掌第一式"]},
+        {"level": 4, "title": "九袋长老", "benefits": ["完整降龙十八掌"]},
+        {"level": 5, "title": "帮主", "benefits": ["打狗棒", "帮主权限", "完整打狗棒法"]}
+      ],
+      "skills": ["降龙十八掌", "打狗棒法", "丐帮心法", "逍遥游", "混天功"],
+      "daily_tasks": ["乞讨", "收集情报", "打架", "行侠仗义"],
+      "forbidden_actions": ["欺压百姓", "同门相残"],
+      "rewards": {
+        "begging_bonus": 0.5,
+        "city_info_access": true,
+        "reputation_gain": 1.2
+      }
+    },
+    {
+      "id": "mingjiao",
+      "name": "明教",
+      "description": "波斯传入中土的宗教组织，被正道称为魔教。势力庞大，光明顶总坛高手如云。",
+      "founder": "波斯传入",
+      "location": "guangmingding",
+      "alignment": "中立",
+      "specialties": ["奇门", "内功", "刀法"],
+      "entry_requirements": {
+        "min_level": 20,
+        "reputation_required": -100
+      },
+      "ranks": [
+        {"level": 1, "title": "教众", "benefits": ["明教心法"]},
+        {"level": 2, "title": "香主", "benefits": ["光明刀", "圣火令"]},
+        {"level": 3, "title": "护教法王", "benefits": ["乾坤大挪移前三层"]},
+        {"level": 4, "title": "光明使者", "benefits": ["乾坤大挪移第六层"]},
+        {"level": 5, "title": "教主", "benefits": ["全教管理权", "乾坤大挪移第七层", "圣火令武功"]}
+      ],
+      "skills": ["乾坤大挪移", "光明刀法", "圣火令武功", "大九天手", "鹰爪擒拿功", "寒冰绵掌"],
+      "daily_tasks": ["练功", "护教", "收保护费"],
+      "forbidden_actions": ["背叛教门", "泄露机密"],
+      "rewards": {
+        "attack_bonus": 0.15,
+        "special_skills": ["圣火令", "光明刀"]
+      }
+    },
+    {
+      "id": "riyueshengjiao",
+      "name": "日月神教",
+      "description": "东方不败统领的魔教，势力庞大，行事狠辣。总坛位于黑木崖。",
+      "founder": "未知",
+      "location": "heimuya",
+      "alignment": "邪恶",
+      "specialties": ["刀法", "暗器", "内功"],
+      "entry_requirements": {
+        "min_level": 20,
+        "max_good": 30,
+        "reputation_required": -200
+      },
+      "ranks": [
+        {"level": 1, "title": "教众", "benefits": ["魔教心法"]},
+        {"level": 2, "title": "香主", "benefits": ["魔刀", "五毒散"]},
+        {"level": 3, "title": "堂主", "benefits": ["吸星大法"]},
+        {"level": 4, "title": "护法", "benefits": ["葵花宝典(残篇)"]},
+        {"level": 5, "title": "教主", "benefits": ["全教管理权", "完整葵花宝典"]}
+      ],
+      "skills": ["吸星大法", "魔刀", "葵花宝典", "五毒散", "魔教心法", "绣花针法"],
+      "daily_tasks": ["收保护费", "打架", "收集情报", "炼丹"],
+      "forbidden_actions": ["背叛教门"],
+      "rewards": {
+        "attack_bonus": 0.2,
+        "evil_gain": 2.0,
+        "speed_bonus": 0.15
+      }
+    },
+    {
+      "id": "xiaoyao",
+      "name": "逍遥派",
+      "description": "神秘门派，收徒极为严格，讲究颜值和悟性。武功轻灵飘逸，如仙如幻。",
+      "founder": "逍遥子",
+      "location": "leigushan",
+      "alignment": "中立",
+      "specialties": ["内功", "轻功", "奇门"],
+      "entry_requirements": {
+        "min_level": 20,
+        "min_charm": 70,
+        "min_intelligence": 80,
+        "special_quest": "破解珍珑棋局"
+      },
+      "ranks": [
+        {"level": 1, "title": "记名弟子", "benefits": ["小无相功"]},
+        {"level": 2, "title": "入室弟子", "benefits": ["凌波微步"]},
+        {"level": 3, "title": "真传弟子", "benefits": ["北冥神功"]},
+        {"level": 4, "title": "掌门弟子", "benefits": ["天山折梅手", "天山六阳掌"]},
+        {"level": 5, "title": "掌门", "benefits": ["八荒六合唯我独尊功"]}
+      ],
+      "skills": ["北冥神功", "凌波微步", "小无相功", "天山六阳掌", "天山折梅手", "八荒六合唯我独尊功", "白虹掌力"],
+      "daily_tasks": ["下棋", "弹琴", "绘画", "练功"],
+      "forbidden_actions": [],
+      "rewards": {
+        "intelligence_bonus": 0.2,
+        "mp_regen": 0.1,
+        "charm_bonus": 0.15
+      }
+    },
+    {
+      "id": "gumu",
+      "name": "古墓派",
+      "description": "林朝英所创，位于终南山活死人墓。武功以轻灵见长，玉女心经更是独步武林。",
+      "founder": "林朝英",
+      "location": "gumupai",
+      "alignment": "中立",
+      "specialties": ["轻功", "剑法", "暗器"],
+      "entry_requirements": {
+        "min_level": 15,
+        "special_requirement": "需有弟子引荐"
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["玉女心经基础", "天罗地网势"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["玉女剑法", "捕雀功"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["美女拳法", "银索金铃"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["玉女素心剑", "玉蜂针"]},
+        {"level": 5, "title": "掌门", "benefits": ["全派管理权", "玉女心经大成"]}
+      ],
+      "skills": ["玉女心经", "玉女剑法", "美女拳法", "天罗地网势", "捕雀功", "银索金铃", "玉女素心剑", "玉蜂针"],
+      "daily_tasks": ["练功", "养蜂", "修炼玉女心经"],
+      "forbidden_actions": ["近男色", "泄露古墓机关"],
+      "rewards": {
+        "speed_bonus": 0.2,
+        "dodge_bonus": 0.15,
+        "female_bonus": true
+      }
+    },
+    {
+      "id": "quanzhen",
+      "name": "全真教",
+      "description": "王重阳所创，道教正宗。以玄门正宗内功闻名，天下第一高手王重阳坐镇。",
+      "founder": "王重阳",
+      "location": "zhongnanshan",
+      "alignment": "正义",
+      "specialties": ["内功", "剑法", "掌法"],
+      "entry_requirements": {
+        "min_level": 15,
+        "must_be_male": true,
+        "reputation_required": 100
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["全真剑法", "全真心法"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["一炁化三清", "金雁功"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["三花聚顶掌", "同归剑法"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["先天功", "天罡北斗阵"]},
+        {"level": 5, "title": "掌教", "benefits": ["全教管理权", "中神通传承"]}
+      ],
+      "skills": ["全真剑法", "一炁化三清", "三花聚顶掌", "同归剑法", "先天功", "金雁功", "天罡北斗阵"],
+      "daily_tasks": ["打坐", "练剑", "诵经", "炼丹"],
+      "forbidden_actions": ["近女色", "饮酒", "杀生"],
+      "rewards": {
+        "mp_bonus": 0.2,
+        "defense_bonus": 0.1
+      }
+    },
+    {
+      "id": "tiezhang",
+      "name": "铁掌帮",
+      "description": "裘千仞所创，以铁掌功闻名。帮众多为水匪，行事狠辣。",
+      "founder": "裘千仞",
+      "location": "tiezhangshan",
+      "alignment": "邪恶",
+      "specialties": ["掌法", "内功"],
+      "entry_requirements": {
+        "min_level": 15,
+        "max_good": 50
+      },
+      "ranks": [
+        {"level": 1, "title": "帮众", "benefits": ["铁掌基础"]},
+        {"level": 2, "title": "头目", "benefits": ["铁掌功前三式"]},
+        {"level": 3, "title": "堂主", "benefits": ["铁掌功六式"]},
+        {"level": 4, "title": "护法", "benefits": ["铁掌功九式"]},
+        {"level": 5, "title": "帮主", "benefits": ["铁掌功十三式", "铁掌帮管理权"]}
+      ],
+      "skills": ["铁掌功", "水上漂", "铁掌帮心法"],
+      "daily_tasks": ["抢劫", "收保护费", "练功"],
+      "forbidden_actions": ["背叛帮会"],
+      "rewards": {
+        "attack_bonus": 0.1,
+        "water_combat_bonus": 0.2
+      }
+    },
+    {
+      "id": "xuedao",
+      "name": "血刀门",
+      "description": "血刀老祖所创，西藏密宗分支。行事残忍，好杀成性。",
+      "founder": "血刀老祖",
+      "location": "xuedaomen",
+      "alignment": "邪恶",
+      "specialties": ["刀法", "内功"],
+      "entry_requirements": {
+        "min_level": 15,
+        "max_good": 20
+      },
+      "ranks": [
+        {"level": 1, "title": "门徒", "benefits": ["血刀基础"]},
+        {"level": 2, "title": "血刀弟子", "benefits": ["血刀刀法"]},
+        {"level": 3, "title": "血刀高手", "benefits": ["血刀心法"]},
+        {"level": 4, "title": "血刀长老", "benefits": ["血刀大法"]},
+        {"level": 5, "title": "血刀老祖", "benefits": ["血刀门管理权", "血刀真经"]}
+      ],
+      "skills": ["血刀刀法", "血刀心法", "血刀大法", "密宗心法"],
+      "daily_tasks": ["杀人", "抢劫", "练功"],
+      "forbidden_actions": ["背叛师门", "心慈手软"],
+      "rewards": {
+        "crit_damage": 0.2,
+        "evil_gain": 1.5
+      }
+    },
+    {
+      "id": "kunlun",
+      "name": "昆仑派",
+      "description": "地处西域昆仑山，与中原武林交流较少。剑法凌厉，以正两仪剑法闻名。",
+      "founder": "昆仑祖师",
+      "location": "kunlunshan",
+      "alignment": "中立",
+      "specialties": ["剑法", "内功"],
+      "entry_requirements": {
+        "min_level": 10,
+        "reputation_required": 50
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["昆仑剑法", "昆仑心法"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["正两仪剑", "昆仑内功"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["昆仑掌法", "迅雷剑法"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["昆仑绝学", "两仪剑阵"]},
+        {"level": 5, "title": "掌门", "benefits": ["昆仑派管理权"]}
+      ],
+      "skills": ["昆仑剑法", "正两仪剑", "迅雷剑法", "昆仑掌法", "昆仑心法"],
+      "daily_tasks": ["练剑", "打坐", "采药"],
+      "forbidden_actions": ["欺师灭祖"],
+      "rewards": {
+        "crit_chance": 0.05
+      }
+    },
+    {
+      "id": "kongtong",
+      "name": "崆峒派",
+      "description": "以七伤拳闻名天下，讲究先伤己后伤人。",
+      "founder": "崆峒祖师",
+      "location": "kongtongshan",
+      "alignment": "中立",
+      "specialties": ["拳掌", "内功"],
+      "entry_requirements": {
+        "min_level": 10,
+        "reputation_required": 50
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["崆峒拳法", "崆峒心法"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["七伤拳基础"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["七伤拳三式"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["七伤拳六式"]},
+        {"level": 5, "title": "掌门", "benefits": ["七伤拳大成", "崆峒派管理权"]}
+      ],
+      "skills": ["崆峒拳法", "七伤拳", "崆峒心法", "飞凤手"],
+      "daily_tasks": ["练拳", "打坐"],
+      "forbidden_actions": ["欺师灭祖"],
+      "rewards": {
+        "damage_bonus": 0.15,
+        "self_damage": 0.05
+      }
+    },
+    {
+      "id": "taohua",
+      "name": "桃花岛",
+      "description": "黄药师所创，位于东海桃花岛。武功自成一派，奇门遁甲、五行八卦无所不精。",
+      "founder": "黄药师",
+      "location": "taohuadao",
+      "alignment": "中立",
+      "specialties": ["奇门", "掌法", "音律"],
+      "entry_requirements": {
+        "min_level": 15,
+        "min_intelligence": 70,
+        "special_quest": "破桃花阵"
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["桃花岛基础武功"]},
+        {"level": 2, "title": "外门弟子", "benefits": ["落英神剑掌", "兰花拂穴手"]},
+        {"level": 3, "title": "内门弟子", "benefits": ["玉箫剑法", "碧海潮生曲"]},
+        {"level": 4, "title": "真传弟子", "benefits": ["弹指神通", "奇门遁甲"]},
+        {"level": 5, "title": "岛主", "benefits": ["桃花岛管理权", "黄药师传承"]}
+      ],
+      "skills": ["落英神剑掌", "兰花拂穴手", "玉箫剑法", "碧海潮生曲", "弹指神通", "奇门遁甲"],
+      "daily_tasks": ["练武", "练琴", "研究奇门遁甲"],
+      "forbidden_actions": ["泄露桃花岛机密"],
+      "rewards": {
+        "intelligence_bonus": 0.15,
+        "charm_bonus": 0.1
+      }
+    }
+  ],
+  "factions": {
+    "description": "江湖势力分布",
+    "good_factions": ["少林派", "武当派", "峨眉派", "华山派", "昆仑派", "崆峒派", "全真教"],
+    "evil_factions": ["日月神教", "铁掌帮", "血刀门"],
+    "neutral_factions": ["丐帮", "明教", "逍遥派", "古墓派", "桃花岛"]
+  },
+  "relationships": {
+    "description": "门派间关系",
+    "alliances": [
+      ["少林派", "武当派"],
+      ["全真教", "古墓派"],
+      ["华山派", "昆仑派", "崆峒派"]
+    ],
+    "hostilities": [
+      ["少林派", "日月神教"],
+      ["武当派", "日月神教"],
+      ["峨眉派", "明教"],
+      ["丐帮", "铁掌帮"]
+    ],
+    "rivalries": [
+      ["华山派", "嵩山派"],
+      ["气宗", "剑宗"]
+    ]
+  }
+}

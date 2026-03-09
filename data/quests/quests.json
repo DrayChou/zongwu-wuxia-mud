@@ -1,0 +1,424 @@
+{
+  "version": "1.0",
+  "description": "综武世界任务配置",
+  "quest_types": {
+    "main": "主线任务",
+    "side": "支线任务",
+    "daily": "日常任务",
+    "guild": "门派任务",
+    "bounty": "悬赏任务",
+    "escort": "护送任务",
+    "collect": "收集任务",
+    "kill": "击杀任务"
+  },
+  "quests": [
+    {
+      "id": "tutorial_begin",
+      "name": "初入江湖",
+      "type": "main",
+      "description": "你初入江湖，需要先熟悉这个世界。去七侠镇找周神医了解一下情况。",
+      "level_requirement": 1,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "talk",
+          "target": "zhouxing",
+          "description": "与周行对话"
+        }
+      ],
+      "rewards": {
+        "exp": 100,
+        "money": 50,
+        "items": ["health_potion_small"],
+        "reputation": {
+          "qixiazhen": 10
+        }
+      },
+      "start_location": "qixiazhen",
+      "start_npc": "",
+      "auto_start": true
+    },
+    {
+      "id": "wine_for_secret",
+      "name": "美酒换秘籍",
+      "type": "main",
+      "description": "周神医喜欢美酒，如果你能找到一瓶好酒，他或许会传授你一些医术。",
+      "level_requirement": 1,
+      "prerequisites": ["tutorial_begin"],
+      "objectives": [
+        {
+          "type": "collect",
+          "item": "wine",
+          "amount": 1,
+          "description": "收集女儿红"
+        },
+        {
+          "type": "deliver",
+          "item": "wine",
+          "target": "zhouxing",
+          "description": "将女儿红交给周行"
+        }
+      ],
+      "rewards": {
+        "exp": 300,
+        "money": 100,
+        "skills": ["医术"],
+        "skill_levels": {
+          "医术": 10
+        },
+        "relationships": {
+          "zhouxing": 20
+        }
+      },
+      "start_location": "qixiazhen",
+      "start_npc": "zhouxing"
+    },
+    {
+      "id": "help_innkeeper",
+      "name": "客栈帮忙",
+      "type": "side",
+      "description": "佟掌柜的同福客栈最近客人很多，她需要人手帮忙。",
+      "level_requirement": 1,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "talk",
+          "target": "tongxiangyu",
+          "description": "与佟湘玉对话"
+        },
+        {
+          "type": "collect",
+          "item": "herb_ginseng",
+          "amount": 3,
+          "description": "收集3株人参"
+        }
+      ],
+      "rewards": {
+        "exp": 200,
+        "money": 150,
+        "items": ["health_potion_medium"],
+        "relationships": {
+          "tongxiangyu": 15
+        }
+      },
+      "start_location": "qixiazhen",
+      "start_npc": "tongxiangyu"
+    },
+    {
+      "id": "theft_case",
+      "name": "失窃的银子",
+      "type": "side",
+      "description": "七侠镇最近常有失窃案发生，佟掌柜怀疑是熟人作案...",
+      "level_requirement": 3,
+      "prerequisites": ["help_innkeeper"],
+      "objectives": [
+        {
+          "type": "investigate",
+          "location": "qixiazhen",
+          "description": "在七侠镇调查线索"
+        },
+        {
+          "type": "talk",
+          "target": "baiyuting",
+          "description": "与白玉汤对话"
+        },
+        {
+          "type": "choice",
+          "description": "选择是否揭发白玉汤",
+          "choices": [
+            {
+              "id": "expose",
+              "text": "揭发他",
+              "consequences": {
+                "relationships": {
+                  "baiyuting": -30,
+                  "tongxiangyu": 20
+                }
+              }
+            },
+            {
+              "id": "protect",
+              "text": "替他隐瞒",
+              "consequences": {
+                "relationships": {
+                  "baiyuting": 30,
+                  "tongxiangyu": -10
+                }
+              }
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "exp": 500,
+        "money": 300,
+        "skills": ["葵花点穴手"],
+        "skill_levels": {
+          "葵花点穴手": 5
+        }
+      },
+      "start_location": "qixiazhen",
+      "start_npc": "tongxiangyu"
+    },
+    {
+      "id": "wudang_pilgrimage",
+      "name": "武当朝圣",
+      "type": "main",
+      "description": "武当山张真人广收门徒，若想拜入武当门下，需先通过考验。",
+      "level_requirement": 10,
+      "prerequisites": ["wine_for_secret"],
+      "objectives": [
+        {
+          "type": "travel",
+          "destination": "wudangshan",
+          "description": "前往武当山"
+        },
+        {
+          "type": "talk",
+          "target": "zhangsanfeng",
+          "description": "与张三丰对话"
+        },
+        {
+          "type": "defeat",
+          "target": "wudang_disciple",
+          "amount": 3,
+          "description": "击败3名武当弟子（切磋）"
+        }
+      ],
+      "rewards": {
+        "exp": 2000,
+        "money": 500,
+        "sect_join": "武当派",
+        "skills": ["太极拳", "基础内功"],
+        "skill_levels": {
+          "太极拳": 10,
+          "基础内功": 20
+        },
+        "relationships": {
+          "zhangsanfeng": 10
+        }
+      },
+      "start_location": "wudangshan",
+      "start_npc": "zhangsanfeng"
+    },
+    {
+      "id": "beggar_chief",
+      "name": "丐帮入门",
+      "type": "side",
+      "description": "你想加入丐帮，需要先证明自己有资格。",
+      "level_requirement": 10,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "travel",
+          "destination": "shangjing",
+          "description": "前往上京"
+        },
+        {
+          "type": "talk",
+          "target": "xiaofeng",
+          "description": "与萧峰对话"
+        },
+        {
+          "type": "drink",
+          "amount": 5,
+          "description": "与萧峰喝酒（至少5碗）"
+        }
+      ],
+      "rewards": {
+        "exp": 1500,
+        "money": 200,
+        "sect_join": "丐帮",
+        "skills": ["降龙十八掌"],
+        "skill_levels": {
+          "降龙十八掌": 5
+        },
+        "relationships": {
+          "xiaofeng": 25
+        }
+      },
+      "start_location": "shangjing",
+      "start_npc": "xiaofeng"
+    },
+    {
+      "id": "mystery_of_xiaoyao",
+      "name": "逍遥之谜",
+      "type": "main",
+      "description": "擂鼓山上有一位神秘老人，据说掌握着绝世武功。",
+      "level_requirement": 20,
+      "prerequisites": ["wudang_pilgrimage"],
+      "objectives": [
+        {
+          "type": "travel",
+          "destination": "leigushan",
+          "description": "前往擂鼓山"
+        },
+        {
+          "type": "talk",
+          "target": "wuyazi",
+          "description": "与无崖子对话"
+        },
+        {
+          "type": "puzzle",
+          "puzzle_type": "chess",
+          "description": "破解珍珑棋局"
+        }
+      ],
+      "rewards": {
+        "exp": 5000,
+        "money": 1000,
+        "skills": ["北冥神功", "凌波微步"],
+        "skill_levels": {
+          "北冥神功": 15,
+          "凌波微步": 10
+        },
+        "relationships": {
+          "wuyazi": 50
+        }
+      },
+      "start_location": "leigushan",
+      "start_npc": "wuyazi"
+    },
+    {
+      "id": "daily_hunt",
+      "name": "每日狩猎",
+      "type": "daily",
+      "description": "野外有不少野兽出没，为民除害还能获得材料。",
+      "level_requirement": 5,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "kill",
+          "target": "wolf",
+          "amount": 5,
+          "description": "击杀5只野狼"
+        }
+      ],
+      "rewards": {
+        "exp": 300,
+        "money": 100,
+        "items": ["iron_ore"],
+        "reputation": {
+          "local": 5
+        }
+      },
+      "repeatable": true,
+      "cooldown_hours": 24
+    },
+    {
+      "id": "daily_herb",
+      "name": "采集药材",
+      "type": "daily",
+      "description": "周神医需要一些药材炼药。",
+      "level_requirement": 1,
+      "prerequisites": ["wine_for_secret"],
+      "objectives": [
+        {
+          "type": "collect",
+          "item": "herb_ginseng",
+          "amount": 5,
+          "description": "采集5株人参"
+        }
+      ],
+      "rewards": {
+        "exp": 200,
+        "money": 80,
+        "items": ["health_potion_small", "health_potion_small"],
+        "relationships": {
+          "zhouxing": 5
+        }
+      },
+      "repeatable": true,
+      "cooldown_hours": 24
+    },
+    {
+      "id": "bounty_dongchang",
+      "name": "东厂悬赏",
+      "type": "bounty",
+      "description": "东厂发布了悬赏令，追捕一名江洋大盗。",
+      "level_requirement": 15,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "travel",
+          "destination": "dongchang",
+          "description": "前往东厂接取悬赏"
+        },
+        {
+          "type": "kill",
+          "target": "jiangyang_dadao",
+          "amount": 1,
+          "description": "击杀江洋大盗"
+        }
+      ],
+      "rewards": {
+        "exp": 2000,
+        "money": 2000,
+        "reputation": {
+          "dongchang": 20,
+          "jianghu": -10
+        }
+      },
+      "repeatable": true,
+      "cooldown_hours": 72
+    },
+    {
+      "id": "escort_merchant",
+      "name": "护送商队",
+      "type": "escort",
+      "description": "一支商队要从七侠镇前往京城，需要武艺高强的护卫。",
+      "level_requirement": 8,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "escort",
+          "from": "qixiazhen",
+          "to": "jingcheng",
+          "description": "护送商队从七侠镇到京城",
+          "events": [
+            {
+              "chance": 0.3,
+              "type": "bandit_attack",
+              "description": "遭遇山贼袭击！"
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "exp": 800,
+        "money": 500,
+        "items": ["jade_ring"]
+      },
+      "time_limit_minutes": 30
+    },
+    {
+      "id": "treasure_hunt",
+      "name": "寻宝",
+      "type": "side",
+      "description": "传说在武当山深处藏有一份宝藏...",
+      "level_requirement": 25,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "explore",
+          "location": "wudangshan",
+          "description": "在武当山探索"
+        },
+        {
+          "type": "find_hidden",
+          "target": "wudang_treasure",
+          "description": "找到隐藏的宝藏"
+        }
+      ],
+      "rewards": {
+        "exp": 1500,
+        "money": 2000,
+        "items": ["taiji_book"]
+      },
+      "hints": [
+        "传说宝藏藏在紫霄宫后山...",
+        "需要在子时才能看到入口"
+      ]
+    }
+  ]
+}

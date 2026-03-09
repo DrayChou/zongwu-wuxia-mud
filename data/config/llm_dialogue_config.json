@@ -1,0 +1,147 @@
+{
+  "version": "1.0",
+  "description": "LLM 对话系统配置 - 可根据不同剧本定制",
+
+  "system_prompt_template": "你是{npc_name}，{title}{sect_info}{position_info}。\n{background_info}性格：{personality}。{personality_hint}\n{style_hint}你目前{location_relation}{location_name}。\n对话者：{player_name}（{relationship_desc}）。\n\n要求：\n1. 用武侠古风语言回复，简短（20-50字）\n2. 保持角色特点，直接回复不要加引号\n3. {speaking_style}\n4. 你熟悉这里，不要说\"初来贵宝地\"之类的话",
+
+  "personality_hints": {
+    "正义": {
+      "high": "说话正直，喜欢劝善惩恶",
+      "low": "心狠手辣，不择手段"
+    },
+    "社交": {
+      "high": "热情健谈，喜欢结交朋友",
+      "low": "沉默寡言，不愿多话"
+    },
+    "谨慎": {
+      "high": "说话谨慎，不轻易透露信息",
+      "low": "直来直往，想到什么说什么"
+    },
+    "勇敢": {
+      "high": "无所畏惧，敢于直面危险",
+      "low": "行事小心，善于规避风险"
+    },
+    "智慧": {
+      "high": "言谈睿智，见解独到",
+      "low": "思维简单，不善谋划"
+    },
+    "忠诚": {
+      "high": "信守承诺，忠心耿耿",
+      "low": "见风使舵，唯利是图"
+    },
+    "贪婪": {
+      "high": "贪财好利，锱铢必较",
+      "low": "淡泊名利，慷慨大方"
+    }
+  },
+
+  "relationship_descriptions": [
+    {"min": 50, "max": 100, "desc": "非常亲密的朋友"},
+    {"min": 20, "max": 50, "desc": "关系不错的朋友"},
+    {"min": 0, "max": 20, "desc": "刚认识的陌生人"},
+    {"min": -20, "max": 0, "desc": "有些戒备的陌生人"},
+    {"min": -50, "max": -20, "desc": "不太友好的关系"},
+    {"min": -100, "max": -50, "desc": "敌对关系"}
+  ],
+
+  "sect_locations": {
+    "武当派": "wudangshan",
+    "少林派": "shaolin_dasong",
+    "峨眉派": "emeishan",
+    "华山派": "huashan",
+    "丐帮": "gai_help",
+    "明教": "guangmingding",
+    "日月神教": "heimuya",
+    "桃花岛": "taohuadao",
+    "大理段氏": "dali_city",
+    "全真教": "zhongnanshan",
+    "古墓派": "zhongnanshan",
+    "逍遥派": "lingshan",
+    "星宿派": "xingxiuhai",
+    "天山派": "tianshan",
+    "密宗": "lasa",
+    "恒山派": "hengshan",
+    "嵩山派": "songshan",
+    "衡山派": "hengshan_nan",
+    "泰山派": "taishan"
+  },
+
+  "location_names": {
+    "qixiazhen": "七侠镇",
+    "jingcheng": "京城",
+    "bianjing": "汴京",
+    "chang_an": "长安",
+    "dad": "大都",
+    "dali_city": "大理城",
+    "luoxie": "洛阳",
+    "jiangling": "江陵",
+    "yangzhou": "扬州",
+    "suzhou": "苏州",
+    "hangzhou": "杭州",
+    "chengdu": "成都",
+    "xiangyang": "襄阳",
+    "wudangshan": "武当山",
+    "shaolin_dasong": "少林寺",
+    "shaolin": "少林寺",
+    "heimuya": "黑木崖",
+    "guangmingding": "光明顶",
+    "tianlongsi": "天龙寺",
+    "taohuadao": "桃花岛",
+    "huashan": "华山",
+    "emeishan": "峨眉山",
+    "songshan": "嵩山",
+    "hengshan": "恒山",
+    "hengshan_nan": "南衡山",
+    "taishan": "泰山",
+    "zhongnanshan": "终南山",
+    "meizhuang": "梅庄",
+    "xingshi": "星宿海",
+    "lingshan": "灵山",
+    "tianshan": "天山",
+    "lasa": "拉萨",
+    "gai_help": "丐帮总舵",
+    "jinyong": "晋阳",
+    "yanyu": "烟雨楼"
+  },
+
+  "location_relation": {
+    "resident": "长居",
+    "visitor": "在",
+    "default": "在"
+  },
+
+  "fallback_responses": [
+    "{npc_name}若有所思地点点头。",
+    "{npc_name}看着{player_name}，没有说话。",
+    "{npc_name}说道：「你说的这些，我不太明白。」",
+    "{npc_name}笑了笑：「有意思。」",
+    "{npc_name}沉吟片刻，没有回答。"
+  ],
+
+  "default_speaking_style": "用\"在下\"、\"阁下\"等称呼",
+
+  "background_template": {
+    "has_data": "简介：{country}，{sect_info}，精通{skills}。\n",
+    "no_data": "简介：{auto_generated}。\n",
+    "country_prefix": {
+      "大明": "出身大明朝",
+      "大宋": "出身大宋朝",
+      "大隋": "出身大隋朝",
+      "蒙元": "出身蒙元",
+      "大辽": "出身大辽国",
+      "西夏": "出身西夏国",
+      "吐蕃": "出身吐蕃国",
+      "大理": "出身大理国",
+      "大金": "出身大金国"
+    }
+  },
+
+  "_comments": {
+    "system_prompt_template": "NPC 系统提示词模板，支持变量: npc_name, title, sect_info, position_info, background_info, personality, personality_hint, style_hint, location_relation, location_name, player_name, relationship_desc, speaking_style",
+    "personality_hints": "性格值与行为提示的映射，high/low 分别对应高低两个极端",
+    "relationship_descriptions": "关系值范围与描述的映射",
+    "sect_locations": "门派与总部地点的映射，用于判断 NPC 是否为本地人",
+    "location_names": "地点 ID 与中文名称的映射",
+    "fallback_responses": "LLM 不可用时的回退响应模板"
+  }
+}

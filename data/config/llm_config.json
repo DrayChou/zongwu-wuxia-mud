@@ -1,0 +1,52 @@
+{
+  "version": "1.0",
+  "description": "LLM配置 - 用于NPC智能对话",
+
+  "enabled": true,
+  "provider": "ollama",
+  "model": "qwen3.5:0.8b",
+  "base_url": "http://localhost:11434",
+
+  "api_key": "",
+
+  "max_tokens": 150,
+  "temperature": 0.8,
+  "timeout": 60,
+
+  "fallback_to_template": true,
+
+  "_comments": {
+    "provider": "可选: ollama, openai, deepseek, mock",
+    "model": "Ollama推荐: glm-5:cloud(云端), qwen2.5:7b(本地) 等",
+    "base_url": "Ollama默认地址",
+    "api_key": "使用OpenAI/DeepSeek时需要填写",
+    "max_tokens": "回复最大长度，建议100-200",
+    "temperature": "创造性，0.7-0.9适合对话",
+    "fallback_to_template": "LLM不可用时是否回退到模板回复"
+  },
+
+  "alternative_models": {
+    "glm_cloud": {
+      "model": "glm-5:cloud",
+      "description": "智谱GLM云端模型，中文效果好"
+    },
+    "kimi_cloud": {
+      "model": "kimi-k2.5:cloud",
+      "description": "月之暗面Kimi云端模型"
+    },
+    "ollama_small": {
+      "model": "qwen3.5:0.8b",
+      "description": "轻量级本地模型，速度快"
+    },
+    "ollama_medium": {
+      "model": "qwen3:4b",
+      "description": "中等规模本地模型"
+    },
+    "deepseek": {
+      "provider": "deepseek",
+      "model": "deepseek-chat",
+      "base_url": "https://api.deepseek.com/v1",
+      "description": "DeepSeek API，需要API Key"
+    }
+  }
+}

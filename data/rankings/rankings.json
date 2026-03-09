@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "description": "排行榜配置",
+  "categories": [
+    {
+      "id": "level",
+      "name": "等级榜",
+      "description": "江湖等级排行",
+      "sort_by": "level",
+      "order": "desc",
+      "max_entries": 100,
+      "rewards": {
+        "daily": {
+          "rank_1": {"money": 1000, "title": "天下第一"},
+          "rank_2_10": {"money": 500},
+          "rank_11_50": {"money": 200}
+        }
+      }
+    },
+    {
+      "id": "wealth",
+      "name": "财富榜",
+      "description": "江湖富豪排行",
+      "sort_by": "money",
+      "order": "desc",
+      "max_entries": 50
+    },
+    {
+      "id": "reputation",
+      "name": "声望榜",
+      "description": "江湖声望排行",
+      "sort_by": "reputation_total",
+      "order": "desc",
+      "max_entries": 50
+    },
+    {
+      "id": "combat",
+      "name": "战力榜",
+      "description": "战斗力排行",
+      "sort_by": "combat_power",
+      "order": "desc",
+      "max_entries": 100
+    },
+    {
+      "id": "sect",
+      "name": "门派榜",
+      "description": "门派贡献排行",
+      "sort_by": "sect_contribution",
+      "order": "desc",
+      "group_by": "sect",
+      "max_entries": 30
+    }
+  ]
+}

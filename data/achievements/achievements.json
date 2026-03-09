@@ -1,0 +1,76 @@
+{
+  "version": "1.0",
+  "description": "成就系统配置",
+  "achievements": [
+    {
+      "id": "first_steps",
+      "name": "初入江湖",
+      "description": "完成新手教程",
+      "category": "progression",
+      "reward": {"exp": 100, "title": "江湖新秀"},
+      "secret": false
+    },
+    {
+      "id": "wealthy",
+      "name": "腰缠万贯",
+      "description": "拥有10000两银子",
+      "category": "wealth",
+      "condition": {"money": 10000},
+      "reward": {"title": "富商"},
+      "secret": false
+    },
+    {
+      "id": "master_wu",
+      "name": "武当弟子",
+      "description": "拜入武当派",
+      "category": "sect",
+      "reward": {"exp": 500, "item": "taiji_book"},
+      "secret": false
+    },
+    {
+      "id": "dragon_slayer",
+      "name": "屠龙勇士",
+      "description": "击败传说中的龙",
+      "category": "combat",
+      "condition": {"kill_boss": "dragon"},
+      "reward": {"title": "屠龙者", "item": "tulongdao"},
+      "secret": true
+    },
+    {
+      "id": "friend_to_all",
+      "name": "广结善缘",
+      "description": "与5个NPC达到好友关系",
+      "category": "social",
+      "condition": {"npc_friends": 5},
+      "reward": {"exp": 1000, "title": "人脉王"},
+      "secret": false
+    },
+    {
+      "id": "collector",
+      "name": "收藏家",
+      "description": "收集10种不同的武功秘籍",
+      "category": "collection",
+      "condition": {"unique_skills": 10},
+      "reward": {"exp": 2000},
+      "secret": false
+    },
+    {
+      "id": "legendary_hero",
+      "name": "传说英雄",
+      "description": "达到100级",
+      "category": "progression",
+      "condition": {"level": 100},
+      "reward": {"title": "武林至尊", "item": "yitianjian"},
+      "secret": false
+    },
+    {
+      "id": "pacifist",
+      "name": "和平主义者",
+      "description": "完成游戏全程不杀一人",
+      "category": "special",
+      "condition": {"no_kills": true},
+      "reward": {"title": "仁者无敌"},
+      "secret": true
+    }
+  ]
+}

@@ -1,0 +1,317 @@
+{
+  "version": "1.0",
+  "description": "综武世界敌人/怪物配置",
+  "enemy_types": {
+    "human": "人类",
+    "beast": "野兽",
+    "bandit": "强盗",
+    "demon": "魔物",
+    "boss": "首领"
+  },
+  "ai_behaviors": {
+    "aggressive": "主动攻击",
+    "defensive": "防御反击",
+    "coward": "逃跑",
+    "berserk": "狂暴",
+    "tactical": "战术型"
+  },
+  "enemies": [
+    {
+      "id": "wolf",
+      "name": "野狼",
+      "type": "beast",
+      "level": 3,
+      "description": "游荡在野外的灰狼，群居动物",
+      "hp": 50,
+      "mp": 0,
+      "attributes": {
+        "strength": 15,
+        "agility": 20,
+        "constitution": 10
+      },
+      "skills": {
+        "撕咬": 5
+      },
+      "ai_behavior": "aggressive",
+      "spawn_locations": ["qixiazhen", "wudangshan", "shaolin"],
+      "spawn_time": "any",
+      "respawn_minutes": 5,
+      "loot_table": "wolf_loot",
+      "exp_reward": 20,
+      "money_reward": 5
+    },
+    {
+      "id": "tiger",
+      "name": "猛虎",
+      "type": "beast",
+      "level": 15,
+      "description": "山林之王，凶猛异常",
+      "hp": 200,
+      "mp": 0,
+      "attributes": {
+        "strength": 50,
+        "agility": 40,
+        "constitution": 35
+      },
+      "skills": {
+        "扑击": 20,
+        "虎啸": 10
+      },
+      "ai_behavior": "aggressive",
+      "spawn_locations": ["wudangshan", "tianshan"],
+      "spawn_time": "day",
+      "respawn_minutes": 30,
+      "loot_table": "tiger_loot",
+      "exp_reward": 150,
+      "money_reward": 50
+    },
+    {
+      "id": "bandit",
+      "name": "山贼",
+      "type": "bandit",
+      "level": 5,
+      "description": "占山为王的无赖，经常抢劫过往商队",
+      "hp": 80,
+      "mp": 20,
+      "attributes": {
+        "strength": 20,
+        "agility": 15,
+        "constitution": 18
+      },
+      "equipment": {
+        "weapon": "dadao",
+        "armor": "leather_armor"
+      },
+      "skills": {
+        "乱砍": 8
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["qixiazhen", "jingcheng"],
+      "spawn_time": "any",
+      "respawn_minutes": 10,
+      "loot_table": "bandit_loot",
+      "exp_reward": 40,
+      "money_reward": 20
+    },
+    {
+      "id": "jiangyang_dadao",
+      "name": "江洋大盗",
+      "type": "bandit",
+      "level": 25,
+      "description": "臭名昭著的通缉犯，武艺高强",
+      "hp": 400,
+      "mp": 100,
+      "attributes": {
+        "strength": 60,
+        "agility": 50,
+        "constitution": 45,
+        "intelligence": 30
+      },
+      "equipment": {
+        "weapon": "qingfengjian",
+        "armor": "chain_armor"
+      },
+      "skills": {
+        "狂风刀法": 30,
+        "逃跑": 20
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["jingcheng", "shangjing"],
+      "spawn_time": "night",
+      "respawn_minutes": 60,
+      "is_boss": true,
+      "loot_table": "boss_loot",
+      "exp_reward": 500,
+      "money_reward": 500,
+      "bounty_reward": 2000
+    },
+    {
+      "id": "wudang_disciple",
+      "name": "武当弟子",
+      "type": "human",
+      "level": 20,
+      "description": "武当派入门弟子，正在练习剑法",
+      "hp": 250,
+      "mp": 150,
+      "attributes": {
+        "strength": 35,
+        "agility": 40,
+        "constitution": 40,
+        "intelligence": 35
+      },
+      "equipment": {
+        "weapon": "jian",
+        "armor": "cloth_armor"
+      },
+      "skills": {
+        "武当剑法": 25,
+        "太极拳": 15
+      },
+      "ai_behavior": "defensive",
+      "spawn_locations": ["wudangshan"],
+      "spawn_time": "day",
+      "is_friendly": true,
+      "can_spar": true,
+      "exp_reward": 100,
+      "money_reward": 10
+    },
+    {
+      "id": "shaolin_monk",
+      "name": "少林僧人",
+      "type": "human",
+      "level": 30,
+      "description": "少林武僧，练就一身硬功夫",
+      "hp": 400,
+      "mp": 200,
+      "attributes": {
+        "strength": 50,
+        "agility": 35,
+        "constitution": 60,
+        "intelligence": 30
+      },
+      "skills": {
+        "罗汉拳": 35,
+        "金刚不坏": 25
+      },
+      "ai_behavior": "defensive",
+      "spawn_locations": ["shaolin"],
+      "spawn_time": "any",
+      "is_friendly": true,
+      "can_spar": true,
+      "exp_reward": 200,
+      "money_reward": 5
+    },
+    {
+      "id": "dongchang_spy",
+      "name": "东厂番子",
+      "type": "human",
+      "level": 35,
+      "description": "东厂派出的密探，心狠手辣",
+      "hp": 350,
+      "mp": 250,
+      "attributes": {
+        "strength": 45,
+        "agility": 55,
+        "constitution": 40,
+        "intelligence": 50
+      },
+      "skills": {
+        "鹰爪功": 40,
+        "暗器": 30
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["jingcheng", "dongchang"],
+      "spawn_time": "night",
+      "respawn_minutes": 20,
+      "loot_table": "spy_loot",
+      "exp_reward": 300,
+      "money_reward": 100
+    },
+    {
+      "id": "demonic_cultist",
+      "name": "魔教教徒",
+      "type": "human",
+      "level": 40,
+      "description": "日月神教外围成员，行事诡异",
+      "hp": 450,
+      "mp": 300,
+      "attributes": {
+        "strength": 55,
+        "agility": 50,
+        "constitution": 45,
+        "intelligence": 45
+      },
+      "skills": {
+        "魔刀": 45,
+        "毒功": 30
+      },
+      "ai_behavior": "berserk",
+      "spawn_locations": ["heimuya"],
+      "spawn_time": "any",
+      "respawn_minutes": 15,
+      "loot_table": "cultist_loot",
+      "exp_reward": 400,
+      "money_reward": 80
+    },
+    {
+      "id": "xiao_li",
+      "name": "小李飞刀传人",
+      "type": "boss",
+      "level": 50,
+      "description": "传说中李寻欢的后人，飞刀绝技出神入化",
+      "hp": 800,
+      "mp": 500,
+      "attributes": {
+        "strength": 60,
+        "agility": 80,
+        "constitution": 50,
+        "intelligence": 70
+      },
+      "skills": {
+        "小李飞刀": 60,
+        "轻功": 50,
+        "点穴": 40
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["random"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 2000,
+      "money_reward": 2000
+    },
+    {
+      "id": "serpent",
+      "name": "毒蛇",
+      "type": "beast",
+      "level": 8,
+      "description": "剧毒的蛇类，被咬后需要及时解毒",
+      "hp": 60,
+      "mp": 0,
+      "attributes": {
+        "strength": 12,
+        "agility": 25,
+        "constitution": 8
+      },
+      "skills": {
+        "毒咬": 15
+      },
+      "status_effects": ["poison"],
+      "ai_behavior": "coward",
+      "spawn_locations": ["qixiazhen", "leigushan", "tianshan"],
+      "spawn_time": "night",
+      "respawn_minutes": 3,
+      "loot_table": "serpent_loot",
+      "exp_reward": 35,
+      "money_reward": 3
+    },
+    {
+      "id": "ghost",
+      "name": "幽灵",
+      "type": "demon",
+      "level": 45,
+      "description": "在古墓中徘徊的不死生物",
+      "hp": 300,
+      "mp": 400,
+      "attributes": {
+        "strength": 40,
+        "agility": 60,
+        "constitution": 30,
+        "intelligence": 55
+      },
+      "skills": {
+        "鬼哭": 35,
+        "吸取精气": 40
+      },
+      "status_effects": ["fear"],
+      "ai_behavior": "aggressive",
+      "spawn_locations": ["dungeon"],
+      "spawn_time": "night",
+      "respawn_minutes": 30,
+      "loot_table": "ghost_loot",
+      "exp_reward": 600,
+      "money_reward": 150
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "version": "1.0",
+  "description": "敌人掉落表配置",
+  "drop_tables": {
+    "wolf_loot": {
+      "description": "野狼掉落",
+      "drops": [
+        {"item_id": "wolf_fang", "chance": 0.3, "min": 1, "max": 2},
+        {"item_id": "wolf_pelt", "chance": 0.5, "min": 1, "max": 1},
+        {"item_id": "meat", "chance": 0.8, "min": 1, "max": 3}
+      ]
+    },
+    "tiger_loot": {
+      "description": "猛虎掉落",
+      "drops": [
+        {"item_id": "tiger_bone", "chance": 0.6, "min": 1, "max": 2},
+        {"item_id": "tiger_pelt", "chance": 0.4, "min": 1, "max": 1},
+        {"item_id": "herb_ginseng", "chance": 0.2, "min": 1, "max": 1}
+      ]
+    },
+    "bandit_loot": {
+      "description": "山贼掉落",
+      "drops": [
+        {"item_id": "iron_ore", "chance": 0.4, "min": 1, "max": 3},
+        {"item_id": "silver", "chance": 1.0, "min": 10, "max": 50},
+        {"item_id": "wine", "chance": 0.1, "min": 1, "max": 1}
+      ]
+    },
+    "boss_loot": {
+      "description": "BOSS掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 1.0, "min": 200, "max": 500},
+        {"item_id": "herb_mystic", "chance": 0.05, "min": 1, "max": 1}
+      ]
+    },
+    "spy_loot": {
+      "description": "东厂番子掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 0.8, "min": 50, "max": 150}
+      ]
+    },
+    "cultist_loot": {
+      "description": "魔教教徒掉落",
+      "drops": [
+        {"item_id": "demonic_manual", "chance": 0.1, "min": 1, "max": 1},
+        {"item_id": "silver", "chance": 0.9, "min": 30, "max": 100}
+      ]
+    },
+    "legendary_loot": {
+      "description": "传说级掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 1.0, "min": 500, "max": 1000},
+        {"item_id": "gem", "chance": 0.1, "min": 1, "max": 1}
+      ]
+    },
+    "serpent_loot": {
+      "description": "毒蛇掉落",
+      "drops": [
+        {"item_id": "snake_gall", "chance": 0.4, "min": 1, "max": 1},
+        {"item_id": "snake_skin", "chance": 0.6, "min": 1, "max": 2}
+      ]
+    },
+    "ghost_loot": {
+      "description": "幽灵掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 0.5, "min": 20, "max": 80},
+        {"item_id": "dark_essence", "chance": 0.2, "min": 1, "max": 1}
+      ]
+    },
+    "ninja_loot": {
+      "description": "忍者掉落",
+      "drops": [
+        {"item_id": "shuriken", "chance": 0.4, "min": 1, "max": 5},
+        {"item_id": "silver", "chance": 0.8, "min": 20, "max": 80}
+      ]
+    },
+    "mongol_loot": {
+      "description": "蒙元士兵掉落",
+      "drops": [
+        {"item_id": "iron_ore", "chance": 0.3, "min": 1, "max": 2},
+        {"item_id": "silver", "chance": 0.7, "min": 15, "max": 60}
+      ]
+    },
+    "traitor_loot": {
+      "description": "叛徒掉落",
+      "drops": [
+        {"item_id": "secret_letter", "chance": 0.2, "min": 1, "max": 1},
+        {"item_id": "silver", "chance": 0.9, "min": 30, "max": 100}
+      ]
+    },
+    "renegade_loot": {
+      "description": "武林败类掉落",
+      "drops": [
+        {"item_id": "poison_powder", "chance": 0.3, "min": 1, "max": 2},
+        {"item_id": "silver", "chance": 0.8, "min": 40, "max": 120}
+      ]
+    },
+    "demon_loot": {
+      "description": "魔物掉落",
+      "drops": [
+        {"item_id": "demon_heart", "chance": 0.1, "min": 1, "max": 1},
+        {"item_id": "dark_essence", "chance": 0.4, "min": 1, "max": 2},
+        {"item_id": "silver", "chance": 0.6, "min": 50, "max": 150}
+      ]
+    },
+    "common_loot": {
+      "description": "普通敌人掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 0.8, "min": 5, "max": 30},
+        {"item_id": "herb_common", "chance": 0.2, "min": 1, "max": 2}
+      ]
+    },
+    "elite_loot": {
+      "description": "精英敌人掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 0.9, "min": 50, "max": 200},
+        {"item_id": "herb_ginseng", "chance": 0.3, "min": 1, "max": 1}
+      ]
+    },
+    "spider_loot": {
+      "description": "蜘蛛掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 0.5, "min": 10, "max": 40},
+        {"item_id": "poison_powder", "chance": 0.3, "min": 1, "max": 1}
+      ]
+    },
+    "demonic_loot": {
+      "description": "邪魔掉落",
+      "drops": [
+        {"item_id": "demon_heart", "chance": 0.1, "min": 1, "max": 1},
+        {"item_id": "dark_essence", "chance": 0.4, "min": 1, "max": 2},
+        {"item_id": "silver", "chance": 0.6, "min": 50, "max": 150}
+      ]
+    },
+    "general_loot": {
+      "description": "将军掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 1.0, "min": 100, "max": 300}
+      ]
+    },
+    "tibetan_loot": {
+      "description": "吐蕃士兵掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 0.7, "min": 20, "max": 80},
+        {"item_id": "herb_common", "chance": 0.3, "min": 1, "max": 2}
+      ]
+    },
+    "zombie_loot": {
+      "description": "僵尸掉落",
+      "drops": [
+        {"item_id": "silver", "chance": 0.4, "min": 10, "max": 50},
+        {"item_id": "dark_essence", "chance": 0.2, "min": 1, "max": 1}
+      ]
+    },
+    "bear_loot": {
+      "description": "熊掉落",
+      "drops": [
+        {"item_id": "meat", "chance": 0.8, "min": 2, "max": 5},
+        {"item_id": "silver", "chance": 0.5, "min": 20, "max": 60}
+      ]
+    }
+  }
+}

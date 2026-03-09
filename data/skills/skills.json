@@ -1,0 +1,2007 @@
+{
+  "version": "2.0",
+  "description": "综武世界武功配置 - 包含18部武侠小说的完整武功",
+  "skill_types": {
+    "quanzhang": "拳掌",
+    "jianfa": "剑法",
+    "daofa": "刀法",
+    "qinggong": "轻功",
+    "neigong": "内功",
+    "anqi": "暗器",
+    "qimen": "奇门",
+    "yishu": "医术"
+  },
+  "skills": [
+    {
+      "id": "taijiquan",
+      "name": "太极拳",
+      "type": "quanzhang",
+      "description": "武当张三丰所创，以柔克刚，四两拨千斤",
+      "power": 100,
+      "difficulty": 95,
+      "sect": "武当派",
+      "effects": {
+        "defense_bonus": 30,
+        "counter_chance": 0.4
+      }
+    },
+    {
+      "id": "taijijian",
+      "name": "太极剑",
+      "type": "jianfa",
+      "description": "武当剑法之极致，剑随意动",
+      "power": 100,
+      "difficulty": 90,
+      "sect": "武当派",
+      "effects": {
+        "accuracy_bonus": 25,
+        "defense_bonus": 20
+      }
+    },
+    {
+      "id": "xianglongzhang",
+      "name": "降龙十八掌",
+      "type": "quanzhang",
+      "description": "丐帮绝学，刚猛无俦，天下第一掌法",
+      "power": 100,
+      "difficulty": 90,
+      "sect": "丐帮",
+      "effects": {
+        "damage_bonus": 40,
+        "crit_chance": 0.3
+      }
+    },
+    {
+      "id": "dogstick",
+      "name": "打狗棒法",
+      "type": "qimen",
+      "description": "丐帮镇帮之宝，变化精妙",
+      "power": 95,
+      "difficulty": 95,
+      "sect": "丐帮",
+      "effects": {
+        "accuracy_bonus": 35,
+        "combo_chance": 0.25
+      }
+    },
+    {
+      "id": "kuihuabaodian",
+      "name": "葵花宝典",
+      "type": "qimen",
+      "description": "欲练此功，必先自宫。速度天下第一",
+      "power": 100,
+      "difficulty": 100,
+      "sect": "日月神教",
+      "effects": {
+        "speed_bonus": 50,
+        "crit_chance": 0.4,
+        "dodge_bonus": 30
+      },
+      "requirements": {
+        "special": "self_harm"
+      }
+    },
+    {
+      "id": "beiming",
+      "name": "北冥神功",
+      "type": "neigong",
+      "description": "逍遥派绝学，可吸人内力为己用",
+      "power": 95,
+      "difficulty": 95,
+      "sect": "逍遥派",
+      "effects": {
+        "mp_absorb": 0.3,
+        "mp_bonus": 50
+      }
+    },
+    {
+      "id": "lingbo",
+      "name": "凌波微步",
+      "type": "qinggong",
+      "description": "逍遥派轻功，步法玄妙，可避万招",
+      "power": 95,
+      "difficulty": 90,
+      "sect": "逍遥派",
+      "effects": {
+        "dodge_bonus": 40,
+        "speed_bonus": 30
+      }
+    },
+    {
+      "id": "xiaowuxiang",
+      "name": "小无相功",
+      "type": "neigong",
+      "description": "逍遥派内功，可模拟任何武功招式",
+      "power": 90,
+      "difficulty": 90,
+      "sect": "逍遥派",
+      "effects": {
+        "skill_mimic": true,
+        "mp_regen": 0.1
+      }
+    },
+    {
+      "id": "tian Shan",
+      "name": "天山六阳掌",
+      "type": "quanzhang",
+      "description": "灵鹫宫绝学，阴阳并济",
+      "power": 95,
+      "difficulty": 90,
+      "sect": "灵鹫宫",
+      "effects": {
+        "damage_bonus": 25,
+        " Yin_yang_balance": true
+      }
+    },
+    {
+      "id": "tianshanzhemei",
+      "name": "天山折梅手",
+      "type": "qimen",
+      "description": "灵鹫宫武学，包含六路武功变化",
+      "power": 95,
+      "difficulty": 95,
+      "sect": "灵鹫宫",
+      "effects": {
+        "versatility": 6,
+        "counter_chance": 0.35
+      }
+    },
+    {
+      "id": "bahuang",
+      "name": "八荒六合唯我独尊功",
+      "type": "neigong",
+      "description": "天山童姥绝学，威力无比但有返老还童之劫",
+      "power": 100,
+      "difficulty": 100,
+      "sect": "灵鹫宫",
+      "effects": {
+        "hp_bonus": 30,
+        "mp_bonus": 30,
+        "power_bonus": 25,
+        "rebirth_cycle": true
+      }
+    },
+    {
+      "id": "huoyandao",
+      "name": "火焰刀",
+      "type": "daofa",
+      "description": "密宗绝学，以气御刀，刀气炽热",
+      "power": 95,
+      "difficulty": 90,
+      "sect": "密宗",
+      "effects": {
+        "fire_damage": 30,
+        "range_bonus": 2
+      }
+    },
+    {
+      "id": "tiangang",
+      "name": "天罡童子功",
+      "type": "neigong",
+      "description": "东厂绝学，刚猛霸道",
+      "power": 90,
+      "difficulty": 85,
+      "sect": "东厂",
+      "effects": {
+        "defense_bonus": 25,
+        "crit_chance": 0.2
+      }
+    },
+    {
+      "id": "xigong",
+      "name": "吸功大法",
+      "type": "neigong",
+      "description": "铁胆神侯绝学，可吸人内力",
+      "power": 95,
+      "difficulty": 90,
+      "sect": "护龙山庄",
+      "effects": {
+        "mp_absorb": 0.25,
+        "hp_absorb": 0.1
+      }
+    },
+    {
+      "id": "qiankun",
+      "name": "乾坤大挪移",
+      "type": "qimen",
+      "description": "明教绝学，可转移敌招",
+      "power": 95,
+      "difficulty": 95,
+      "sect": "明教",
+      "effects": {
+        "counter_chance": 0.5,
+        "defense_bonus": 20
+      }
+    },
+    {
+      "id": "kuihua",
+      "name": "葵花点穴手",
+      "type": "qimen",
+      "description": "点穴绝技，可定人身形",
+      "power": 85,
+      "difficulty": 80,
+      "sect": "",
+      "effects": {
+        "stun_chance": 0.4,
+        "accuracy_bonus": 30
+      }
+    },
+    {
+      "id": "yishu",
+      "name": "医术",
+      "type": "yishu",
+      "description": "治病救人之术",
+      "power": 50,
+      "difficulty": 70,
+      "sect": "",
+      "effects": {
+        "heal_bonus": 50,
+        "poison_cure": true
+      }
+    },
+    {
+      "id": "kuihuaxinfa",
+      "name": "葵花心法",
+      "type": "neigong",
+      "description": "源自葵花宝典，修炼速度极快，配合葵花千裂手威力巨大",
+      "power": 95,
+      "difficulty": 90,
+      "sect": "无",
+      "effects": {
+        "speed_bonus": 40,
+        "crit_chance": 0.3
+      }
+    },
+    {
+      "id": "xiaowuxianggong",
+      "name": "小无相功",
+      "type": "neigong",
+      "description": "逍遥派绝学，可以模拟任何武功招式",
+      "power": 95,
+      "difficulty": 95,
+      "sect": "逍遥派",
+      "effects": {
+        "mp_bonus": 60,
+        "skill_mimic": true
+      }
+    },
+    {
+      "id": "dugujiujian",
+      "name": "独孤九剑",
+      "type": "jianfa",
+      "description": "独孤求败所创，以无招胜有招，破尽天下武功",
+      "power": 100,
+      "difficulty": 95,
+      "sect": "无",
+      "effects": {
+        "accuracy_bonus": 40,
+        "counter_chance": 0.5
+      }
+    },
+    {
+      "id": "kuihuaqianlieshou",
+      "name": "葵花千裂手",
+      "type": "qimen",
+      "description": "指法迅疾如风，变化万千，含葵花点穴手",
+      "power": 90,
+      "difficulty": 85,
+      "sect": "无",
+      "effects": {
+        "speed_bonus": 30,
+        "stun_chance": 0.2
+      }
+    },
+    {
+      "id": "tianmoce",
+      "name": "天魔策",
+      "type": "neigong",
+      "description": "魔门至高秘典，共分十卷",
+      "power": 100,
+      "difficulty": 100,
+      "sect": "阴癸派",
+      "effects": {
+        "mp_absorb": 0.4,
+        "mp_bonus": 80
+      }
+    },
+    {
+      "id": "jiuyangshengong",
+      "name": "九阳神功",
+      "type": "neigong",
+      "description": "少林、武当、峨眉九阳功的源头，内力生生不息，百毒不侵",
+      "power": 95,
+      "difficulty": 90,
+      "sect": "少林",
+      "effects": {
+        "hp_regen": 50,
+        "mp_regen": 30,
+        "poison_immunity": true
+      }
+    },
+    {
+      "id": "beimingshengong",
+      "name": "北冥神功",
+      "type": "neigong",
+      "description": "逍遥派绝学，可以吸收他人内力为己用",
+      "power": 95,
+      "difficulty": 90,
+      "sect": "逍遥派",
+      "effects": {
+        "mp_absorb": 0.3,
+        "mp_bonus": 80
+      }
+    },
+    {
+      "id": "qiankundanuoyi",
+      "name": "乾坤大挪移",
+      "type": "neigong",
+      "description": "明教绝学，可以转移敌人攻击，共有七层",
+      "power": 90,
+      "difficulty": 85,
+      "sect": "明教",
+      "effects": {
+        "deflect_chance": 0.4,
+        "counter_chance": 0.3
+      }
+    },
+    {
+      "id": "shaolin72",
+      "name": "少林七十二绝技",
+      "type": "quanzhang",
+      "description": "少林寺绝学，包含般若掌、大金刚掌、摩诃指等七十二门绝技",
+      "power": 90,
+      "difficulty": 95,
+      "sect": "少林",
+      "effects": {
+        "versatility": true,
+        "combo_chance": 0.3
+      }
+    },
+    {
+      "id": "lingboweibu",
+      "name": "凌波微步",
+      "type": "qinggong",
+      "description": "逍遥派轻功，步法精妙，可躲避攻击，行走如凌波仙子",
+      "power": 95,
+      "difficulty": 85,
+      "sect": "逍遥派",
+      "effects": {
+        "dodge_bonus": 40,
+        "speed_bonus": 30
+      }
+    },
+    {
+      "id": "douzhuanxingyi",
+      "name": "斗转星移",
+      "type": "qimen",
+      "description": "姑苏慕容家传绝学，以彼之道还施彼身",
+      "power": 90,
+      "difficulty": 90,
+      "sect": "姑苏慕容",
+      "effects": {
+        "reflect_chance": 0.5,
+        "counter_damage": 0.8
+      }
+    },
+    {
+      "id": "skill_0_1127",
+      "name": "绝顶内功",
+      "type": "neigong",
+      "description": "绝顶内功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_3_4394",
+      "name": "嫁衣神功",
+      "type": "neigong",
+      "description": "嫁衣神功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_4_9373",
+      "name": "神照经",
+      "type": "qimen",
+      "description": "神照经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_5_3000",
+      "name": "明玉功",
+      "type": "neigong",
+      "description": "明玉功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_6_2766",
+      "name": "金刚不坏神功",
+      "type": "neigong",
+      "description": "金刚不坏神功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_7_1735",
+      "name": "天魔秘",
+      "type": "qimen",
+      "description": "天魔秘，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_9_8614",
+      "name": "一流内功",
+      "type": "neigong",
+      "description": "一流内功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_12_5644",
+      "name": "九阴真经",
+      "type": "qimen",
+      "description": "九阴真经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_13_4494",
+      "name": "长生诀",
+      "type": "qimen",
+      "description": "长生诀，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_14_9146",
+      "name": "战神图录",
+      "type": "qimen",
+      "description": "战神图录，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_16_7432",
+      "name": "道心种魔大法",
+      "type": "qimen",
+      "description": "道心种魔大法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_18_5637",
+      "name": "神剑诀",
+      "type": "jianfa",
+      "description": "神剑诀，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_20_6002",
+      "name": "南天神拳",
+      "type": "quanzhang",
+      "description": "南天神拳，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_21_6744",
+      "name": "般若掌",
+      "type": "zhangfa",
+      "description": "般若掌，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_22_1113",
+      "name": "大金刚掌",
+      "type": "zhangfa",
+      "description": "大金刚掌，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_24_6645",
+      "name": "一阳指",
+      "type": "zhao",
+      "description": "一阳指，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_25_2979",
+      "name": "六脉神剑",
+      "type": "jianfa",
+      "description": "六脉神剑，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_27_9060",
+      "name": "摩诃指",
+      "type": "zhao",
+      "description": "摩诃指，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_28_3023",
+      "name": "拈花指",
+      "type": "zhao",
+      "description": "拈花指，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_29_5459",
+      "name": "踏雪无痕",
+      "type": "qimen",
+      "description": "踏雪无痕，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_31_5571",
+      "name": "神足经",
+      "type": "qimen",
+      "description": "神足经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_35_6576",
+      "name": "圣火令神功",
+      "type": "neigong",
+      "description": "圣火令神功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_36_8792",
+      "name": "天魔大法",
+      "type": "qimen",
+      "description": "天魔大法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_37_7432",
+      "name": "道心种魔大法",
+      "type": "qimen",
+      "description": "道心种魔大法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_38_7551",
+      "name": "刑遁术",
+      "type": "qimen",
+      "description": "刑遁术，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_39_5262",
+      "name": "紫气天罗",
+      "type": "qimen",
+      "description": "紫气天罗，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_40_1795",
+      "name": "剑罡同流",
+      "type": "jianfa",
+      "description": "剑罡同流，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_41_9151",
+      "name": "子午天罡",
+      "type": "qimen",
+      "description": "子午天罡，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_42_5932",
+      "name": "天心莲环",
+      "type": "qimen",
+      "description": "天心莲环，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_43_5350",
+      "name": "魔相诀",
+      "type": "qimen",
+      "description": "魔相诀，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_44_4239",
+      "name": "百变菱枪",
+      "type": "qimen",
+      "description": "百变菱枪，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_45_7564",
+      "name": "归魂十八爪",
+      "type": "zhao",
+      "description": "归魂十八爪，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_46_1235",
+      "name": "慈航剑典",
+      "type": "jianfa",
+      "description": "慈航剑典，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_47_4494",
+      "name": "长生诀",
+      "type": "qimen",
+      "description": "长生诀，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_48_9146",
+      "name": "战神图录",
+      "type": "qimen",
+      "description": "战神图录，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_50_2272",
+      "name": "玉女心经",
+      "type": "qimen",
+      "description": "玉女心经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_51_296",
+      "name": "玉女素心剑法",
+      "type": "jianfa",
+      "description": "玉女素心剑法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_52_5203",
+      "name": "天罗地网势",
+      "type": "qimen",
+      "description": "天罗地网势，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_53_3744",
+      "name": "不死印法",
+      "type": "qimen",
+      "description": "不死印法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_54_5015",
+      "name": "幻魔身法",
+      "type": "qimen",
+      "description": "幻魔身法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_55_2296",
+      "name": "七伤拳",
+      "type": "quanzhang",
+      "description": "七伤拳，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_56_216",
+      "name": "狮子吼",
+      "type": "qimen",
+      "description": "狮子吼，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_57_3442",
+      "name": "玄冥神掌",
+      "type": "zhangfa",
+      "description": "玄冥神掌，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_58_9295",
+      "name": "龙象般若功",
+      "type": "neigong",
+      "description": "龙象般若功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_59_4181",
+      "name": "五轮大法",
+      "type": "qimen",
+      "description": "五轮大法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_61_1925",
+      "name": "太玄经",
+      "type": "qimen",
+      "description": "太玄经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_62_9373",
+      "name": "神照经",
+      "type": "qimen",
+      "description": "神照经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_63_6792",
+      "name": "血刀刀法",
+      "type": "daofa",
+      "description": "血刀刀法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_64_9386",
+      "name": "铁掌功",
+      "type": "neigong",
+      "description": "铁掌功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_65_7789",
+      "name": "惊艳一枪",
+      "type": "qimen",
+      "description": "惊艳一枪，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_66_6811",
+      "name": "大悲掌",
+      "type": "zhangfa",
+      "description": "大悲掌，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_69_5735",
+      "name": "阿鼻道三刀",
+      "type": "daofa",
+      "description": "阿鼻道三刀，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_70_8513",
+      "name": "天忍剑法",
+      "type": "jianfa",
+      "description": "天忍剑法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_71_6645",
+      "name": "一阳指",
+      "type": "zhao",
+      "description": "一阳指，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_72_4699",
+      "name": "先天功",
+      "type": "neigong",
+      "description": "先天功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_73_7742",
+      "name": "天魔双斩",
+      "type": "qimen",
+      "description": "天魔双斩，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_74_7845",
+      "name": "天魔缎带",
+      "type": "qimen",
+      "description": "天魔缎带，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_75_6055",
+      "name": "龙凤双环",
+      "type": "qimen",
+      "description": "龙凤双环，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_76_23",
+      "name": "离别钩",
+      "type": "qimen",
+      "description": "离别钩，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_79_4394",
+      "name": "嫁衣神功",
+      "type": "neigong",
+      "description": "嫁衣神功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_80_9373",
+      "name": "神照经",
+      "type": "qimen",
+      "description": "神照经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_81_3000",
+      "name": "明玉功",
+      "type": "neigong",
+      "description": "明玉功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_82_2766",
+      "name": "金刚不坏神功",
+      "type": "neigong",
+      "description": "金刚不坏神功，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_83_1735",
+      "name": "天魔秘",
+      "type": "qimen",
+      "description": "天魔秘，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_87_5644",
+      "name": "九阴真经",
+      "type": "qimen",
+      "description": "九阴真经，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_88_4494",
+      "name": "长生诀",
+      "type": "qimen",
+      "description": "长生诀，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_89_9146",
+      "name": "战神图录",
+      "type": "qimen",
+      "description": "战神图录，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "skill_91_7432",
+      "name": "道心种魔大法",
+      "type": "qimen",
+      "description": "道心种魔大法，江湖绝学",
+      "power": 70,
+      "difficulty": 70,
+      "sect": "无",
+      "effects": {}
+    },
+    {
+      "id": "易筋经",
+      "name": "易筋经",
+      "type": "内功",
+      "source": "少林",
+      "level": 10,
+      "description": "少林镇寺之宝，佛门绝学",
+      "requirements": {},
+      "effects": "少林镇寺之宝，佛门绝学"
+    },
+    {
+      "id": "洗髓经",
+      "name": "洗髓经",
+      "type": "内功",
+      "source": "少林",
+      "level": 10,
+      "description": "少林绝学，脱胎换骨",
+      "requirements": {},
+      "effects": "少林绝学，脱胎换骨"
+    },
+    {
+      "id": "逍遥御风",
+      "name": "逍遥御风",
+      "type": "内功",
+      "source": "逍遥派",
+      "level": 10,
+      "description": "逍遥派至高心法",
+      "requirements": {},
+      "effects": "逍遥派至高心法"
+    },
+    {
+      "id": "吸星大法",
+      "name": "吸星大法",
+      "type": "内功",
+      "source": "笑傲江湖",
+      "level": 8,
+      "description": "吸取他人内力",
+      "requirements": {},
+      "effects": "吸取他人内力"
+    },
+    {
+      "id": "罗汉伏魔神功",
+      "name": "罗汉伏魔神功",
+      "type": "内功",
+      "source": "侠客行",
+      "level": 8,
+      "description": "少林绝学",
+      "requirements": {},
+      "effects": "少林绝学"
+    },
+    {
+      "id": "纯阳无极功",
+      "name": "纯阳无极功",
+      "type": "内功",
+      "source": "武当",
+      "level": 9,
+      "description": "武当张三丰所创",
+      "requirements": {},
+      "effects": "武当张三丰所创"
+    },
+    {
+      "id": "金刚童子功",
+      "name": "金刚童子功",
+      "type": "内功",
+      "source": "东厂",
+      "level": 7,
+      "description": "东厂魏忠贤所练",
+      "requirements": {},
+      "effects": "东厂魏忠贤所练"
+    },
+    {
+      "id": "天魔功",
+      "name": "天魔功",
+      "type": "内功",
+      "source": "大唐双龙传",
+      "level": 9,
+      "description": "阴癸派武功",
+      "requirements": {},
+      "effects": "阴癸派武功"
+    },
+    {
+      "id": "天地阴阳录",
+      "name": "天地阴阳录",
+      "type": "内功",
+      "source": "原创",
+      "level": 8,
+      "description": "男女皆可修炼",
+      "requirements": {},
+      "effects": "男女皆可修炼"
+    },
+    {
+      "id": "少林九阳功",
+      "name": "少林九阳功",
+      "type": "内功",
+      "source": "少林",
+      "level": 7,
+      "description": "少林九阳功",
+      "requirements": {},
+      "effects": "少林九阳功"
+    },
+    {
+      "id": "峨眉九阳功",
+      "name": "峨眉九阳功",
+      "type": "内功",
+      "source": "峨眉",
+      "level": 7,
+      "description": "峨眉九阳功",
+      "requirements": {},
+      "effects": "峨眉九阳功"
+    },
+    {
+      "id": "武当九阳功",
+      "name": "武当九阳功",
+      "type": "内功",
+      "source": "武当",
+      "level": 7,
+      "description": "武当九阳功",
+      "requirements": {},
+      "effects": "武当九阳功"
+    },
+    {
+      "id": "血刀经",
+      "name": "血刀经",
+      "type": "内功",
+      "source": "血刀门",
+      "level": 7,
+      "description": "血刀门武功",
+      "requirements": {},
+      "effects": "血刀门武功"
+    },
+    {
+      "id": "辟邪剑法",
+      "name": "辟邪剑法",
+      "type": "剑法",
+      "source": "笑傲江湖",
+      "level": 9,
+      "description": "速成剑法",
+      "requirements": {},
+      "effects": "速成剑法"
+    },
+    {
+      "id": "全真剑法",
+      "name": "全真剑法",
+      "type": "剑法",
+      "source": "全真教",
+      "level": 7,
+      "description": "全真教剑法",
+      "requirements": {},
+      "effects": "全真教剑法"
+    },
+    {
+      "id": "玉女剑法",
+      "name": "玉女剑法",
+      "type": "剑法",
+      "source": "古墓派",
+      "level": 8,
+      "description": "古墓派剑法",
+      "requirements": {},
+      "effects": "古墓派剑法"
+    },
+    {
+      "id": "玉箫剑法",
+      "name": "玉箫剑法",
+      "type": "剑法",
+      "source": "桃花岛",
+      "level": 8,
+      "description": "黄药师剑法",
+      "requirements": {},
+      "effects": "黄药师剑法"
+    },
+    {
+      "id": "落英神剑",
+      "name": "落英神剑",
+      "type": "剑法",
+      "source": "桃花岛",
+      "level": 8,
+      "description": "黄药师剑法",
+      "requirements": {},
+      "effects": "黄药师剑法"
+    },
+    {
+      "id": "达摩剑法",
+      "name": "达摩剑法",
+      "type": "剑法",
+      "source": "少林",
+      "level": 8,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "段家剑法",
+      "name": "段家剑法",
+      "type": "剑法",
+      "source": "大理",
+      "level": 7,
+      "description": "大理段氏剑法",
+      "requirements": {},
+      "effects": "大理段氏剑法"
+    },
+    {
+      "id": "龙城剑法",
+      "name": "龙城剑法",
+      "type": "剑法",
+      "source": "姑苏慕容",
+      "level": 7,
+      "description": "慕容氏剑法",
+      "requirements": {},
+      "effects": "慕容氏剑法"
+    },
+    {
+      "id": "玄阴剑法",
+      "name": "玄阴剑法",
+      "type": "剑法",
+      "source": "原创",
+      "level": 7,
+      "description": "阴柔剑法",
+      "requirements": {},
+      "effects": "阴柔剑法"
+    },
+    {
+      "id": "纯阳剑法",
+      "name": "纯阳剑法",
+      "type": "剑法",
+      "source": "原创",
+      "level": 7,
+      "description": "阳刚剑法",
+      "requirements": {},
+      "effects": "阳刚剑法"
+    },
+    {
+      "id": "名剑八式",
+      "name": "名剑八式",
+      "type": "剑法",
+      "source": "武当",
+      "level": 8,
+      "description": "张三丰剑法",
+      "requirements": {},
+      "effects": "张三丰剑法"
+    },
+    {
+      "id": "万剑诀",
+      "name": "万剑诀",
+      "type": "剑法",
+      "source": "武当",
+      "level": 8,
+      "description": "张三丰剑法",
+      "requirements": {},
+      "effects": "张三丰剑法"
+    },
+    {
+      "id": "飞仙剑法",
+      "name": "飞仙剑法",
+      "type": "剑法",
+      "source": "原创",
+      "level": 8,
+      "description": "飞仙剑法",
+      "requirements": {},
+      "effects": "飞仙剑法"
+    },
+    {
+      "id": "回风舞柳剑",
+      "name": "回风舞柳剑",
+      "type": "剑法",
+      "source": "原创",
+      "level": 7,
+      "description": "柳叶剑法",
+      "requirements": {},
+      "effects": "柳叶剑法"
+    },
+    {
+      "id": "燃木刀法",
+      "name": "燃木刀法",
+      "type": "刀法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "降魔刀法",
+      "name": "降魔刀法",
+      "type": "刀法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "慈悲刀",
+      "name": "慈悲刀",
+      "type": "刀法",
+      "source": "少林",
+      "level": 6,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "破戒刀法",
+      "name": "破戒刀法",
+      "type": "刀法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "飞仙刀法",
+      "name": "飞仙刀法",
+      "type": "刀法",
+      "source": "原创",
+      "level": 7,
+      "description": "飞仙刀法",
+      "requirements": {},
+      "effects": "飞仙刀法"
+    },
+    {
+      "id": "五虎断门刀",
+      "name": "五虎断门刀",
+      "type": "刀法",
+      "source": "江湖",
+      "level": 6,
+      "description": "江湖常见刀法",
+      "requirements": {},
+      "effects": "江湖常见刀法"
+    },
+    {
+      "id": "疯魔杖法",
+      "name": "疯魔杖法",
+      "type": "刀法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林杖法",
+      "requirements": {},
+      "effects": "少林杖法"
+    },
+    {
+      "id": "移花接玉",
+      "name": "移花接玉",
+      "type": "掌法",
+      "source": "绝代双骄",
+      "level": 9,
+      "description": "移花宫掌法",
+      "requirements": {},
+      "effects": "移花宫掌法"
+    },
+    {
+      "id": "白虹掌力",
+      "name": "白虹掌力",
+      "type": "掌法",
+      "source": "逍遥派",
+      "level": 8,
+      "description": "李秋水绝学",
+      "requirements": {},
+      "effects": "李秋水绝学"
+    },
+    {
+      "id": "空明拳",
+      "name": "空明拳",
+      "type": "拳法",
+      "source": "全真教",
+      "level": 8,
+      "description": "周伯通所创",
+      "requirements": {},
+      "effects": "周伯通所创"
+    },
+    {
+      "id": "黯然销魂掌",
+      "name": "黯然销魂掌",
+      "type": "掌法",
+      "source": "神雕侠侣",
+      "level": 9,
+      "description": "杨过所创",
+      "requirements": {},
+      "effects": "杨过所创"
+    },
+    {
+      "id": "蛤蟆功",
+      "name": "蛤蟆功",
+      "type": "掌法",
+      "source": "白驼山",
+      "level": 9,
+      "description": "欧阳锋绝学",
+      "requirements": {},
+      "effects": "欧阳锋绝学"
+    },
+    {
+      "id": "降魔掌",
+      "name": "降魔掌",
+      "type": "掌法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林绝技",
+      "requirements": {},
+      "effects": "少林绝技"
+    },
+    {
+      "id": "飞凤穿心掌",
+      "name": "飞凤穿心掌",
+      "type": "掌法",
+      "source": "峨眉",
+      "level": 7,
+      "description": "峨眉掌法",
+      "requirements": {},
+      "effects": "峨眉掌法"
+    },
+    {
+      "id": "铁砂掌",
+      "name": "铁砂掌",
+      "type": "掌法",
+      "source": "江湖",
+      "level": 5,
+      "description": "江湖常见掌法",
+      "requirements": {},
+      "effects": "江湖常见掌法"
+    },
+    {
+      "id": "霹雳手",
+      "name": "霹雳手",
+      "type": "掌法",
+      "source": "昆仑",
+      "level": 7,
+      "description": "昆仑掌法",
+      "requirements": {},
+      "effects": "昆仑掌法"
+    },
+    {
+      "id": "千手如来掌",
+      "name": "千手如来掌",
+      "type": "掌法",
+      "source": "少林",
+      "level": 8,
+      "description": "少林绝技",
+      "requirements": {},
+      "effects": "少林绝技"
+    },
+    {
+      "id": "七杀拳法",
+      "name": "七杀拳法",
+      "type": "拳法",
+      "source": "原创",
+      "level": 7,
+      "description": "杀伐拳法",
+      "requirements": {},
+      "effects": "杀伐拳法"
+    },
+    {
+      "id": "飞仙拳法",
+      "name": "飞仙拳法",
+      "type": "拳法",
+      "source": "原创",
+      "level": 7,
+      "description": "飞仙拳法",
+      "requirements": {},
+      "effects": "飞仙拳法"
+    },
+    {
+      "id": "参合指",
+      "name": "参合指",
+      "type": "指法",
+      "source": "姑苏慕容",
+      "level": 8,
+      "description": "慕容氏绝学",
+      "requirements": {},
+      "effects": "慕容氏绝学"
+    },
+    {
+      "id": "无相劫指",
+      "name": "无相劫指",
+      "type": "指法",
+      "source": "少林",
+      "level": 8,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "金刚指",
+      "name": "金刚指",
+      "type": "指法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "大力金刚指",
+      "name": "大力金刚指",
+      "type": "指法",
+      "source": "少林",
+      "level": 8,
+      "description": "少林绝技",
+      "requirements": {},
+      "effects": "少林绝技"
+    },
+    {
+      "id": "弹指神通",
+      "name": "弹指神通",
+      "type": "指法",
+      "source": "桃花岛",
+      "level": 8,
+      "description": "黄药师绝学",
+      "requirements": {},
+      "effects": "黄药师绝学"
+    },
+    {
+      "id": "幻阴指",
+      "name": "幻阴指",
+      "type": "指法",
+      "source": "原创",
+      "level": 7,
+      "description": "阴寒指法",
+      "requirements": {},
+      "effects": "阴寒指法"
+    },
+    {
+      "id": "灵犀一指",
+      "name": "灵犀一指",
+      "type": "指法",
+      "source": "陆小凤",
+      "level": 9,
+      "description": "陆小凤绝技",
+      "requirements": {},
+      "effects": "陆小凤绝技"
+    },
+    {
+      "id": "乾坤无影步",
+      "name": "乾坤无影步",
+      "type": "轻功",
+      "source": "葵花老祖",
+      "level": 8,
+      "description": "葵花轻功",
+      "requirements": {},
+      "effects": "葵花轻功"
+    },
+    {
+      "id": "九幽步",
+      "name": "九幽步",
+      "type": "轻功",
+      "source": "四大名捕",
+      "level": 7,
+      "description": "阴九幽轻功",
+      "requirements": {},
+      "effects": "阴九幽轻功"
+    },
+    {
+      "id": "浮尘步",
+      "name": "浮尘步",
+      "type": "轻功",
+      "source": "少林",
+      "level": 6,
+      "description": "少林轻功",
+      "requirements": {},
+      "effects": "少林轻功"
+    },
+    {
+      "id": "金雁功",
+      "name": "金雁功",
+      "type": "轻功",
+      "source": "全真教",
+      "level": 7,
+      "description": "全真轻功",
+      "requirements": {},
+      "effects": "全真轻功"
+    },
+    {
+      "id": "凤舞九天",
+      "name": "凤舞九天",
+      "type": "轻功",
+      "source": "陆小凤",
+      "level": 8,
+      "description": "陆小凤轻功",
+      "requirements": {},
+      "effects": "陆小凤轻功"
+    },
+    {
+      "id": "梯云纵",
+      "name": "梯云纵",
+      "type": "轻功",
+      "source": "武当",
+      "level": 8,
+      "description": "张三丰轻功",
+      "requirements": {},
+      "effects": "张三丰轻功"
+    },
+    {
+      "id": "一苇渡江",
+      "name": "一苇渡江",
+      "type": "轻功",
+      "source": "少林",
+      "level": 8,
+      "description": "达摩轻功",
+      "requirements": {},
+      "effects": "达摩轻功"
+    },
+    {
+      "id": "剑影步",
+      "name": "剑影步",
+      "type": "轻功",
+      "source": "独孤求败",
+      "level": 8,
+      "description": "独孤身法",
+      "requirements": {},
+      "effects": "独孤身法"
+    },
+    {
+      "id": "飞仙身法",
+      "name": "飞仙身法",
+      "type": "轻功",
+      "source": "原创",
+      "level": 7,
+      "description": "飞仙身法",
+      "requirements": {},
+      "effects": "飞仙身法"
+    },
+    {
+      "id": "龙爪手",
+      "name": "龙爪手",
+      "type": "爪法",
+      "source": "少林",
+      "level": 8,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "鹰爪功",
+      "name": "鹰爪功",
+      "type": "爪法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "千蛛万毒手",
+      "name": "千蛛万毒手",
+      "type": "爪法",
+      "source": "倚天屠龙记",
+      "level": 7,
+      "description": "毒爪功",
+      "requirements": {},
+      "effects": "毒爪功"
+    },
+    {
+      "id": "寂灭爪",
+      "name": "寂灭爪",
+      "type": "爪法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "因陀罗抓",
+      "name": "因陀罗抓",
+      "type": "爪法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "阴风搜魂手",
+      "name": "阴风搜魂手",
+      "type": "爪法",
+      "source": "四大名捕",
+      "level": 7,
+      "description": "阴九幽爪法",
+      "requirements": {},
+      "effects": "阴九幽爪法"
+    },
+    {
+      "id": "铁布衫",
+      "name": "铁布衫",
+      "type": "防御",
+      "source": "江湖",
+      "level": 5,
+      "description": "横练功夫",
+      "requirements": {},
+      "effects": "横练功夫"
+    },
+    {
+      "id": "金钟罩",
+      "name": "金钟罩",
+      "type": "防御",
+      "source": "江湖",
+      "level": 6,
+      "description": "横练功夫",
+      "requirements": {},
+      "effects": "横练功夫"
+    },
+    {
+      "id": "生死符",
+      "name": "生死符",
+      "type": "特殊",
+      "source": "逍遥派",
+      "level": 8,
+      "description": "天山童姥绝学",
+      "requirements": {},
+      "effects": "天山童姥绝学"
+    },
+    {
+      "id": "左右互搏",
+      "name": "左右互搏",
+      "type": "特殊",
+      "source": "周伯通",
+      "level": 8,
+      "description": "一心二用",
+      "requirements": {},
+      "effects": "一心二用"
+    },
+    {
+      "id": "擒龙功",
+      "name": "擒龙功",
+      "type": "特殊",
+      "source": "丐帮",
+      "level": 8,
+      "description": "乔峰绝学",
+      "requirements": {},
+      "effects": "乔峰绝学"
+    },
+    {
+      "id": "狮吼功",
+      "name": "狮吼功",
+      "type": "特殊",
+      "source": "少林",
+      "level": 7,
+      "description": "少林绝技",
+      "requirements": {},
+      "effects": "少林绝技"
+    },
+    {
+      "id": "袈裟伏魔功",
+      "name": "袈裟伏魔功",
+      "type": "特殊",
+      "source": "少林",
+      "level": 7,
+      "description": "少林七十二绝技",
+      "requirements": {},
+      "effects": "少林七十二绝技"
+    },
+    {
+      "id": "飞刀绝技",
+      "name": "飞刀绝技",
+      "type": "特殊",
+      "source": "小李飞刀",
+      "level": 10,
+      "description": "李寻欢绝学",
+      "requirements": {},
+      "effects": "李寻欢绝学"
+    },
+    {
+      "id": "唐门暗器手法",
+      "name": "唐门暗器手法",
+      "type": "特殊",
+      "source": "唐门",
+      "level": 8,
+      "description": "唐门绝学",
+      "requirements": {},
+      "effects": "唐门绝学"
+    },
+    {
+      "id": "螺旋九影",
+      "name": "螺旋九影",
+      "type": "特殊",
+      "source": "九阴真经",
+      "level": 8,
+      "description": "九阴真经武功",
+      "requirements": {},
+      "effects": "九阴真经武功"
+    },
+    {
+      "id": "罗汉拳",
+      "name": "罗汉拳",
+      "type": "拳法",
+      "source": "少林",
+      "level": 5,
+      "description": "少林入门拳法",
+      "requirements": {},
+      "effects": "少林入门拳法"
+    },
+    {
+      "id": "韦陀掌",
+      "name": "韦陀掌",
+      "type": "掌法",
+      "source": "少林",
+      "level": 5,
+      "description": "少林入门掌法",
+      "requirements": {},
+      "effects": "少林入门掌法"
+    },
+    {
+      "id": "伏虎拳",
+      "name": "伏虎拳",
+      "type": "拳法",
+      "source": "少林",
+      "level": 6,
+      "description": "少林拳法",
+      "requirements": {},
+      "effects": "少林拳法"
+    },
+    {
+      "id": "如影随形腿",
+      "name": "如影随形腿",
+      "type": "腿法",
+      "source": "少林",
+      "level": 7,
+      "description": "少林腿法",
+      "requirements": {},
+      "effects": "少林腿法"
+    },
+    {
+      "id": "须弥山掌",
+      "name": "须弥山掌",
+      "type": "掌法",
+      "source": "少林",
+      "level": 8,
+      "description": "少林绝技",
+      "requirements": {},
+      "effects": "少林绝技"
+    },
+    {
+      "id": "袖里乾坤",
+      "name": "袖里乾坤",
+      "type": "特殊",
+      "source": "少林",
+      "level": 8,
+      "description": "少林绝技",
+      "requirements": {},
+      "effects": "少林绝技"
+    },
+    {
+      "id": "天外飞仙",
+      "name": "天外飞仙",
+      "type": "剑法",
+      "source": "陆小凤",
+      "level": 10,
+      "description": "叶孤城绝学",
+      "requirements": {},
+      "effects": "叶孤城绝学"
+    },
+    {
+      "id": "一剑西来",
+      "name": "一剑西来",
+      "type": "剑法",
+      "source": "陆小凤",
+      "level": 10,
+      "description": "叶孤城剑法",
+      "requirements": {},
+      "effects": "叶孤城剑法"
+    },
+    {
+      "id": "吹雪剑法",
+      "name": "吹雪剑法",
+      "type": "剑法",
+      "source": "陆小凤",
+      "level": 10,
+      "description": "西门吹雪剑法",
+      "requirements": {},
+      "effects": "西门吹雪剑法"
+    },
+    {
+      "id": "快活剑法",
+      "name": "快活剑法",
+      "type": "剑法",
+      "source": "武林外史",
+      "level": 8,
+      "description": "快活城剑法",
+      "requirements": {},
+      "effects": "快活城剑法"
+    },
+    {
+      "id": "夺命十三剑",
+      "name": "夺命十三剑",
+      "type": "剑法",
+      "source": "三少爷的剑",
+      "level": 10,
+      "description": "燕十三剑法",
+      "requirements": {},
+      "effects": "燕十三剑法"
+    },
+    {
+      "id": "小李飞刀",
+      "name": "小李飞刀",
+      "type": "暗器",
+      "source": "多情剑客",
+      "level": 10,
+      "description": "李寻欢绝学",
+      "requirements": {},
+      "effects": "李寻欢绝学"
+    },
+    {
+      "id": "阿飞快剑",
+      "name": "阿飞快剑",
+      "type": "剑法",
+      "source": "多情剑客",
+      "level": 9,
+      "description": "阿飞剑法",
+      "requirements": {},
+      "effects": "阿飞剑法"
+    },
+    {
+      "id": "嵩阳铁剑",
+      "name": "嵩阳铁剑",
+      "type": "剑法",
+      "source": "多情剑客",
+      "level": 9,
+      "description": "郭嵩阳剑法",
+      "requirements": {},
+      "effects": "郭嵩阳剑法"
+    },
+    {
+      "id": "天机棒法",
+      "name": "天机棒法",
+      "type": "棍法",
+      "source": "多情剑客",
+      "level": 9,
+      "description": "天机老人棒法",
+      "requirements": {},
+      "effects": "天机老人棒法"
+    },
+    {
+      "id": "金钱镖法",
+      "name": "金钱镖法",
+      "type": "暗器",
+      "source": "多情剑客",
+      "level": 8,
+      "description": "上官金虹武功",
+      "requirements": {},
+      "effects": "上官金虹武功"
+    }
+  ]
+}

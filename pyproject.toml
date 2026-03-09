@@ -1,0 +1,72 @@
+[project]
+name = "zongwu-mud"
+version = "2.0.0"
+description = "综武MUD - 开局七侠镇，美酒换秘籍"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    # 核心依赖
+    "numpy",
+    "pydantic",
+    
+    # LLM相关
+    "openai>=1.0.0",
+    "httpx",
+    
+    # 数据库
+    "sqlite-vec>=0.1.0",
+
+    # 工具
+    "python-dotenv",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.0",
+    "pytest-asyncio",
+    "pytest-cov",
+    "black",
+    "isort",
+    "mypy",
+    "ruff",
+]
+
+[tool.uv]
+python-downloads = "automatic"
+managed = true
+
+[tool.black]
+line-length = 100
+target-version = ['py310']
+
+[tool.isort]
+profile = "black"
+line_length = 100
+
+[tool.mypy]
+python_version = "3.10"
+warn_return_any = true
+warn_unused_configs = true
+disallow_untyped_defs = true
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "N", "W", "UP", "B", "C4", "SIM"]
+ignore = ["E501", "UP009"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+python_files = ["test_*.py"]
+python_classes = ["Test*"]
+python_functions = ["test_*"]
+asyncio_mode = "auto"
+
+[dependency-groups]
+dev = [
+    "mypy>=1.19.1",
+    "pytest>=9.0.2",
+    "ruff>=0.15.2",
+]

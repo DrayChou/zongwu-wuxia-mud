@@ -1,0 +1,347 @@
+{
+  "version": "1.0",
+  "description": "扩展任务配置",
+  "quests": [
+    {
+      "id": "rescue_mission",
+      "name": "营救行动",
+      "type": "side",
+      "description": "一位武林前辈被东厂抓走了，需要你前去营救。",
+      "level_requirement": 20,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "infiltrate",
+          "location": "dongchang",
+          "description": "潜入东厂大牢"
+        },
+        {
+          "type": "defeat",
+          "target": "dongchang_guard",
+          "amount": 5,
+          "description": "击败东厂守卫"
+        },
+        {
+          "type": "escort",
+          "npc": "rescued_elder",
+          "to": "wudangshan",
+          "description": "护送前辈到武当山"
+        }
+      ],
+      "rewards": {
+        "exp": 2000,
+        "money": 1000,
+        "reputation": {
+          "wudang": 50,
+          "dongchang": -50
+        },
+        "skills": ["梯云纵"]
+      },
+      "time_limit_minutes": 60
+    },
+    {
+      "id": "treasure_hunt_advanced",
+      "name": "寻宝迷踪",
+      "type": "side",
+      "description": "传说在擂鼓山深处有一本失传已久的武功秘籍...",
+      "level_requirement": 30,
+      "prerequisites": ["mystery_of_xiaoyao"],
+      "objectives": [
+        {
+          "type": "solve_riddle",
+          "riddle": "山中有山，洞中有洞，子时见真章",
+          "description": "解开藏宝图谜题"
+        },
+        {
+          "type": "explore",
+          "location": "leigushan",
+          "hidden_area": "secret_cave",
+          "time_requirement": "子时",
+          "description": "在子时找到隐藏洞穴"
+        },
+        {
+          "type": "defeat",
+          "target": "guardian_beast",
+          "description": "击败守护兽"
+        }
+      ],
+      "rewards": {
+        "exp": 5000,
+        "money": 2000,
+        "items": ["taiji_book"],
+        "achievement": "treasure_hunter"
+      }
+    },
+    {
+      "id": "sect_war_preparation",
+      "name": "门派备战",
+      "type": "guild",
+      "description": "魔教蠢蠢欲动，各门派需要联手应对。",
+      "level_requirement": 40,
+      "prerequisites": ["joined_sect"],
+      "objectives": [
+        {
+          "type": "collect",
+          "item": "iron_ore",
+          "amount": 50,
+          "description": "收集铁矿打造兵器"
+        },
+        {
+          "type": "deliver",
+          "item": "message",
+          "target": "zhangsanfeng",
+          "description": "送信给张三丰"
+        },
+        {
+          "type": "spar",
+          "target": "wudang_disciple",
+          "amount": 10,
+          "description": "与武当弟子切磋10次"
+        }
+      ],
+      "rewards": {
+        "exp": 3000,
+        "sect_contribution": 200,
+        "reputation": {
+          "wudang": 30,
+          "shaolin": 30
+        }
+      }
+    },
+    {
+      "id": "master_apprentice",
+      "name": "师徒情深",
+      "type": "main",
+      "description": "一位绝世高手正在寻找传人...",
+      "level_requirement": 50,
+      "prerequisites": ["wudang_pilgrimage"],
+      "objectives": [
+        {
+          "type": "find",
+          "target": "hidden_master",
+          "description": "找到隐居的高人"
+        },
+        {
+          "type": "trial",
+          "trial_type": "endurance",
+          "description": "通过耐力考验"
+        },
+        {
+          "type": "trial",
+          "trial_type": "wisdom",
+          "description": "通过智慧考验"
+        },
+        {
+          "type": "choice",
+          "description": "选择接受传承的方式",
+          "choices": [
+            {
+              "id": "righteous",
+              "text": "以正道传承",
+              "rewards": {"skill": "九阳神功", "alignment": "good"}
+            },
+            {
+              "id": "pragmatic",
+              "text": "以实用为先",
+              "rewards": {"skill": "北冥神功", "alignment": "neutral"}
+            }
+          ]
+        }
+      ],
+      "rewards": {
+        "exp": 10000,
+        "title": "绝世传人"
+      }
+    },
+    {
+      "id": "legendary_weapon",
+      "name": "神兵传说",
+      "type": "legendary",
+      "description": "集齐材料，打造传说中的神兵利器。",
+      "level_requirement": 60,
+      "prerequisites": ["master_apprentice"],
+      "objectives": [
+        {
+          "type": "collect",
+          "item": "meteorite_iron",
+          "amount": 1,
+          "description": "寻找天外陨铁"
+        },
+        {
+          "type": "collect",
+          "item": "dragon_scale",
+          "amount": 5,
+          "description": "收集龙鳞"
+        },
+        {
+          "type": "craft",
+          "recipe": "legendary_sword",
+          "description": "在特定地点打造神兵"
+        }
+      ],
+      "rewards": {
+        "exp": 20000,
+        "item": "custom_legendary_weapon",
+        "achievement": "legendary_smith"
+      }
+    },
+    {
+      "id": "hero_meeting",
+      "name": "英雄大会",
+      "type": "main",
+      "description": "陆家庄召开英雄大会，各路豪杰齐聚一堂。",
+      "level_requirement": 40,
+      "prerequisites": ["wudang_pilgrimage"],
+      "objectives": [
+        {
+          "type": "travel",
+          "destination": "jingcheng",
+          "description": "前往陆家庄"
+        },
+        {
+          "type": "talk",
+          "target": "guojing",
+          "description": "与郭靖对话"
+        },
+        {
+          "type": "defeat",
+          "target": "challenger",
+          "amount": 3,
+          "description": "击败3名挑战者"
+        }
+      ],
+      "rewards": {
+        "exp": 8000,
+        "money": 3000,
+        "reputation": {
+          "jianghu": 100
+        },
+        "title": "武林新秀"
+      }
+    },
+    {
+      "id": "demons_subdual",
+      "name": "降魔卫道",
+      "type": "main",
+      "description": "魔教势力蠢蠢欲动，需要联合正道力量。",
+      "level_requirement": 45,
+      "prerequisites": ["hero_meeting"],
+      "objectives": [
+        {
+          "type": "travel",
+          "destination": "heimuya",
+          "description": "前往黑木崖"
+        },
+        {
+          "type": "defeat",
+          "target": "demonic_cultist",
+          "amount": 10,
+          "description": "击败10名魔教教徒"
+        }
+      ],
+      "rewards": {
+        "exp": 10000,
+        "money": 4000,
+        "reputation": {
+          "jianghu": 80
+        }
+      }
+    },
+    {
+      "id": "daily_meditation",
+      "name": "打坐修行",
+      "type": "daily",
+      "description": "每日打坐修炼内功，提升修为。",
+      "level_requirement": 10,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "collect",
+          "item": "meditation",
+          "amount": 1,
+          "description": "打坐10分钟"
+        }
+      ],
+      "rewards": {
+        "exp": 500
+      },
+      "repeatable": true,
+      "cooldown_hours": 24
+    },
+    {
+      "id": "escort_princess",
+      "name": "护送郡主",
+      "type": "escort",
+      "description": "护送蒙古郡主前往大都，路上可能有刺客。",
+      "level_requirement": 30,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "talk",
+          "target": "zhaomin",
+          "description": "与赵敏对话"
+        },
+        {
+          "type": "escort",
+          "npc": "zhaomin",
+          "to": "dad",
+          "description": "护送赵敏到大都"
+        }
+      ],
+      "rewards": {
+        "exp": 4000,
+        "money": 2000,
+        "relationships": {
+          "zhaomin": 30
+        }
+      },
+      "time_limit_minutes": 45
+    },
+    {
+      "id": "duel_challenge",
+      "name": "比武招亲",
+      "type": "side",
+      "description": "江湖中有人设下比武招亲擂台，胜者可得美人和财宝。",
+      "level_requirement": 25,
+      "prerequisites": [],
+      "objectives": [
+        {
+          "type": "defeat",
+          "target": "duelist",
+          "amount": 5,
+          "description": "连续击败5名对手"
+        }
+      ],
+      "rewards": {
+        "exp": 3500,
+        "money": 3000
+      }
+    },
+    {
+      "id": "kungfu_competition",
+      "name": "武林大会",
+      "type": "main",
+      "description": "十年一度的武林大会召开，决定天下第一。",
+      "level_requirement": 50,
+      "prerequisites": ["hero_meeting"],
+      "objectives": [
+        {
+          "type": "travel",
+          "destination": "shaolin",
+          "description": "前往少林寺"
+        },
+        {
+          "type": "defeat",
+          "target": "top_master",
+          "amount": 1,
+          "description": "击败上届冠军"
+        }
+      ],
+      "rewards": {
+        "exp": 20000,
+        "money": 10000,
+        "title": "武林盟主"
+      }
+    }
+  ]
+}

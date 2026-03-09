@@ -1,0 +1,1573 @@
+{
+  "version": "1.0",
+  "description": "经典武侠角色大全 - 金庸、古龙、梁羽生等",
+  "npcs": [
+    {
+      "id": "hongqigong",
+      "name": "洪七公",
+      "title": "九指神丐",
+      "age": 70,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "丐帮",
+      "position": "前任帮主",
+      "current_location": "qixiazhen",
+      "attributes": {
+        "strength": 95,
+        "agility": 90,
+        "constitution": 85,
+        "intelligence": 80,
+        "charm": 85
+      },
+      "skills": {
+        "降龙十八掌": 100,
+        "打狗棒法": 100,
+        "逍遥游": 90
+      },
+      "internal_skill": "先天功",
+      "internal_level": 9,
+      "personality": {
+        "正义": 100,
+        "勇敢": 95,
+        "贪婪": 20,
+        "忠诚": 90,
+        "智慧": 80,
+        "社交": 85
+      },
+      "dialogue": {
+        "greeting": "小叫花子，要不要尝尝老夫做的叫花鸡？",
+        "topics": ["美食", "丐帮", "降龙十八掌"]
+      }
+    },
+    {
+      "id": "ouyangfeng",
+      "name": "欧阳锋",
+      "title": "西毒",
+      "age": 65,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "白驼山",
+      "position": "山主",
+      "current_location": "shaolin",
+      "attributes": {
+        "strength": 95,
+        "agility": 90,
+        "constitution": 85,
+        "intelligence": 90,
+        "charm": 40
+      },
+      "skills": {
+        "蛤蟆功": 100,
+        "灵蛇拳": 95,
+        "透骨打穴": 90,
+        "逆练九阴": 85
+      },
+      "internal_skill": "蛤蟆功",
+      "internal_level": 10,
+      "personality": {
+        "正义": 20,
+        "勇敢": 90,
+        "贪婪": 90,
+        "忠诚": 30,
+        "智慧": 90,
+        "社交": 40
+      },
+      "dialogue": {
+        "greeting": "我是谁？我是谁？",
+        "topics": ["武功", "九阴真经", "白驼山"]
+      }
+    },
+    {
+      "id": "huangyaoshi",
+      "name": "黄药师",
+      "title": "东邪",
+      "age": 60,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "桃花岛",
+      "position": "岛主",
+      "current_location": "taohuadao",
+      "attributes": {
+        "strength": 90,
+        "agility": 95,
+        "constitution": 85,
+        "intelligence": 100,
+        "charm": 80
+      },
+      "skills": {
+        "弹指神通": 100,
+        "落英神剑掌": 100,
+        "碧海潮生曲": 95,
+        "奇门遁甲": 100
+      },
+      "internal_skill": "碧波心经",
+      "internal_level": 10,
+      "personality": {
+        "正义": 70,
+        "勇敢": 85,
+        "贪婪": 30,
+        "忠诚": 80,
+        "智慧": 100,
+        "社交": 50
+      },
+      "dialogue": {
+        "greeting": "世人皆称我东邪，你可知为何？",
+        "topics": ["奇门遁甲", "桃花岛", "音律"]
+      }
+    },
+    {
+      "id": "yideng",
+      "name": "段智兴",
+      "title": "南帝",
+      "age": 70,
+      "gender": "男",
+      "country": "大理",
+      "sect": "大理段氏",
+      "position": "皇帝",
+      "current_location": "dali",
+      "attributes": {
+        "strength": 85,
+        "agility": 90,
+        "constitution": 90,
+        "intelligence": 85,
+        "charm": 85
+      },
+      "skills": {
+        "一阳指": 100,
+        "先天功": 90,
+        "六脉神剑": 85
+      },
+      "internal_skill": "先天功",
+      "internal_level": 10,
+      "personality": {
+        "正义": 95,
+        "勇敢": 80,
+        "贪婪": 10,
+        "忠诚": 90,
+        "智慧": 90,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "阿弥陀佛，施主有礼了。",
+        "topics": ["佛法", "一阳指", "大理"]
+      }
+    },
+    {
+      "id": "wangchongyang",
+      "name": "王重阳",
+      "title": "中神通",
+      "age": 60,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "全真教",
+      "position": "掌教",
+      "current_location": "zhongnanshan",
+      "attributes": {
+        "strength": 95,
+        "agility": 90,
+        "constitution": 95,
+        "intelligence": 95,
+        "charm": 85
+      },
+      "skills": {
+        "先天功": 100,
+        "全真剑法": 100,
+        "天罡北斗阵": 100
+      },
+      "internal_skill": "先天功",
+      "internal_level": 10,
+      "personality": {
+        "正义": 100,
+        "勇敢": 95,
+        "贪婪": 5,
+        "忠诚": 100,
+        "智慧": 95,
+        "社交": 60
+      },
+      "dialogue": {
+        "greeting": "修道之人，不争不抢。",
+        "topics": ["道家", "先天功", "武林"]
+      }
+    },
+    {
+      "id": "linchaoying",
+      "name": "林朝英",
+      "title": "古墓派祖师",
+      "age": 50,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "古墓派",
+      "position": "祖师",
+      "current_location": "gumu",
+      "attributes": {
+        "strength": 90,
+        "agility": 95,
+        "constitution": 85,
+        "intelligence": 90,
+        "charm": 90
+      },
+      "skills": {
+        "玉女心经": 100,
+        "玉女剑法": 100,
+        "天罗地网势": 95,
+        "银索金铃": 90
+      },
+      "internal_skill": "玉女心经",
+      "internal_level": 10,
+      "personality": {
+        "正义": 80,
+        "勇敢": 85,
+        "贪婪": 20,
+        "忠诚": 70,
+        "智慧": 90,
+        "社交": 40
+      },
+      "dialogue": {
+        "greeting": "入我古墓者，需断情绝爱。",
+        "topics": ["玉女心经", "王重阳", "古墓"]
+      }
+    },
+    {
+      "id": "xiaolongnv",
+      "name": "小龙女",
+      "title": "古墓派掌门",
+      "age": 24,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "古墓派",
+      "position": "掌门",
+      "current_location": "gumu",
+      "attributes": {
+        "strength": 75,
+        "agility": 100,
+        "constitution": 80,
+        "intelligence": 80,
+        "charm": 100
+      },
+      "skills": {
+        "玉女心经": 100,
+        "玉女素心剑法": 100,
+        "天罗地网势": 95,
+        "左右互搏": 90
+      },
+      "internal_skill": "玉女心经",
+      "internal_level": 10,
+      "personality": {
+        "正义": 85,
+        "勇敢": 80,
+        "贪婪": 5,
+        "忠诚": 100,
+        "智慧": 75,
+        "社交": 30
+      },
+      "dialogue": {
+        "greeting": "......",
+        "topics": ["古墓", "杨过", "武功"]
+      }
+    },
+    {
+      "id": "huodu",
+      "name": "霍都",
+      "title": "蒙古王子",
+      "age": 30,
+      "gender": "男",
+      "country": "蒙元",
+      "sect": "密宗",
+      "position": "王子",
+      "current_location": "dad",
+      "attributes": {
+        "strength": 80,
+        "agility": 80,
+        "constitution": 75,
+        "intelligence": 70,
+        "charm": 60
+      },
+      "skills": {
+        "狂风迅雷功": 85,
+        "密宗武功": 80,
+        "扇法": 85
+      },
+      "internal_skill": "密宗心法",
+      "internal_level": 7,
+      "personality": {
+        "正义": 30,
+        "勇敢": 60,
+        "贪婪": 80,
+        "忠诚": 40,
+        "智慧": 60,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "哼，中原武林也不过如此。",
+        "topics": ["蒙古", "武功", "郭襄"]
+      }
+    },
+    {
+      "id": "jinlunfawang",
+      "name": "金轮法王",
+      "title": "蒙古国师",
+      "age": 55,
+      "gender": "男",
+      "country": "蒙元",
+      "sect": "密宗",
+      "position": "国师",
+      "current_location": "dad",
+      "attributes": {
+        "strength": 95,
+        "agility": 85,
+        "constitution": 90,
+        "intelligence": 85,
+        "charm": 60
+      },
+      "skills": {
+        "龙象般若功": 100,
+        "密宗大手印": 95,
+        "五轮大转": 90
+      },
+      "internal_skill": "龙象般若功",
+      "internal_level": 10,
+      "personality": {
+        "正义": 40,
+        "勇敢": 90,
+        "贪婪": 70,
+        "忠诚": 80,
+        "智慧": 85,
+        "社交": 60
+      },
+      "dialogue": {
+        "greeting": "中原武功，不值一提。",
+        "topics": ["龙象般若功", "蒙古", "武功"]
+      }
+    },
+    {
+      "id": "guoxiang",
+      "name": "郭襄",
+      "title": "峨眉祖师",
+      "age": 18,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "",
+      "position": "峨眉创始人",
+      "current_location": "shaolin",
+      "attributes": {
+        "strength": 60,
+        "agility": 80,
+        "constitution": 70,
+        "intelligence": 90,
+        "charm": 90
+      },
+      "skills": {
+        "九阳真经": 70,
+        "越女剑法": 85,
+        "桃花岛武功": 80,
+        "峨嵋九阳功": 90
+      },
+      "internal_skill": "峨嵋九阳功",
+      "internal_level": 8,
+      "personality": {
+        "正义": 90,
+        "勇敢": 85,
+        "贪婪": 20,
+        "忠诚": 95,
+        "智慧": 85,
+        "社交": 90
+      },
+      "dialogue": {
+        "greeting": "大哥哥，你知道杨过在哪里吗？",
+        "topics": ["杨过", "峨眉", "武功"]
+      }
+    },
+    {
+      "id": "zhaomin",
+      "name": "赵敏",
+      "title": "绍敏郡主",
+      "age": 20,
+      "gender": "女",
+      "country": "蒙元",
+      "sect": "",
+      "position": "郡主",
+      "current_location": "dad",
+      "attributes": {
+        "strength": 60,
+        "agility": 85,
+        "constitution": 65,
+        "intelligence": 100,
+        "charm": 95
+      },
+      "skills": {
+        "兰花拂穴手": 80,
+        "软鞭": 85,
+        "擒拿手": 80,
+        "天地同寿": 90
+      },
+      "internal_skill": "武当心法",
+      "internal_level": 6,
+      "personality": {
+        "正义": 60,
+        "勇敢": 90,
+        "贪婪": 50,
+        "忠诚": 85,
+        "智慧": 100,
+        "社交": 95
+      },
+      "dialogue": {
+        "greeting": "张无忌，你逃不出我的手掌心！",
+        "topics": ["张无忌", "郡主", "计谋"]
+      }
+    },
+    {
+      "id": "zhouzhiruo",
+      "name": "周芷若",
+      "title": "峨眉掌门",
+      "age": 22,
+      "gender": "女",
+      "country": "大元",
+      "sect": "峨眉派",
+      "position": "掌门",
+      "current_location": "emei",
+      "attributes": {
+        "strength": 70,
+        "agility": 85,
+        "constitution": 70,
+        "intelligence": 85,
+        "charm": 90
+      },
+      "skills": {
+        "九阴白骨爪": 95,
+        "白蟒鞭法": 90,
+        "峨眉剑法": 95,
+        "峨嵋九阳功": 85
+      },
+      "internal_skill": "峨嵋九阳功",
+      "internal_level": 8,
+      "personality": {
+        "正义": 50,
+        "勇敢": 70,
+        "贪婪": 60,
+        "忠诚": 60,
+        "智慧": 80,
+        "社交": 75
+      },
+      "dialogue": {
+        "greeting": "张无忌，你负了我！",
+        "topics": ["张无忌", "九阴真经", "峨眉"]
+      }
+    },
+    {
+      "id": "xiexun",
+      "name": "谢逊",
+      "title": "金毛狮王",
+      "age": 50,
+      "gender": "男",
+      "country": "蒙元",
+      "sect": "明教",
+      "position": "四大法王",
+      "current_location": "shaolin",
+      "attributes": {
+        "strength": 95,
+        "agility": 80,
+        "constitution": 90,
+        "intelligence": 75,
+        "charm": 60
+      },
+      "skills": {
+        "七伤拳": 100,
+        "狮子吼": 95,
+        "混元一气功": 90
+      },
+      "internal_skill": "混元一气功",
+      "internal_level": 9,
+      "personality": {
+        "正义": 50,
+        "勇敢": 95,
+        "贪婪": 40,
+        "忠诚": 80,
+        "智慧": 70,
+        "社交": 50
+      },
+      "dialogue": {
+        "greeting": "成昆！你在哪里！",
+        "topics": ["七伤拳", "成昆", "张无忌"]
+      }
+    },
+    {
+      "id": "linghuchong",
+      "name": "令狐冲",
+      "title": "华山掌门",
+      "age": 28,
+      "gender": "男",
+      "country": "大明",
+      "sect": "华山派",
+      "position": "掌门",
+      "current_location": "huashan",
+      "attributes": {
+        "strength": 85,
+        "agility": 90,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 90
+      },
+      "skills": {
+        "独孤九剑": 100,
+        "华山剑法": 95,
+        "吸星大法": 85,
+        "易筋经": 80
+      },
+      "internal_skill": "易筋经",
+      "internal_level": 8,
+      "personality": {
+        "正义": 85,
+        "勇敢": 90,
+        "贪婪": 20,
+        "忠诚": 85,
+        "智慧": 80,
+        "社交": 95
+      },
+      "dialogue": {
+        "greeting": "小师妹...师父...",
+        "topics": ["独孤九剑", "任盈盈", "华山"]
+      }
+    },
+    {
+      "id": "renwoxing",
+      "name": "任我行",
+      "title": "日月神教前教主",
+      "age": 60,
+      "gender": "男",
+      "country": "大明",
+      "sect": "日月神教",
+      "position": "前教主",
+      "current_location": "heimuya",
+      "attributes": {
+        "strength": 95,
+        "agility": 85,
+        "constitution": 90,
+        "intelligence": 90,
+        "charm": 80
+      },
+      "skills": {
+        "吸星大法": 100,
+        "葵花宝典": 90,
+        "日月神教武功": 95
+      },
+      "internal_skill": "吸星大法",
+      "internal_level": 10,
+      "personality": {
+        "正义": 40,
+        "勇敢": 95,
+        "贪婪": 80,
+        "忠诚": 60,
+        "智慧": 90,
+        "社交": 85
+      },
+      "dialogue": {
+        "greeting": "东方不败，本座回来了！",
+        "topics": ["吸星大法", "东方不败", "权力"]
+      }
+    },
+    {
+      "id": "renyingying",
+      "name": "任盈盈",
+      "title": "圣姑",
+      "age": 22,
+      "gender": "女",
+      "country": "大明",
+      "sect": "日月神教",
+      "position": "圣姑",
+      "current_location": "heimuya",
+      "attributes": {
+        "strength": 70,
+        "agility": 85,
+        "constitution": 70,
+        "intelligence": 90,
+        "charm": 95
+      },
+      "skills": {
+        "日月神教武功": 90,
+        "音律": 100,
+        "医术": 85
+      },
+      "internal_skill": "日月心法",
+      "internal_level": 8,
+      "personality": {
+        "正义": 80,
+        "勇敢": 85,
+        "贪婪": 30,
+        "忠诚": 95,
+        "智慧": 90,
+        "社交": 85
+      },
+      "dialogue": {
+        "greeting": "令狐冲，你终于来了。",
+        "topics": ["令狐冲", "音律", "父亲"]
+      }
+    },
+    {
+      "id": "zuolengchan",
+      "name": "左冷禅",
+      "title": "嵩山掌门",
+      "age": 55,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "嵩山派",
+      "position": "掌门",
+      "current_location": "songshan",
+      "attributes": {
+        "strength": 90,
+        "agility": 85,
+        "constitution": 90,
+        "intelligence": 85,
+        "charm": 70
+      },
+      "skills": {
+        "寒冰真气": 100,
+        "嵩山剑法": 100,
+        "大嵩阳神掌": 95
+      },
+      "internal_skill": "寒冰真气",
+      "internal_level": 10,
+      "personality": {
+        "正义": 30,
+        "勇敢": 85,
+        "贪婪": 90,
+        "忠诚": 40,
+        "智慧": 85,
+        "社交": 75
+      },
+      "dialogue": {
+        "greeting": "五岳剑派，唯我嵩山独尊！",
+        "topics": ["五岳剑派", "寒冰真气", "权力"]
+      }
+    },
+    {
+      "id": "yuelingshan",
+      "name": "岳不群",
+      "title": "君子剑",
+      "age": 50,
+      "gender": "男",
+      "country": "大明",
+      "sect": "华山派",
+      "position": "掌门",
+      "current_location": "huashan",
+      "attributes": {
+        "strength": 85,
+        "agility": 85,
+        "constitution": 80,
+        "intelligence": 90,
+        "charm": 80
+      },
+      "skills": {
+        "辟邪剑法": 100,
+        "华山剑法": 95,
+        "紫霞神功": 95
+      },
+      "internal_skill": "辟邪剑法",
+      "internal_level": 10,
+      "personality": {
+        "正义": 20,
+        "勇敢": 60,
+        "贪婪": 95,
+        "忠诚": 30,
+        "智慧": 90,
+        "社交": 85
+      },
+      "dialogue": {
+        "greeting": "华山派岳不群，见过各位朋友。",
+        "topics": ["华山", "五岳", "君子"]
+      }
+    },
+    {
+      "id": "ningzhongze",
+      "name": "宁中则",
+      "title": "华山女侠",
+      "age": 45,
+      "gender": "女",
+      "country": "大明",
+      "sect": "华山派",
+      "position": "掌门夫人",
+      "current_location": "huashan",
+      "attributes": {
+        "strength": 80,
+        "agility": 80,
+        "constitution": 80,
+        "intelligence": 80,
+        "charm": 85
+      },
+      "skills": {
+        "华山剑法": 90,
+        "紫霞神功": 85,
+        "玉女剑十九式": 90
+      },
+      "internal_skill": "紫霞神功",
+      "internal_level": 8,
+      "personality": {
+        "正义": 90,
+        "勇敢": 85,
+        "贪婪": 20,
+        "忠诚": 95,
+        "智慧": 80,
+        "社交": 75
+      },
+      "dialogue": {
+        "greeting": "冲儿，你回来了...",
+        "topics": ["令狐冲", "华山", "灵珊"]
+      }
+    },
+    {
+      "id": "tianboguang",
+      "name": "田伯光",
+      "title": "万里独行",
+      "age": 35,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "采花大盗",
+      "current_location": "qixiazhen",
+      "attributes": {
+        "strength": 80,
+        "agility": 95,
+        "constitution": 80,
+        "intelligence": 70,
+        "charm": 60
+      },
+      "skills": {
+        "快刀": 90,
+        "轻功": 95,
+        "采花术": 100
+      },
+      "internal_skill": "基础内功",
+      "internal_level": 7,
+      "personality": {
+        "正义": 30,
+        "勇敢": 70,
+        "贪婪": 80,
+        "忠诚": 50,
+        "智慧": 60,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "小尼姑，哪里跑！",
+        "topics": ["美女", "轻功", "仪琳"]
+      }
+    },
+    {
+      "id": "fengqingyang",
+      "name": "风清扬",
+      "title": "剑宗传人",
+      "age": 80,
+      "gender": "男",
+      "country": "大明",
+      "sect": "华山派",
+      "position": "剑宗长老",
+      "current_location": "huashan",
+      "attributes": {
+        "strength": 85,
+        "agility": 90,
+        "constitution": 80,
+        "intelligence": 95,
+        "charm": 80
+      },
+      "skills": {
+        "独孤九剑": 100,
+        "华山剑法": 100,
+        "破气式": 100
+      },
+      "internal_skill": "华山心法",
+      "internal_level": 10,
+      "personality": {
+        "正义": 85,
+        "勇敢": 90,
+        "贪婪": 10,
+        "忠诚": 80,
+        "智慧": 95,
+        "社交": 40
+      },
+      "dialogue": {
+        "greeting": "小子，想学独孤九剑吗？",
+        "topics": ["独孤九剑", "华山", "剑宗"]
+      }
+    },
+    {
+      "id": "xiangwentian",
+      "name": "向问天",
+      "title": "天王老子",
+      "age": 50,
+      "gender": "男",
+      "country": "大明",
+      "sect": "日月神教",
+      "position": "光明右使",
+      "current_location": "heimuya",
+      "attributes": {
+        "strength": 90,
+        "agility": 90,
+        "constitution": 90,
+        "intelligence": 85,
+        "charm": 85
+      },
+      "skills": {
+        "吸功入地小法": 95,
+        "日月神教武功": 95,
+        "刀法": 90
+      },
+      "internal_skill": "日月心法",
+      "internal_level": 9,
+      "personality": {
+        "正义": 70,
+        "勇敢": 100,
+        "贪婪": 40,
+        "忠诚": 95,
+        "智慧": 85,
+        "社交": 90
+      },
+      "dialogue": {
+        "greeting": "天王老子向问天，谁都不怕！",
+        "topics": ["任我行", "令狐冲", "江湖"]
+      }
+    },
+    {
+      "id": "miejue",
+      "name": "灭绝师太",
+      "title": "峨眉掌门",
+      "age": 60,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "峨眉派",
+      "position": "掌门",
+      "current_location": "emei",
+      "attributes": {
+        "strength": 85,
+        "agility": 80,
+        "constitution": 85,
+        "intelligence": 80,
+        "charm": 50
+      },
+      "skills": {
+        "峨眉九阳功": 95,
+        "灭绝双剑": 95,
+        "佛光普照": 90
+      },
+      "internal_skill": "峨眉九阳功",
+      "internal_level": 9,
+      "personality": {
+        "正义": 90,
+        "勇敢": 90,
+        "贪婪": 20,
+        "忠诚": 95,
+        "智慧": 75,
+        "社交": 40
+      },
+      "dialogue": {
+        "greeting": "魔教妖人，人人得而诛之！",
+        "topics": ["峨眉", "魔教", "倚天剑"]
+      }
+    },
+    {
+      "id": "xuzhu",
+      "name": "虚竹",
+      "title": "灵鹫宫主",
+      "age": 25,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "灵鹫宫",
+      "position": "宫主",
+      "current_location": "tianshan",
+      "attributes": {
+        "strength": 90,
+        "agility": 85,
+        "constitution": 95,
+        "intelligence": 60,
+        "charm": 70
+      },
+      "skills": {
+        "天山六阳掌": 100,
+        "天山折梅手": 100,
+        "生死符": 100,
+        "小无相功": 95
+      },
+      "internal_skill": "小无相功",
+      "internal_level": 10,
+      "personality": {
+        "正义": 95,
+        "勇敢": 70,
+        "贪婪": 10,
+        "忠诚": 100,
+        "智慧": 60,
+        "社交": 60
+      },
+      "dialogue": {
+        "greeting": "阿弥陀佛，小僧...不对，在下虚竹。",
+        "topics": ["天山", "梦姑", "武功"]
+      }
+    },
+    {
+      "id": "duanyu",
+      "name": "段誉",
+      "title": "大理世子",
+      "age": 22,
+      "gender": "男",
+      "country": "大理",
+      "sect": "大理段氏",
+      "position": "世子",
+      "current_location": "dali",
+      "attributes": {
+        "strength": 50,
+        "agility": 90,
+        "constitution": 80,
+        "intelligence": 90,
+        "charm": 95
+      },
+      "skills": {
+        "六脉神剑": 100,
+        "凌波微步": 100,
+        "北冥神功": 95,
+        "一阳指": 85
+      },
+      "internal_skill": "北冥神功",
+      "internal_level": 9,
+      "personality": {
+        "正义": 90,
+        "勇敢": 60,
+        "贪婪": 10,
+        "忠诚": 95,
+        "智慧": 85,
+        "社交": 80
+      },
+      "dialogue": {
+        "greeting": "神仙姐姐...啊不，这位姑娘有礼了。",
+        "topics": ["神仙姐姐", "六脉神剑", "王语嫣"]
+      }
+    },
+    {
+      "id": "wangyuyan",
+      "name": "王语嫣",
+      "title": "神仙姐姐",
+      "age": 20,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "",
+      "position": "",
+      "current_location": "leigushan",
+      "attributes": {
+        "strength": 30,
+        "agility": 50,
+        "constitution": 50,
+        "intelligence": 100,
+        "charm": 100
+      },
+      "skills": {
+        "武学全解": 100,
+        "过目不忘": 100
+      },
+      "internal_skill": "基础内功",
+      "internal_level": 3,
+      "personality": {
+        "正义": 80,
+        "勇敢": 40,
+        "贪婪": 10,
+        "忠诚": 90,
+        "智慧": 100,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "这位公子，你的招式有破绽...",
+        "topics": ["武学", "表哥", "藏书"]
+      }
+    },
+    {
+      "id": "murongfu",
+      "name": "慕容复",
+      "title": "南慕容",
+      "age": 28,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "姑苏慕容",
+      "position": "公子",
+      "current_location": "suzhou",
+      "attributes": {
+        "strength": 90,
+        "agility": 90,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 85
+      },
+      "skills": {
+        "斗转星移": 100,
+        "参合指": 95,
+        "慕容家剑法": 95,
+        "百家武学": 90
+      },
+      "internal_skill": "斗转星移",
+      "internal_level": 9,
+      "personality": {
+        "正义": 50,
+        "勇敢": 85,
+        "贪婪": 80,
+        "忠诚": 60,
+        "智慧": 85,
+        "社交": 80
+      },
+      "dialogue": {
+        "greeting": "以彼之道，还施彼身！",
+        "topics": ["复国", "斗转星移", "北乔峰"]
+      }
+    },
+    {
+      "id": "dingchunqiu",
+      "name": "丁春秋",
+      "title": "星宿老仙",
+      "age": 60,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "星宿派",
+      "position": "掌门",
+      "current_location": "xingxiu",
+      "attributes": {
+        "strength": 85,
+        "agility": 85,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 60
+      },
+      "skills": {
+        "化功大法": 95,
+        "星宿毒功": 100,
+        "三笑逍遥散": 95
+      },
+      "internal_skill": "化功大法",
+      "internal_level": 9,
+      "personality": {
+        "正义": 10,
+        "勇敢": 70,
+        "贪婪": 95,
+        "忠诚": 20,
+        "智慧": 80,
+        "社交": 85
+      },
+      "dialogue": {
+        "greeting": "星宿老仙，法力无边！",
+        "topics": ["化功大法", "逍遥派", "毒功"]
+      }
+    },
+    {
+      "id": "you Tanzhi",
+      "name": "游坦之",
+      "title": "庄聚贤",
+      "age": 25,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "丐帮",
+      "position": "帮主",
+      "current_location": "shaolin",
+      "attributes": {
+        "strength": 85,
+        "agility": 75,
+        "constitution": 90,
+        "intelligence": 50,
+        "charm": 40
+      },
+      "skills": {
+        "易筋经": 95,
+        "冰蚕毒掌": 90,
+        "腐尸毒": 85
+      },
+      "internal_skill": "易筋经",
+      "internal_level": 9,
+      "personality": {
+        "正义": 40,
+        "勇敢": 60,
+        "贪婪": 60,
+        "忠诚": 30,
+        "智慧": 40,
+        "社交": 50
+      },
+      "dialogue": {
+        "greeting": "阿紫姑娘...你在哪里...",
+        "topics": ["阿紫", "易筋经", "聚贤庄"]
+      }
+    },
+    {
+      "id": "ahzi",
+      "name": "阿紫",
+      "title": "星宿派弟子",
+      "age": 18,
+      "gender": "女",
+      "country": "大辽",
+      "sect": "星宿派",
+      "position": "弟子",
+      "current_location": "shangjing",
+      "attributes": {
+        "strength": 60,
+        "agility": 85,
+        "constitution": 60,
+        "intelligence": 75,
+        "charm": 80
+      },
+      "skills": {
+        "星宿毒功": 85,
+        "暗器": 90,
+        "易容": 80
+      },
+      "internal_skill": "星宿心法",
+      "internal_level": 6,
+      "personality": {
+        "正义": 20,
+        "勇敢": 70,
+        "贪婪": 70,
+        "忠诚": 40,
+        "智慧": 70,
+        "社交": 75
+      },
+      "dialogue": {
+        "greeting": "姐夫，带我去玩嘛！",
+        "topics": ["姐夫", "星宿派", "姐姐"]
+      }
+    },
+    {
+      "id": "kangmin",
+      "name": "康敏",
+      "title": "马夫人",
+      "age": 30,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "",
+      "position": "",
+      "current_location": "qixiazhen",
+      "attributes": {
+        "strength": 40,
+        "agility": 60,
+        "constitution": 50,
+        "intelligence": 85,
+        "charm": 90
+      },
+      "skills": {
+        "魅惑": 95,
+        "心机": 100,
+        "毒计": 90
+      },
+      "internal_skill": "基础内功",
+      "internal_level": 4,
+      "personality": {
+        "正义": 10,
+        "勇敢": 50,
+        "贪婪": 90,
+        "忠诚": 20,
+        "智慧": 85,
+        "社交": 90
+      },
+      "dialogue": {
+        "greeting": "乔帮主，你看我美吗？",
+        "topics": ["乔峰", "复仇", "美貌"]
+      }
+    },
+    {
+      "id": "quanzhen",
+      "name": "全真七子",
+      "title": "全真七子",
+      "age": 50,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "全真教",
+      "position": "长老",
+      "current_location": "zhongnanshan",
+      "attributes": {
+        "strength": 85,
+        "agility": 80,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 75
+      },
+      "skills": {
+        "全真剑法": 90,
+        "天罡北斗阵": 100,
+        "全真心法": 90
+      },
+      "internal_skill": "全真心法",
+      "internal_level": 8,
+      "personality": {
+        "正义": 90,
+        "勇敢": 85,
+        "贪婪": 20,
+        "忠诚": 95,
+        "智慧": 85,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "天罡北斗阵，结阵！",
+        "topics": ["全真教", "师父", "道家"]
+      }
+    },
+    {
+      "id": "chengjisihan",
+      "name": "成吉思汗",
+      "title": "一代天骄",
+      "age": 60,
+      "gender": "男",
+      "country": "蒙元",
+      "sect": "",
+      "position": "大汗",
+      "current_location": "dad",
+      "attributes": {
+        "strength": 95,
+        "agility": 85,
+        "constitution": 95,
+        "intelligence": 90,
+        "charm": 95
+      },
+      "skills": {
+        "骑射": 100,
+        "兵法": 100,
+        "摔跤": 95
+      },
+      "internal_skill": "蒙古心法",
+      "internal_level": 10,
+      "personality": {
+        "正义": 60,
+        "勇敢": 100,
+        "贪婪": 80,
+        "忠诚": 90,
+        "智慧": 95,
+        "社交": 90
+      },
+      "dialogue": {
+        "greeting": "朕的江山，无人能敌！",
+        "topics": ["蒙古", "征战", "郭靖"]
+      }
+    },
+    {
+      "id": "guojing",
+      "name": "郭靖",
+      "title": "北侠",
+      "age": 35,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "丐帮",
+      "position": "帮主",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 95,
+        "agility": 70,
+        "constitution": 90,
+        "intelligence": 60,
+        "charm": 80
+      },
+      "skills": {
+        "降龙十八掌": 100,
+        "九阴真经": 90,
+        "左右互搏": 85,
+        "空明拳": 80
+      },
+      "internal_skill": "九阴真经",
+      "internal_level": 10,
+      "personality": {
+        "正义": 100,
+        "勇敢": 100,
+        "贪婪": 10,
+        "忠诚": 100,
+        "智慧": 60,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "这位朋友，可需要帮忙？",
+        "topics": ["武功", "侠义", "江湖"]
+      }
+    },
+    {
+      "id": "huangrong",
+      "name": "黄蓉",
+      "title": "女中诸葛",
+      "age": 32,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "桃花岛",
+      "position": "岛主之女",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 50,
+        "agility": 85,
+        "constitution": 60,
+        "intelligence": 100,
+        "charm": 95
+      },
+      "skills": {
+        "打狗棒法": 100,
+        "桃花岛武功": 90,
+        "五行八卦": 100,
+        "厨艺": 100
+      },
+      "internal_skill": "桃花岛心法",
+      "internal_level": 9,
+      "personality": {
+        "正义": 85,
+        "勇敢": 75,
+        "贪婪": 30,
+        "忠诚": 90,
+        "智慧": 100,
+        "社交": 95
+      },
+      "dialogue": {
+        "greeting": "这位公子/姑娘，有何贵干？",
+        "topics": ["美食", "奇门遁甲", "桃花岛"]
+      }
+    },
+    {
+      "id": "yangguo",
+      "name": "杨过",
+      "title": "神雕大侠",
+      "age": 28,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "古墓派",
+      "position": "传人",
+      "current_location": "wudangshan",
+      "attributes": {
+        "strength": 90,
+        "agility": 95,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 90
+      },
+      "skills": {
+        "黯然销魂掌": 100,
+        "玄铁剑法": 95,
+        "玉女心经": 90,
+        "九阴真经": 85
+      },
+      "internal_skill": "黯然心法",
+      "internal_level": 10,
+      "personality": {
+        "正义": 80,
+        "勇敢": 95,
+        "贪婪": 20,
+        "忠诚": 100,
+        "智慧": 85,
+        "社交": 75
+      },
+      "dialogue": {
+        "greeting": "...有什么事吗？",
+        "topics": ["神雕", "小龙女", "武功"]
+      }
+    },
+    {
+      "id": "zhangwuji",
+      "name": "张无忌",
+      "title": "明教教主",
+      "age": 25,
+      "gender": "男",
+      "country": "大元",
+      "sect": "明教",
+      "position": "教主",
+      "current_location": "shaolin",
+      "attributes": {
+        "strength": 85,
+        "agility": 80,
+        "constitution": 95,
+        "intelligence": 80,
+        "charm": 85
+      },
+      "skills": {
+        "九阳神功": 100,
+        "乾坤大挪移": 95,
+        "太极拳": 90,
+        "圣火令武功": 85
+      },
+      "internal_skill": "九阳神功",
+      "internal_level": 10,
+      "personality": {
+        "正义": 90,
+        "勇敢": 80,
+        "贪婪": 15,
+        "忠诚": 85,
+        "智慧": 75,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "江湖恩怨，何时能了...",
+        "topics": ["明教", "医术", "太极拳"]
+      }
+    },
+    {
+      "id": "lixunhuan",
+      "name": "李寻欢",
+      "title": "小李飞刀",
+      "age": 40,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "游侠",
+      "current_location": "qixiazhen",
+      "attributes": {
+        "strength": 60,
+        "agility": 90,
+        "constitution": 70,
+        "intelligence": 95,
+        "charm": 90
+      },
+      "skills": {
+        "小李飞刀": 100,
+        "轻功": 90,
+        "点穴": 85
+      },
+      "internal_skill": "心法",
+      "internal_level": 9,
+      "personality": {
+        "正义": 85,
+        "勇敢": 85,
+        "贪婪": 10,
+        "忠诚": 80,
+        "智慧": 95,
+        "社交": 80
+      },
+      "dialogue": {
+        "greeting": "来，喝一杯？",
+        "topics": ["飞刀", "美酒", "友情"]
+      }
+    },
+    {
+      "id": "shangguan",
+      "name": "上官金虹",
+      "title": "金钱帮帮主",
+      "age": 50,
+      "gender": "男",
+      "country": "大明",
+      "sect": "金钱帮",
+      "position": "帮主",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 90,
+        "agility": 85,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 70
+      },
+      "skills": {
+        "龙凤双环": 100,
+        "暗器": 90
+      },
+      "internal_skill": "金钱心法",
+      "internal_level": 9,
+      "personality": {
+        "正义": 30,
+        "勇敢": 90,
+        "贪婪": 90,
+        "忠诚": 40,
+        "智慧": 85,
+        "社交": 60
+      },
+      "dialogue": {
+        "greeting": "有钱能使鬼推磨，你有吗？",
+        "topics": ["金钱", "权力", "武功"]
+      }
+    },
+    {
+      "id": "yinggu",
+      "name": "瑛姑",
+      "title": "神算子",
+      "age": 55,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "",
+      "position": "",
+      "current_location": "baihuagu",
+      "attributes": {
+        "strength": 70,
+        "agility": 75,
+        "constitution": 70,
+        "intelligence": 90,
+        "charm": 70
+      },
+      "skills": {
+        "五行奇门": 95,
+        "泥鳅功": 90,
+        "数学": 100
+      },
+      "internal_skill": "泥鳅功",
+      "internal_level": 8,
+      "personality": {
+        "正义": 60,
+        "勇敢": 70,
+        "贪婪": 40,
+        "忠诚": 50,
+        "智慧": 95,
+        "社交": 60
+      },
+      "dialogue": {
+        "greeting": "周伯通，你这老顽童！",
+        "topics": ["周伯通", "段皇爷", "孩子"]
+      }
+    },
+    {
+      "id": "laodenuo",
+      "name": "劳德诺",
+      "title": "嵩山派卧底",
+      "age": 45,
+      "gender": "男",
+      "country": "大明",
+      "sect": "嵩山派",
+      "position": "卧底",
+      "current_location": "huashan",
+      "attributes": {
+        "strength": 80,
+        "agility": 75,
+        "constitution": 80,
+        "intelligence": 75,
+        "charm": 60
+      },
+      "skills": {
+        "嵩山剑法": 85,
+        "华山剑法": 80,
+        "卧底术": 95
+      },
+      "internal_skill": "嵩山心法",
+      "internal_level": 7,
+      "personality": {
+        "正义": 20,
+        "勇敢": 50,
+        "贪婪": 80,
+        "忠诚": 30,
+        "智慧": 70,
+        "社交": 75
+      },
+      "dialogue": {
+        "greeting": "大师兄...师父叫你去...",
+        "topics": ["嵩山", "师父", "华山"]
+      }
+    },
+    {
+      "id": "yilin",
+      "name": "仪琳",
+      "title": "恒山小师妹",
+      "age": 18,
+      "gender": "女",
+      "country": "大明",
+      "sect": "恒山派",
+      "position": "弟子",
+      "current_location": "hengshan",
+      "attributes": {
+        "strength": 50,
+        "agility": 60,
+        "constitution": 60,
+        "intelligence": 70,
+        "charm": 85
+      },
+      "skills": {
+        "恒山剑法": 80,
+        "佛法": 90,
+        "医术": 75
+      },
+      "internal_skill": "恒山心法",
+      "internal_level": 6,
+      "personality": {
+        "正义": 95,
+        "勇敢": 60,
+        "贪婪": 5,
+        "忠诚": 95,
+        "智慧": 70,
+        "社交": 60
+      },
+      "dialogue": {
+        "greeting": "阿弥陀佛...令狐师兄...",
+        "topics": ["令狐冲", "佛法", "恒山"]
+      }
+    }
+  ]
+}

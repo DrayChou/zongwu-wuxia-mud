@@ -1,0 +1,210 @@
+{
+  "version": "1.0",
+  "description": "NPC对话模板配置",
+  "intent_patterns": {
+    "greeting": {
+      "patterns": ["你好", "您好", "嗨", "hello", "hi", "在吗", "有人在吗", "请教", "打扰了"],
+      "weight": 1.0
+    },
+    "who_are_you": {
+      "patterns": ["你是谁", "你叫", "什么名字", "阁下是", "阁下何人", "尊姓大名", "怎么称呼"],
+      "weight": 1.0
+    },
+    "where_are_you": {
+      "patterns": ["这是哪里", "什么地方", "在哪", "此处是", "这是何地"],
+      "weight": 1.0
+    },
+    "ask_help": {
+      "patterns": ["帮帮我", "请教", "求教", "帮忙", "求助", "请指点"],
+      "weight": 1.0
+    },
+    "small_talk": {
+      "patterns": ["闲聊", "聊聊", "说话", "聊天", "最近如何", "近况如何"],
+      "weight": 1.0
+    },
+    "ask_skill": {
+      "patterns": ["武功", "学艺", "拜师", "请教", "学", "传授", "武艺", "功夫", "绝招"],
+      "weight": 1.0
+    },
+    "ask_quest": {
+      "patterns": ["任务", "事情", "帮忙", "委托", "有何差遣", "需要做什么"],
+      "weight": 1.0
+    },
+    "goodbye": {
+      "patterns": ["再见", "告辞", "走了", "拜拜", "bye", "后会有期", "就此别过"],
+      "weight": 1.0
+    },
+    "ask_location": {
+      "patterns": ["怎么去", "在哪里", "怎么走", "如何去", "路途", "方向"],
+      "weight": 1.0
+    },
+    "give_gift": {
+      "patterns": ["送礼", "礼物", "奉上", "敬献", "这点心意", "请笑纳"],
+      "weight": 1.0
+    },
+    "ask_rumor": {
+      "patterns": ["传闻", "听说", "消息", "江湖", "最近发生什么", "有何新闻"],
+      "weight": 1.0
+    }
+  },
+  "templates": {
+    "greeting": {
+      "friendly": [
+        "{npc_name}热情地说道：「{player_name}，好久不见，近来可好？」",
+        "{npc_name}笑着拱手：「这不是{player_name}吗？幸会幸会！」",
+        "{npc_name}眼前一亮：「{player_name}，来得正好，我正想找人聊天呢！」"
+      ],
+      "neutral": [
+        "{npc_name}点了点头：「{player_name}，有何贵干？」",
+        "{npc_name}看了你一眼：「这位朋友，有什么事？」",
+        "{npc_name}平静地说道：「阁下是{player_name}吧？有事请说。」"
+      ],
+      "hostile": [
+        "{npc_name}皱了皱眉：「又是你，有什么事快说。」",
+        "{npc_name}冷淡地说道：「{player_name}，有话快说。」",
+        "{npc_name}哼了一声：「你来做什么？」"
+      ]
+    },
+    "who_are_you": {
+      "with_title": [
+        "{npc_name}抱拳道：「在下{npc_name}{npc_title}，{npc_sect}门下。」",
+        "{npc_name}微微一笑：「江湖人称{npc_title}，正是区区在下。」",
+        "{npc_name}自豪地说道：「{npc_title}{npc_name}，{npc_sect}弟子。」"
+      ],
+      "without_title": [
+        "{npc_name}拱手道：「在下{npc_name}，一介江湖散人。」",
+        "{npc_name}淡淡地说道：「我叫{npc_name}，江湖上的无名小卒罢了。」",
+        "{npc_name}说道：「在下{npc_name}，在{npc_sect}学艺多年。」"
+      ]
+    },
+    "where_are_you": [
+      "{npc_name}答道：「这里是{location}，{location_description}」",
+      "{npc_name}指着四周说道：「此处便是{location}。」",
+      "{npc_name}介绍道：「这里是{location}，{player_name}可要小心，这地方{location_danger}」"
+    ],
+    "ask_help": {
+      "willing": [
+        "{npc_name}豪爽地说道：「有什么事尽管说，能帮的我一定帮！」",
+        "{npc_name}点头道：「{player_name}但说无妨，在下定当尽力。」",
+        "{npc_name}微笑道：「你我交情不错，有什么难处尽管开口。」"
+      ],
+      "reluctant": [
+        "{npc_name}犹豫了一下：「这个...要看是什么事了。」",
+        "{npc_name}说道：「先说说看是什么事吧。」",
+        "{npc_name}皱眉道：「我最近也有要事在身...」"
+      ],
+      "refuse": [
+        "{npc_name}摇头道：「抱歉，这事我帮不了。」",
+        "{npc_name}说道：「这个忙恐怕帮不了，另请高明吧。」",
+        "{npc_name}冷冷地说道：「我没空管你的闲事。」"
+      ]
+    },
+    "small_talk": {
+      "weather": [
+        "{npc_name}看了看天：「这天气{weather}，{weather_comment}」",
+        "{npc_name}叹了口气：「{weather}的日子，{weather_comment}」"
+      ],
+      "jianghu": [
+        "{npc_name}压低声音：「听说最近江湖上不太平，{rumor}」",
+        "{npc_name}神秘地说道：「{player_name}可知道，最近{rumor}」",
+        "{npc_name}叹气道：「这江湖啊，{rumor}」"
+      ],
+      "personal": [
+        "{npc_name}感慨道：「我在这{location}住了多年，{personal_story}」",
+        "{npc_name}回忆道：「说起来，{personal_story}」",
+        "{npc_name}笑了笑：「既然{player_name}有兴趣，我就说说...{personal_story}」"
+      ]
+    },
+    "ask_skill": {
+      "teach_willing": [
+        "{npc_name}说道：「我看你骨骼清奇，是个练武的好材料。这{skill_name}我可以教你。」",
+        "{npc_name}点头道：「{player_name}有心学武，这{skill_name}我便传授给你。」",
+        "{npc_name}微笑道：「既然你这么诚心，我就教你{skill_name}吧。」"
+      ],
+      "teach_need_quest": [
+        "{npc_name}摇头道：「{skill_name}是本门绝学，不可轻传。不过...如果你{quest_condition}，我可以考虑。」",
+        "{npc_name}说道：「想学{skill_name}？可以，但你要先{quest_condition}」",
+        "{npc_name}沉吟道：「{skill_name}...不是不能教，但你得先证明自己有这个资格。{quest_condition}」"
+      ],
+      "teach_need_relationship": [
+        "{npc_name}摆手道：「{skill_name}乃是本门秘传，你我交情尚浅，不便传授。」",
+        "{npc_name}摇头：「现在教你{skill_name}还为时过早，等你我关系更进一步再说吧。」",
+        "{npc_name}说道：「{skill_name}不能轻易传人，你先和我多相处相处。」"
+      ],
+      "no_skill": [
+        "{npc_name}苦笑道：「我自己武功平平，哪有什么可教你的。」",
+        "{npc_name}摇头道：「我的武功上不了台面，你还是另请高明吧。」",
+        "{npc_name}说道：「我这点三脚猫功夫，教了也是误人子弟。」"
+      ]
+    },
+    "goodbye": {
+      "friendly": [
+        "{npc_name}拱手道：「后会有期，{player_name}路上小心！」",
+        "{npc_name}笑道：「下次再来找我喝酒！」",
+        "{npc_name}挥手：「一路顺风，常来坐坐！」"
+      ],
+      "neutral": [
+        "{npc_name}点了点头：「告辞。」",
+        "{npc_name}说道：「后会有期。」",
+        "{npc_name}拱了拱手：「慢走。」"
+      ],
+      "hostile": [
+        "{npc_name}冷冷地说道：「不送。」",
+        "{npc_name}哼了一声：「走吧。」",
+        "{npc_name}转身不再理你。"
+      ]
+    }
+  },
+  "dialogue_options": {
+    "default": [
+      {"id": "chat", "text": "闲聊", "icon": "💬", "min_relationship": -100},
+      {"id": "ask", "text": "询问", "icon": "❓", "min_relationship": -20},
+      {"id": "learn", "text": "请教武功", "icon": "⚔️", "min_relationship": 10, "require_skill": true},
+      {"id": "gift", "text": "赠送礼物", "icon": "🎁", "min_relationship": 30},
+      {"id": "friend", "text": "结为好友", "icon": "🤝", "min_relationship": 50},
+      {"id": "join", "text": "加入门派", "icon": "🏯", "min_relationship": 60, "require_sect": true, "require_position": ["掌门", "长老", "堂主"]}
+    ],
+    "merchant": [
+      {"id": "buy", "text": "购买", "icon": "🛒", "min_relationship": -100},
+      {"id": "sell", "text": "出售", "icon": "💰", "min_relationship": -100},
+      {"id": "chat", "text": "闲聊", "icon": "💬", "min_relationship": -20}
+    ],
+    "healer": [
+      {"id": "heal", "text": "治疗", "icon": "💊", "min_relationship": -100},
+      {"id": "buy", "text": "买药", "icon": "🧪", "min_relationship": -100},
+      {"id": "chat", "text": "闲聊", "icon": "💬", "min_relationship": -20}
+    ]
+  },
+  "free_talk_keywords": {
+    "武功": [
+      "{npc_name}答道：「武功一道，贵在坚持。没有捷径可走。」",
+      "{npc_name}说道：「武功高低不重要，重要的是用之正则正。」",
+      "{npc_name}感慨：「练武不练功，到老一场空啊。」"
+    ],
+    "江湖": [
+      "{npc_name}感叹道：「江湖险恶，人心更险。你要多加小心。」",
+      "{npc_name}说道：「人在江湖，身不由己。」",
+      "{npc_name}摇了摇头：「这江湖，从来就不是讲道理的地方。」"
+    ],
+    "酒": [
+      "{npc_name}眼睛一亮：「说到酒，同福客栈的女儿红不错。」",
+      "{npc_name}舔了舔嘴唇：「好酒啊...可惜现在不方便喝。」",
+      "{npc_name}笑道：「酒逢知己千杯少，来，干了这一杯！」"
+    ],
+    "钱": [
+      "{npc_name}摇摇头：「钱财乃身外之物，武功才是立身之本。」",
+      "{npc_name}说道：「君子爱财，取之有道。」",
+      "{npc_name}叹了口气：「没钱寸步难行，但有钱也不是万能的。」"
+    ],
+    "门派": [
+      "{npc_name}说道：「{npc_sect}的功夫讲究的是...唉，跟你说这个做什么。」",
+      "{npc_name}自豪地说：「我{npc_sect}在江湖上也是有一号的！」",
+      "{npc_name}感慨：「{npc_sect}的规矩多，但都是为了弟子好。」"
+    ],
+    "师傅": [
+      "{npc_name}恭敬地说道：「我师父他老人家...那真是一代宗师。」",
+      "{npc_name}叹气：「师父领进门，修行在个人。」",
+      "{npc_name}说道：「恩师教诲，终生难忘。」"
+    ]
+  }
+}

@@ -1,0 +1,195 @@
+{
+  "version": "1.0",
+  "description": "更多武侠门派配置",
+  "sects": [
+    {
+      "id": "huashan",
+      "name": "华山派",
+      "description": "五岳剑派之首，以剑法闻名。分为气宗和剑宗两脉。",
+      "founder": "郝大通",
+      "location": "huashan",
+      "alignment": "正义",
+      "specialties": ["剑法", "内功"],
+      "entry_requirements": {
+        "min_level": 10,
+        "max_evil": 50
+      },
+      "ranks": [
+        {"level": 1, "title": "入门弟子", "benefits": ["华山剑法", "基础内功"]},
+        {"level": 2, "title": "正式弟子", "benefits": ["太岳三青峰", "紫霞神功入门"]},
+        {"level": 3, "title": "真传弟子", "benefits": ["紫霞神功", "夺命连环三仙剑"]},
+        {"level": 4, "title": "长老", "benefits": ["独孤九剑(剑宗)", "管理权限"]},
+        {"level": 5, "title": "掌门", "benefits": ["全派管理权"]}
+      ],
+      "skills": ["华山剑法", "太岳三青峰", "紫霞神功", "夺命连环三仙剑", "独孤九剑"],
+      "branch": ["气宗", "剑宗"]
+    },
+    {
+      "id": "emei",
+      "name": "峨眉派",
+      "description": "郭襄女侠所创，佛门剑派，多为女弟子。",
+      "founder": "郭襄",
+      "location": "emei",
+      "alignment": "正义",
+      "specialties": ["剑法", "掌法", "佛法"],
+      "entry_requirements": {
+        "min_level": 10,
+        "gender_preference": "女"
+      },
+      "ranks": [
+        {"level": 1, "title": "俗家弟子", "benefits": ["峨眉剑法"]},
+        {"level": 2, "title": "出家弟子", "benefits": ["峨眉九阳功"]},
+        {"level": 3, "title": "护法", "benefits": ["四象掌", "佛光普照"]},
+        {"level": 4, "title": "长老", "benefits": ["金顶九式"]},
+        {"level": 5, "title": "掌门", "benefits": ["全派管理权"]}
+      ],
+      "skills": ["峨眉剑法", "峨眉九阳功", "四象掌", "佛光普照", "金顶九式"]
+    },
+    {
+      "id": "quanzhen",
+      "name": "全真教",
+      "description": "王重阳所创，天下第一教门，道家正宗。",
+      "founder": "王重阳",
+      "location": "zhongnanshan",
+      "alignment": "正义",
+      "specialties": ["内功", "剑法", "轻功"],
+      "entry_requirements": {
+        "min_level": 15,
+        "max_evil": 30
+      },
+      "ranks": [
+        {"level": 1, "title": "道童", "benefits": ["全真剑法", "基础内功"]},
+        {"level": 2, "title": "道士", "benefits": ["全真心法"]},
+        {"level": 3, "title": "真人", "benefits": ["先天功", "一气化三清"]},
+        {"level": 4, "title": "道长", "benefits": ["天罡北斗阵"]},
+        {"level": 5, "title": "掌教", "benefits": ["全真管理权"]}
+      ],
+      "skills": ["全真剑法", "全真心法", "先天功", "一气化三清", "天罡北斗阵"]
+    },
+    {
+      "id": "taohua",
+      "name": "桃花岛",
+      "description": "东邪黄药师所创，奇门遁甲天下无双。",
+      "founder": "黄药师",
+      "location": "taohuadao",
+      "alignment": "中立",
+      "specialties": ["奇门", "掌法", "箫技"],
+      "entry_requirements": {
+        "min_level": 20,
+        "min_intelligence": 80,
+        "special_quest": "破解桃花阵"
+      },
+      "ranks": [
+        {"level": 1, "title": "记名弟子", "benefits": ["碧波掌法"]},
+        {"level": 2, "title": "入室弟子", "benefits": ["桃花岛医术", "奇门遁甲"]},
+        {"level": 3, "title": "真传弟子", "benefits": ["弹指神通", "落英神剑掌"]},
+        {"level": 4, "title": "岛主亲传", "benefits": ["碧海潮生曲", "五行大挪移"]},
+        {"level": 5, "title": "岛主", "benefits": ["全岛管理权"]}
+      ],
+      "skills": ["碧波掌法", "弹指神通", "落英神剑掌", "碧海潮生曲", "奇门遁甲"]
+    },
+    {
+      "id": "gumu",
+      "name": "古墓派",
+      "description": "林朝英所创，隐居终南山古墓，武功以轻灵见长。",
+      "founder": "林朝英",
+      "location": "gumu",
+      "alignment": "中立",
+      "specialties": ["轻功", "剑法", "暗器"],
+      "entry_requirements": {
+        "min_level": 15,
+        "special_condition": "需发誓终身不嫁/不娶，或找到伴侣同修"
+      },
+      "ranks": [
+        {"level": 1, "title": "侍女/侍童", "benefits": ["天罗地网势", "玉女剑法"]},
+        {"level": 2, "title": "弟子", "benefits": ["玉女心经", "银索金铃"]},
+        {"level": 3, "title": "传人", "benefits": ["黯然销魂掌", "全真剑法克制"]},
+        {"level": 4, "title": "掌门弟子", "benefits": ["玉女素心剑法"]},
+        {"level": 5, "title": "掌门", "benefits": ["古墓管理权"]}
+      ],
+      "skills": ["玉女剑法", "玉女心经", "天罗地网势", "黯然销魂掌", "玉女素心剑法"]
+    },
+    {
+      "id": "tianshan",
+      "name": "天山派",
+      "description": "天山童姥所创灵鹫宫，以天山折梅手等绝技闻名。",
+      "founder": "天山童姥",
+      "location": "tianshan",
+      "alignment": "中立",
+      "specialties": ["掌法", "内功", "暗器"],
+      "entry_requirements": {
+        "min_level": 25
+      },
+      "ranks": [
+        {"level": 1, "title": "九天九部", "benefits": ["天山六阳掌基础"]},
+        {"level": 2, "title": "钧天部首领", "benefits": ["天山六阳掌", "天山折梅手"]},
+        {"level": 3, "title": "尊主亲传", "benefits": ["八荒六合唯我独尊功"]},
+        {"level": 4, "title": "副尊主", "benefits": ["生死符解法", "管理权"]},
+        {"level": 5, "title": "尊主", "benefits": ["灵鹫宫管理权"]}
+      ],
+      "skills": ["天山六阳掌", "天山折梅手", "八荒六合唯我独尊功", "生死符"]
+    },
+    {
+      "id": "mingjiao",
+      "name": "明教",
+      "description": "波斯传入中土，光明顶总坛，四大法王威震江湖。",
+      "founder": "波斯传入",
+      "location": "guangmingding",
+      "alignment": "中立",
+      "specialties": ["内功", "奇门", "圣火令武功"],
+      "entry_requirements": {
+        "min_level": 20
+      },
+      "ranks": [
+        {"level": 1, "title": "教众", "benefits": ["明教基础武功"]},
+        {"level": 2, "title": "香主", "benefits": ["乾坤大挪移第一层"]},
+        {"level": 3, "title": "法王", "benefits": ["乾坤大挪移第三层", "圣火令武功"]},
+        {"level": 4, "title": "光明使者", "benefits": ["乾坤大挪移第五层"]},
+        {"level": 5, "title": "教主", "benefits": ["乾坤大挪移第七层", "教主权杖"]}
+      ],
+      "skills": ["乾坤大挪移", "圣火令武功", "光明拳", "大九天手"]
+    },
+    {
+      "id": "juedaizhuang",
+      "name": "绝代山庄",
+      "description": "古龙世界中的神秘势力，高手云集。",
+      "founder": "神秘",
+      "location": "juedaizhuang",
+      "alignment": "中立",
+      "specialties": ["剑法", "轻功", "暗器"],
+      "entry_requirements": {
+        "min_level": 30,
+        "special_condition": "需通过严格考验"
+      },
+      "ranks": [
+        {"level": 1, "title": "外门弟子", "benefits": ["山庄基础剑法"]},
+        {"level": 2, "title": "内门弟子", "benefits": ["上乘轻功"]},
+        {"level": 3, "title": "核心弟子", "benefits": ["独门剑法", "暗器手法"]},
+        {"level": 4, "title": "长老", "benefits": ["绝学传授"]},
+        {"level": 5, "title": "庄主", "benefits": ["山庄管理权"]}
+      ],
+      "skills": ["山庄剑法", "上乘轻功", "独门暗器", "绝世剑法"]
+    },
+    {
+      "id": "baihuagu",
+      "name": "百花谷",
+      "description": "周伯通与瑛姑隐居之地，武功自成一派。",
+      "founder": "周伯通",
+      "location": "baihuagu",
+      "alignment": "中立",
+      "specialties": ["双手互搏", "空明拳", "玩闹武学"],
+      "entry_requirements": {
+        "min_level": 20,
+        "special_condition": "心地纯真，不拘泥于世俗"
+      },
+      "ranks": [
+        {"level": 1, "title": "玩伴", "benefits": ["空明拳"]},
+        {"level": 2, "title": "好友", "benefits": ["双手互搏", "七十二路空明拳"]},
+        {"level": 3, "title": "忘年交", "benefits": ["九阴真经(部分)"]},
+        {"level": 4, "title": "传人", "benefits": ["左右互搏精义"]},
+        {"level": 5, "title": "谷主", "benefits": ["谷主管理权"]}
+      ],
+      "skills": ["空明拳", "双手互搏", "七十二路空明拳"]
+    }
+  ]
+}

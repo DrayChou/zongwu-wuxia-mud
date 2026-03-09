@@ -1,0 +1,286 @@
+{
+  "version": "1.0",
+  "description": "综武世界扩展物品 - 采集材料、消耗品等",
+  "items": [
+    {
+      "id": "iron_ore",
+      "name": "铁矿石",
+      "type": "material",
+      "quality": "common",
+      "description": "常见的铁矿石，可用于锻造",
+      "stackable": true,
+      "price": 10
+    },
+    {
+      "id": "copper_ore",
+      "name": "铜矿石",
+      "type": "material",
+      "quality": "common",
+      "description": "铜红色的矿石，用途广泛",
+      "stackable": true,
+      "price": 15
+    },
+    {
+      "id": "silver_ore",
+      "name": "银矿石",
+      "type": "material",
+      "quality": "uncommon",
+      "description": "闪烁着银光的珍贵矿石",
+      "stackable": true,
+      "price": 50
+    },
+    {
+      "id": "gold_ore",
+      "name": "金矿石",
+      "type": "material",
+      "quality": "rare",
+      "description": "极为珍贵的金矿，可用于打造高级装备",
+      "stackable": true,
+      "price": 200
+    },
+    {
+      "id": "gem",
+      "name": "宝石",
+      "type": "material",
+      "quality": "epic",
+      "description": "璀璨夺目的宝石，可镶嵌于装备",
+      "stackable": true,
+      "price": 500
+    },
+    {
+      "id": "carp",
+      "name": "鲤鱼",
+      "type": "consumable",
+      "quality": "common",
+      "description": "新鲜的鲤鱼，可食用恢复体力",
+      "stackable": true,
+      "effects": {"hunger": 20, "stamina": 10},
+      "price": 20
+    },
+    {
+      "id": "grass_carp",
+      "name": "草鱼",
+      "type": "consumable",
+      "quality": "common",
+      "description": "常见的草鱼，味道鲜美",
+      "stackable": true,
+      "effects": {"hunger": 15, "stamina": 5},
+      "price": 15
+    },
+    {
+      "id": "old_boot",
+      "name": "旧靴子",
+      "type": "misc",
+      "quality": "common",
+      "description": "不知是谁丢弃的旧靴子，没什么用处",
+      "stackable": true,
+      "price": 1
+    },
+    {
+      "id": "snow_lotus_fish",
+      "name": "雪莲鱼",
+      "type": "consumable",
+      "quality": "rare",
+      "description": "生长于天山的珍稀鱼类，有药用价值",
+      "stackable": true,
+      "effects": {"hp": 50, "mp": 30},
+      "price": 100
+    },
+    {
+      "id": "golden_fish",
+      "name": "金鱼",
+      "type": "consumable",
+      "quality": "epic",
+      "description": "通体金色的神奇鱼类，据说能增加福缘",
+      "stackable": true,
+      "effects": {"hp": 100, "luck": 1},
+      "price": 300
+    },
+    {
+      "id": "herb_common",
+      "name": "普通草药",
+      "type": "material",
+      "quality": "common",
+      "description": "常见的草药，可用于炼制丹药",
+      "stackable": true,
+      "price": 5
+    },
+    {
+      "id": "herb_ginseng",
+      "name": "人参",
+      "type": "material",
+      "quality": "uncommon",
+      "description": "珍贵的人参，大补之物",
+      "stackable": true,
+      "effects": {"hp": 50},
+      "price": 100
+    },
+    {
+      "id": "herb_mystic",
+      "name": "灵草",
+      "type": "material",
+      "quality": "rare",
+      "description": "吸收天地灵气的草药，炼丹佳品",
+      "stackable": true,
+      "price": 200
+    },
+    {
+      "id": "herb_immortal",
+      "name": "仙草",
+      "type": "material",
+      "quality": "epic",
+      "description": "传说中的仙草，有起死回生之效",
+      "stackable": true,
+      "effects": {"hp": 200, "mp": 100},
+      "price": 1000
+    },
+    {
+      "id": "detox_pill",
+      "name": "解毒丹",
+      "type": "consumable",
+      "quality": "uncommon",
+      "description": "可解一般毒素的丹药",
+      "stackable": true,
+      "effects": {"remove_poison": true},
+      "price": 50
+    },
+    {
+      "id": "silver",
+      "name": "银两",
+      "type": "misc",
+      "quality": "common",
+      "description": "通用货币",
+      "stackable": true,
+      "price": 1
+    },
+    {
+      "id": "demonic_manual",
+      "name": "魔教秘籍",
+      "type": "book",
+      "quality": "rare",
+      "description": "记载邪派武功的残破秘籍",
+      "stackable": true,
+      "price": 200
+    },
+    {
+      "id": "wolf_fang",
+      "name": "狼牙",
+      "type": "material",
+      "quality": "common",
+      "description": "锋利的狼牙，可用于制作饰品",
+      "stackable": true,
+      "price": 15
+    },
+    {
+      "id": "wolf_pelt",
+      "name": "狼皮",
+      "type": "material",
+      "quality": "common",
+      "description": "保暖的狼皮",
+      "stackable": true,
+      "price": 20
+    },
+    {
+      "id": "meat",
+      "name": "兽肉",
+      "type": "consumable",
+      "quality": "common",
+      "description": "新鲜的兽肉",
+      "stackable": true,
+      "effects": {"hunger": 30},
+      "price": 10
+    },
+    {
+      "id": "tiger_bone",
+      "name": "虎骨",
+      "type": "material",
+      "quality": "uncommon",
+      "description": "珍贵的虎骨，入药佳品",
+      "stackable": true,
+      "price": 100
+    },
+    {
+      "id": "tiger_pelt",
+      "name": "虎皮",
+      "type": "material",
+      "quality": "rare",
+      "description": "威风凛凛的虎皮",
+      "stackable": true,
+      "price": 200
+    },
+    {
+      "id": "snake_gall",
+      "name": "蛇胆",
+      "type": "material",
+      "quality": "uncommon",
+      "description": "苦涩的蛇胆，有明目之效",
+      "stackable": true,
+      "price": 50
+    },
+    {
+      "id": "snake_skin",
+      "name": "蛇皮",
+      "type": "material",
+      "quality": "common",
+      "description": "光滑的蛇皮",
+      "stackable": true,
+      "price": 20
+    },
+    {
+      "id": "shuriken",
+      "name": "手里剑",
+      "type": "weapon",
+      "quality": "uncommon",
+      "description": "忍者使用的暗器",
+      "stackable": true,
+      "attributes": {"attack": 5},
+      "price": 30
+    },
+    {
+      "id": "smoke_bomb",
+      "name": "烟雾弹",
+      "type": "consumable",
+      "quality": "common",
+      "description": "释放烟雾便于逃脱",
+      "stackable": true,
+      "effects": {"escape_bonus": 50},
+      "price": 50
+    },
+    {
+      "id": "poison_powder",
+      "name": "毒粉",
+      "type": "consumable",
+      "quality": "uncommon",
+      "description": "可使武器淬毒",
+      "stackable": true,
+      "price": 80
+    },
+    {
+      "id": "secret_letter",
+      "name": "密信",
+      "type": "quest",
+      "quality": "common",
+      "description": "一封神秘的信件",
+      "stackable": false,
+      "price": 0
+    },
+    {
+      "id": "demon_heart",
+      "name": "魔心",
+      "type": "material",
+      "quality": "epic",
+      "description": "凝聚邪恶力量的心脏",
+      "stackable": true,
+      "price": 500
+    },
+    {
+      "id": "dark_essence",
+      "name": "暗之精华",
+      "type": "material",
+      "quality": "rare",
+      "description": "黑暗能量凝聚的精华",
+      "stackable": true,
+      "price": 200
+    }
+  ]
+}

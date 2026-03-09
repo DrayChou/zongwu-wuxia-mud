@@ -1,0 +1,1083 @@
+{
+  "version": "2.0",
+  "description": "综武世界物品配置 - 包含18部武侠小说的完整物品",
+  "item_types": {
+    "weapon": "武器",
+    "armor": "护甲",
+    "accessory": "饰品",
+    "consumable": "消耗品",
+    "material": "材料",
+    "book": "秘籍",
+    "quest": "任务物品",
+    "misc": "杂物"
+  },
+  "quality_levels": {
+    "common": {
+      "name": "普通",
+      "color": "#FFFFFF",
+      "multiplier": 1.0
+    },
+    "uncommon": {
+      "name": "优秀",
+      "color": "#00FF00",
+      "multiplier": 1.2
+    },
+    "rare": {
+      "name": "精良",
+      "color": "#0088FF",
+      "multiplier": 1.5
+    },
+    "epic": {
+      "name": "史诗",
+      "color": "#AA00FF",
+      "multiplier": 2.0
+    },
+    "legendary": {
+      "name": "传说",
+      "color": "#FFAA00",
+      "multiplier": 3.0
+    },
+    "mythic": {
+      "name": "神话",
+      "color": "#FF0000",
+      "multiplier": 5.0
+    }
+  },
+  "items": [
+    {
+      "id": "jian",
+      "name": "铁剑",
+      "type": "weapon",
+      "quality": "common",
+      "description": "普通的铁剑，江湖人士常用",
+      "level_requirement": 1,
+      "attributes": {
+        "attack": 10
+      },
+      "price": 50
+    },
+    {
+      "id": "qingfengjian",
+      "name": "青锋剑",
+      "type": "weapon",
+      "quality": "rare",
+      "description": "剑身泛着青光，锋利无比",
+      "level_requirement": 10,
+      "attributes": {
+        "attack": 25,
+        "agility": 5
+      },
+      "price": 500
+    },
+    {
+      "id": "yitianjian",
+      "name": "倚天剑",
+      "type": "weapon",
+      "quality": "legendary",
+      "description": "武林至尊，宝刀屠龙，号令天下，莫敢不从",
+      "level_requirement": 50,
+      "attributes": {
+        "attack": 100,
+        "crit_rate": 0.15
+      },
+      "price": 50000,
+      "bind_on_pickup": true
+    },
+    {
+      "id": "tulongdao",
+      "name": "屠龙刀",
+      "type": "weapon",
+      "quality": "legendary",
+      "description": "武林至尊，宝刀屠龙",
+      "level_requirement": 50,
+      "attributes": {
+        "attack": 120,
+        "strength": 20
+      },
+      "price": 50000,
+      "bind_on_pickup": true
+    },
+    {
+      "id": "cloth_armor",
+      "name": "布衣",
+      "type": "armor",
+      "subtype": "body",
+      "quality": "common",
+      "description": "普通布料制成的衣服",
+      "level_requirement": 1,
+      "attributes": {
+        "defense": 3
+      },
+      "price": 20
+    },
+    {
+      "id": "leather_armor",
+      "name": "皮甲",
+      "type": "armor",
+      "subtype": "body",
+      "quality": "uncommon",
+      "description": "兽皮制成的护甲，轻便实用",
+      "level_requirement": 5,
+      "attributes": {
+        "defense": 10,
+        "agility": 2
+      },
+      "price": 150
+    },
+    {
+      "id": "chain_armor",
+      "name": "锁子甲",
+      "type": "armor",
+      "subtype": "body",
+      "quality": "rare",
+      "description": "精铁环扣连环，防护力极佳",
+      "level_requirement": 15,
+      "attributes": {
+        "defense": 25,
+        "constitution": 5
+      },
+      "price": 800
+    },
+    {
+      "id": "golden_silk_armor",
+      "name": "金丝宝甲",
+      "type": "armor",
+      "subtype": "body",
+      "quality": "epic",
+      "description": "传说中的宝甲，刀枪不入",
+      "level_requirement": 30,
+      "attributes": {
+        "defense": 50,
+        "hp": 100
+      },
+      "price": 5000
+    },
+    {
+      "id": "health_potion_small",
+      "name": "小还丹",
+      "type": "consumable",
+      "quality": "common",
+      "description": "恢复少量气血",
+      "effects": {
+        "heal_hp": 50
+      },
+      "price": 10,
+      "stackable": true,
+      "max_stack": 99
+    },
+    {
+      "id": "health_potion_medium",
+      "name": "大还丹",
+      "type": "consumable",
+      "quality": "uncommon",
+      "description": "恢复大量气血",
+      "effects": {
+        "heal_hp": 200
+      },
+      "price": 50,
+      "stackable": true,
+      "max_stack": 99
+    },
+    {
+      "id": "energy_potion",
+      "name": "回气散",
+      "type": "consumable",
+      "quality": "common",
+      "description": "恢复少量内力",
+      "effects": {
+        "heal_mp": 50
+      },
+      "price": 15,
+      "stackable": true,
+      "max_stack": 99
+    },
+    {
+      "id": "detox_pill",
+      "name": "解毒丹",
+      "type": "consumable",
+      "quality": "uncommon",
+      "description": "解除中毒状态",
+      "effects": {
+        "cure_poison": true
+      },
+      "price": 30,
+      "stackable": true,
+      "max_stack": 50
+    },
+    {
+      "id": "wine",
+      "name": "女儿红",
+      "type": "consumable",
+      "quality": "uncommon",
+      "description": "陈年佳酿，可增进与NPC的好感度",
+      "effects": {
+        "buff_attack": 0.1,
+        "duration": 300
+      },
+      "price": 100,
+      "stackable": true,
+      "max_stack": 20
+    },
+    {
+      "id": "taiji_book",
+      "name": "太极拳谱",
+      "type": "book",
+      "quality": "legendary",
+      "description": "武当张三丰所创，记载了太极拳的精髓",
+      "skill_teached": "太极拳",
+      "level_requirement": 30,
+      "price": 10000,
+      "consumed_on_use": true
+    },
+    {
+      "id": "xianglong_book",
+      "name": "降龙十八掌秘籍",
+      "type": "book",
+      "quality": "legendary",
+      "description": "丐帮绝学，刚猛无俦",
+      "skill_teached": "降龙十八掌",
+      "level_requirement": 35,
+      "price": 10000,
+      "consumed_on_use": true
+    },
+    {
+      "id": "herb_ginseng",
+      "name": "人参",
+      "type": "material",
+      "quality": "rare",
+      "description": "百年老参，可入药",
+      "price": 200,
+      "stackable": true,
+      "max_stack": 50
+    },
+    {
+      "id": "herb_lotus",
+      "name": "天山雪莲",
+      "type": "material",
+      "quality": "epic",
+      "description": "生长在天山之巅的奇花，有起死回生之效",
+      "price": 2000,
+      "stackable": true,
+      "max_stack": 10
+    },
+    {
+      "id": "iron_ore",
+      "name": "铁矿石",
+      "type": "material",
+      "quality": "common",
+      "description": "普通的铁矿石，可打造兵器",
+      "price": 10,
+      "stackable": true,
+      "max_stack": 99
+    },
+    {
+      "id": "jade_ring",
+      "name": "玉戒指",
+      "type": "accessory",
+      "subtype": "ring",
+      "quality": "uncommon",
+      "description": "温润的玉戒指，可增加内力",
+      "level_requirement": 5,
+      "attributes": {
+        "mp": 30
+      },
+      "price": 300
+    },
+    {
+      "id": "dragon_pendant",
+      "name": "龙纹玉佩",
+      "type": "accessory",
+      "subtype": "necklace",
+      "quality": "epic",
+      "description": "雕刻着龙纹的玉佩，据说有神秘力量",
+      "level_requirement": 25,
+      "attributes": {
+        "strength": 10,
+        "hp": 50
+      },
+      "price": 3000
+    },
+    {
+      "id": "letter_mystery",
+      "name": "神秘信件",
+      "type": "quest",
+      "quality": "common",
+      "description": "一封没有署名的信，内容古怪",
+      "quest_related": "mystery_letter_quest",
+      "price": 0,
+      "sellable": false
+    },
+    {
+      "id": "token_shaolin",
+      "name": "少林令牌",
+      "type": "quest",
+      "quality": "rare",
+      "description": "少林寺的通行令牌",
+      "price": 0,
+      "sellable": false
+    },
+    {
+      "id": "wolf_fang",
+      "name": "狼牙",
+      "type": "material",
+      "quality": "common",
+      "description": "野狼的尖牙，可以用来制作饰品",
+      "price": 8,
+      "stackable": true,
+      "max_stack": 99
+    },
+    {
+      "id": "wolf_pelt",
+      "name": "狼皮",
+      "type": "material",
+      "quality": "uncommon",
+      "description": "完整的狼皮，可以制作护甲",
+      "price": 25,
+      "stackable": true,
+      "max_stack": 20
+    },
+    {
+      "id": "meat",
+      "name": "生肉",
+      "type": "consumable",
+      "quality": "common",
+      "description": "新鲜的兽肉，可以食用或出售",
+      "effects": {
+        "heal_hp": 10
+      },
+      "price": 3,
+      "stackable": true,
+      "max_stack": 50
+    },
+    {
+      "id": "tiger_bone",
+      "name": "虎骨",
+      "type": "material",
+      "quality": "rare",
+      "description": "珍贵的药材，可以泡制药酒",
+      "price": 150,
+      "stackable": true,
+      "max_stack": 10
+    },
+    {
+      "id": "tiger_pelt",
+      "name": "虎皮",
+      "type": "material",
+      "quality": "epic",
+      "description": "完整的虎皮，极其珍贵",
+      "price": 800,
+      "stackable": true,
+      "max_stack": 5
+    },
+    {
+      "id": "snake_gall",
+      "name": "蛇胆",
+      "type": "material",
+      "quality": "uncommon",
+      "description": "清热解毒的良药",
+      "price": 40,
+      "stackable": true,
+      "max_stack": 20
+    },
+    {
+      "id": "snake_skin",
+      "name": "蛇皮",
+      "type": "material",
+      "quality": "common",
+      "description": "可以用来制作皮甲",
+      "price": 15,
+      "stackable": true,
+      "max_stack": 50
+    },
+    {
+      "id": "xisuidan",
+      "name": "洗髓丹",
+      "type": "consumable",
+      "quality": "legendary",
+      "description": "唐门密传丹药，伐筋洗髓、脱胎换骨，改善根骨、扩宽经脉",
+      "level_requirement": 1,
+      "attributes": {
+        "constitution_bonus": 10,
+        "root_bone_improve": true
+      },
+      "price": 100000
+    },
+    {
+      "id": "dahuandan",
+      "name": "少林大还丹",
+      "type": "consumable",
+      "quality": "legendary",
+      "description": "少林秘药，起死回生、增长功力",
+      "level_requirement": 30,
+      "attributes": {
+        "hp_restore": 1000,
+        "mp_restore": 500,
+        "exp_bonus": 10000
+      },
+      "price": 50000
+    },
+    {
+      "id": "baoyulihuazhen",
+      "name": "暴雨梨花针",
+      "type": "weapon",
+      "quality": "mythic",
+      "description": "唐门第一暗器，可连续发射二十七枚银针，每枚淬有剧毒",
+      "level_requirement": 50,
+      "attributes": {
+        "attack": 150,
+        "poison_damage": 50,
+        "crit_rate": 0.3
+      },
+      "price": 100000
+    },
+    {
+      "id": "xieshisheli",
+      "name": "邪帝舍利",
+      "type": "accessory",
+      "quality": "mythic",
+      "description": "魔门至宝，蕴含历代邪帝精元，可助人破碎虚空",
+      "level_requirement": 60,
+      "attributes": {
+        "mp_bonus": 200,
+        "cultivation_speed": 2.0,
+        "breakthrough_chance": 0.1
+      },
+      "price": 200000,
+      "bind_on_pickup": true
+    },
+    {
+      "id": "wudushixin",
+      "name": "五毒噬心散",
+      "type": "consumable",
+      "quality": "epic",
+      "description": "唐门至宝毒药，需五毒各一千只炼制，中者无救",
+      "level_requirement": 40,
+      "attributes": {
+        "poison_damage": 500,
+        "duration": 300
+      },
+      "price": 30000
+    },
+    {
+      "id": "zhubingchan",
+      "name": "朱睛冰蟾",
+      "type": "consumable",
+      "quality": "legendary",
+      "description": "万毒之王，可解百毒、治疗内伤，极为珍稀",
+      "level_requirement": 1,
+      "attributes": {
+        "poison_cure": true,
+        "hp_restore": 500,
+        "mp_restore": 300
+      },
+      "price": 80000
+    },
+    {
+      "id": "beisuqingfeng",
+      "name": "悲酥清风",
+      "type": "consumable",
+      "quality": "epic",
+      "description": "无色无味剧毒，吸入后全身无力，无法运功",
+      "level_requirement": 30,
+      "attributes": {
+        "debuff": "paralysis",
+        "duration": 60,
+        "range": 10
+      },
+      "price": 25000
+    },
+    {
+      "id": "shixiangruanjin",
+      "name": "十香软筋散",
+      "type": "consumable",
+      "quality": "epic",
+      "description": "让人浑身无力的毒药，全身筋骨酸软，无法运功",
+      "level_requirement": 25,
+      "attributes": {
+        "debuff": "weakness",
+        "duration": 120,
+        "strength_penalty": 50
+      },
+      "price": 20000
+    },
+    {
+      "id": "zhenzhuqianye",
+      "name": "鸩羽千夜",
+      "type": "consumable",
+      "quality": "mythic",
+      "description": "拥有屠城灭国之能的剧毒，一滴可杀千人",
+      "level_requirement": 50,
+      "attributes": {
+        "poison_damage": 1000,
+        "duration": 300,
+        "aoe": true
+      },
+      "price": 100000
+    },
+    {
+      "id": "qixintang",
+      "name": "七心海棠",
+      "type": "consumable",
+      "quality": "legendary",
+      "description": "飞狐系列最毒毒物，无色无味，中者必死",
+      "level_requirement": 40,
+      "attributes": {
+        "instant_kill_chance": 0.3,
+        "poison_damage": 800
+      },
+      "price": 60000
+    },
+    {
+      "id": "shengshuidan",
+      "name": "三尸脑神丹",
+      "type": "consumable",
+      "quality": "epic",
+      "description": "日月神教控制教众的毒药，定期需要解药，否则发作",
+      "level_requirement": 35,
+      "attributes": {
+        "control": true,
+        "duration": -1,
+        "antidote_required": true
+      },
+      "price": 30000
+    },
+    {
+      "id": "shengangling",
+      "name": "圣火令",
+      "type": "weapon",
+      "quality": "legendary",
+      "description": "波斯明教圣物，记载有圣火令神功",
+      "level_requirement": 45,
+      "attributes": {
+        "attack": 100,
+        "skill_bonus": 30,
+        "fire_damage": 50
+      },
+      "price": 80000
+    },
+    {
+      "id": "tianmoshuangzhan",
+      "name": "天魔双斩",
+      "type": "weapon",
+      "quality": "legendary",
+      "description": "婠婠的武器，配合天魔大法使用，威力无穷",
+      "level_requirement": 40,
+      "attributes": {
+        "attack": 120,
+        "dual_wield": true,
+        "mp_drain": 0.1
+      },
+      "price": 70000
+    },
+    {
+      "id": "黑玉断续膏",
+      "name": "黑玉断续膏",
+      "type": "consumable",
+      "source": "西域金刚门",
+      "description": "治疗筋骨断裂",
+      "effect": "接驳经脉",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "无极仙丹",
+      "name": "无极仙丹",
+      "type": "consumable",
+      "source": "神州奇侠",
+      "description": "始皇帝时期研制",
+      "effect": "增一甲子功力",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "九花玉露丸",
+      "name": "九花玉露丸",
+      "type": "consumable",
+      "source": "桃花岛",
+      "description": "黄药师研制",
+      "effect": "疗伤解毒",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "天王保命丹",
+      "name": "天王保命丹",
+      "type": "consumable",
+      "source": "江湖",
+      "description": "疗伤圣药",
+      "effect": "保命疗伤",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "千年人参",
+      "name": "千年人参",
+      "type": "material",
+      "source": "武侠通用",
+      "description": "珍稀药材",
+      "effect": "炼丹良材，增长功力",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "千年何首乌",
+      "name": "千年何首乌",
+      "type": "material",
+      "source": "武侠通用",
+      "description": "珍稀药材",
+      "effect": "炼丹良材",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "千年太岁",
+      "name": "千年太岁",
+      "type": "material",
+      "source": "武侠通用",
+      "description": "极其珍贵",
+      "effect": "切割后可缓慢再生",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "菩斯曲蛇蛇胆",
+      "name": "菩斯曲蛇蛇胆",
+      "type": "material",
+      "source": "神雕侠侣",
+      "description": "神雕侠侣中",
+      "effect": "增长气力",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "优昙仙花",
+      "name": "优昙仙花",
+      "type": "material",
+      "source": "大唐双龙传",
+      "description": "阴癸派至宝",
+      "effect": "养颜驻容，改善根骨",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "天心石",
+      "name": "天心石",
+      "type": "material",
+      "source": "武林外史",
+      "description": "昆仑绝巅所得",
+      "effect": "增长功力",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "寒星石",
+      "name": "寒星石",
+      "type": "material",
+      "source": "武林外史",
+      "description": "消除天心石热毒",
+      "effect": "与天心石同服增二十年功力",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "化尸粉",
+      "name": "化尸粉",
+      "type": "consumable",
+      "source": "鹿鼎记",
+      "description": "剧毒",
+      "effect": "触之即化",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "豹胎易筋丸",
+      "name": "豹胎易筋丸",
+      "type": "consumable",
+      "source": "鹿鼎记",
+      "description": "神龙教毒药",
+      "effect": "一年后发作",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "玄铁重剑",
+      "name": "玄铁重剑",
+      "type": "weapon",
+      "source": "神雕侠侣",
+      "description": "重剑无锋",
+      "effect": "大巧不工",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "君子剑",
+      "name": "君子剑",
+      "type": "weapon",
+      "source": "神雕侠侣",
+      "description": "杨过佩剑",
+      "effect": "锋利无比",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "淑女剑",
+      "name": "淑女剑",
+      "type": "weapon",
+      "source": "神雕侠侣",
+      "description": "小龙女佩剑",
+      "effect": "锋利无比",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "金蛇剑",
+      "name": "金蛇剑",
+      "type": "weapon",
+      "source": "碧血剑",
+      "description": "金蛇郎君佩剑",
+      "effect": "诡异剑法",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "小李飞刀",
+      "name": "小李飞刀",
+      "type": "weapon",
+      "source": "多情剑客",
+      "description": "李寻欢飞刀",
+      "effect": "例不虚发",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "割鹿刀",
+      "name": "割鹿刀",
+      "type": "weapon",
+      "source": "萧十一郎",
+      "description": "神刀",
+      "effect": "削铁如泥",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "圆月弯刀",
+      "name": "圆月弯刀",
+      "type": "weapon",
+      "source": "圆月弯刀",
+      "description": "魔教神刀",
+      "effect": "诡异刀法",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "霸王枪",
+      "name": "霸王枪",
+      "type": "weapon",
+      "source": "七种武器",
+      "description": "重型长枪",
+      "effect": "刚猛霸道",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "孔雀翎",
+      "name": "孔雀翎",
+      "type": "weapon",
+      "source": "七种武器",
+      "description": "暗器之王",
+      "effect": "大范围杀伤",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "含沙射影",
+      "name": "含沙射影",
+      "type": "weapon",
+      "source": "唐门",
+      "description": "唐门暗器",
+      "effect": "一次三十六枚钢针",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "子母追魂夺命胆",
+      "name": "子母追魂夺命胆",
+      "type": "weapon",
+      "source": "唐门",
+      "description": "唐门暗器",
+      "effect": "母球释放毒雾，子球发射化骨针",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "龙须针",
+      "name": "龙须针",
+      "type": "weapon",
+      "source": "唐门",
+      "description": "唐门暗器",
+      "effect": "细如发丝",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "无声袖箭",
+      "name": "无声袖箭",
+      "type": "weapon",
+      "source": "唐门",
+      "description": "唐门暗器",
+      "effect": "出其不意",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "诸葛神弩",
+      "name": "诸葛神弩",
+      "type": "weapon",
+      "source": "唐门",
+      "description": "机关连弩",
+      "effect": "连发弩箭",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "佛怒唐莲",
+      "name": "佛怒唐莲",
+      "type": "weapon",
+      "source": "唐门",
+      "description": "唐门绝学",
+      "effect": "大范围杀伤",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "战神图录",
+      "name": "战神图录",
+      "type": "book",
+      "source": "大唐双龙传",
+      "description": "武林至高武学",
+      "effect": "绝世神功",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "九阴真经",
+      "name": "九阴真经",
+      "type": "book",
+      "source": "射雕英雄传",
+      "description": "道家武学总纲",
+      "effect": "绝世内功",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "九阳真经",
+      "name": "九阳真经",
+      "type": "book",
+      "source": "倚天屠龙记",
+      "description": "至刚至阳内功",
+      "effect": "百毒不侵",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "葵花宝典",
+      "name": "葵花宝典",
+      "type": "book",
+      "source": "笑傲江湖",
+      "description": "葵花老祖所创",
+      "effect": "绝世武功",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "易筋经",
+      "name": "易筋经",
+      "type": "book",
+      "source": "少林",
+      "description": "少林镇寺之宝",
+      "effect": "脱胎换骨",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "洗髓经",
+      "name": "洗髓经",
+      "type": "book",
+      "source": "少林",
+      "description": "少林绝学",
+      "effect": "脱胎换骨",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "独孤九剑剑谱",
+      "name": "独孤九剑剑谱",
+      "type": "book",
+      "source": "笑傲江湖",
+      "description": "剑法总决",
+      "effect": "破尽天下武功",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "辟邪剑谱",
+      "name": "辟邪剑谱",
+      "type": "book",
+      "source": "笑傲江湖",
+      "description": "速成剑法",
+      "effect": "剑法诡异",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "六脉神剑剑谱",
+      "name": "六脉神剑剑谱",
+      "type": "book",
+      "source": "天龙八部",
+      "description": "大理段氏绝学",
+      "effect": "无形剑气",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "降龙十八掌掌谱",
+      "name": "降龙十八掌掌谱",
+      "type": "book",
+      "source": "射雕英雄传",
+      "description": "天下第一掌法",
+      "effect": "刚猛掌法",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "打狗棒法秘籍",
+      "name": "打狗棒法秘籍",
+      "type": "book",
+      "source": "丐帮",
+      "description": "丐帮绝学",
+      "effect": "棒法精妙",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "太极拳经",
+      "name": "太极拳经",
+      "type": "book",
+      "source": "武当",
+      "description": "张三丰所创",
+      "effect": "以柔克刚",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "乾坤大挪移心法",
+      "name": "乾坤大挪移心法",
+      "type": "book",
+      "source": "明教",
+      "description": "明教不传之秘",
+      "effect": "移花接木",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "北冥神功秘籍",
+      "name": "北冥神功秘籍",
+      "type": "book",
+      "source": "逍遥派",
+      "description": "逍遥派绝学",
+      "effect": "吸取内力",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "凌波微步秘籍",
+      "name": "凌波微步秘籍",
+      "type": "book",
+      "source": "逍遥派",
+      "description": "逍遥派轻功",
+      "effect": "身法绝伦",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "长生诀",
+      "name": "长生诀",
+      "type": "book",
+      "source": "大唐双龙传",
+      "description": "道家至宝",
+      "effect": "长生不老",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "天魔策",
+      "name": "天魔策",
+      "type": "book",
+      "source": "大唐双龙传",
+      "description": "阴癸派镇派神功",
+      "effect": "魔门至高",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "慈航剑典",
+      "name": "慈航剑典",
+      "type": "book",
+      "source": "大唐双龙传",
+      "description": "慈航静斋镇派武学",
+      "effect": "剑道至高",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "怜花宝鉴",
+      "name": "怜花宝鉴",
+      "type": "book",
+      "source": "多情剑客",
+      "description": "王怜花所著",
+      "effect": "武学杂记",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "血刀经",
+      "name": "血刀经",
+      "type": "book",
+      "source": "连城诀",
+      "description": "血刀门武功",
+      "effect": "邪派武功",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "神雕",
+      "name": "神雕",
+      "type": "misc",
+      "source": "神雕侠侣",
+      "description": "独孤求败伙伴",
+      "effect": "协助修炼",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "玉蜂",
+      "name": "玉蜂",
+      "type": "misc",
+      "source": "神雕侠侣",
+      "description": "古墓派毒蜂",
+      "effect": "毒蜂攻击",
+      "value": 100,
+      "weight": 1
+    },
+    {
+      "id": "莽牯朱蛤",
+      "name": "莽牯朱蛤",
+      "type": "misc",
+      "source": "天龙八部",
+      "description": "万毒之王",
+      "effect": "吞服后百毒不侵",
+      "value": 100,
+      "weight": 1
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "version": "1.0",
+  "description": "玩家等级成长配置",
+  "max_level": 100,
+  "exp_formula": "base * level^1.5",
+  "stats_per_level": {
+    "hp": 10,
+    "mp": 5,
+    "stamina": 3
+  },
+  "level_thresholds": [
+    {"level": 1, "title": "初入江湖", "exp_required": 0, "hp_bonus": 0},
+    {"level": 10, "title": "江湖新秀", "exp_required": 500, "hp_bonus": 50},
+    {"level": 20, "title": "小有名气", "exp_required": 2000, "hp_bonus": 120},
+    {"level": 30, "title": "一方高手", "exp_required": 5000, "hp_bonus": 250},
+    {"level": 40, "title": "威震一方", "exp_required": 12000, "hp_bonus": 450},
+    {"level": 50, "title": "一代宗师", "exp_required": 25000, "hp_bonus": 750},
+    {"level": 60, "title": "绝世高手", "exp_required": 50000, "hp_bonus": 1200},
+    {"level": 70, "title": "武林至尊", "exp_required": 100000, "hp_bonus": 2000},
+    {"level": 80, "title": "陆地神仙", "exp_required": 200000, "hp_bonus": 3500},
+    {"level": 90, "title": "破碎虚空", "exp_required": 500000, "hp_bonus": 6000},
+    {"level": 100, "title": "武道巅峰", "exp_required": 1000000, "hp_bonus": 10000}
+  ],
+  "exp_sources": {
+    "kill_enemy": {"base": 20, "level_diff_multiplier": 0.1},
+    "complete_quest": {"base": 100, "quest_type_multiplier": {"main": 2.0, "side": 1.0, "daily": 0.5}},
+    "craft_item": {"base": 50},
+    "discover_location": {"base": 30},
+    "spar_win": {"base": 40},
+    "dialogue_success": {"base": 5}
+  }
+}

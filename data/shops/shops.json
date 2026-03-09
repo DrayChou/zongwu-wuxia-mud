@@ -1,0 +1,246 @@
+{
+  "version": "1.0",
+  "description": "综武世界商店配置",
+  "shops": [
+    {
+      "id": "tongfu_inn",
+      "name": "同福客栈",
+      "owner": "tongxiangyu",
+      "location": "qixiazhen",
+      "type": "inn",
+      "description": "七侠镇最著名的客栈，佟掌柜经营的生意红火",
+      "operating_hours": {
+        "open": "辰时",
+        "close": "亥时"
+      },
+      "services": [
+        {
+          "type": "rest",
+          "name": "住店休息",
+          "description": "恢复气血和内力",
+          "price": 50,
+          "effects": {
+            "heal_hp_percent": 1.0,
+            "heal_mp_percent": 1.0
+          }
+        },
+        {
+          "type": "food",
+          "name": "用膳",
+          "description": "吃些东西补充体力",
+          "price": 20,
+          "effects": {
+            "heal_hp": 30,
+            "buff_stamina": 10
+          }
+        }
+      ],
+      "items": [
+        {
+          "item_id": "wine",
+          "price": 100,
+          "stock": 10,
+          "restock_hours": 24
+        },
+        {
+          "item_id": "health_potion_small",
+          "price": 15,
+          "stock": 20,
+          "restock_hours": 12
+        }
+      ],
+      "gossip": [
+        "听说最近京城不太平...",
+        "佟掌柜的嫁妆可值不少银子呢！",
+        "隔壁老邢又赊账了..."
+      ]
+    },
+    {
+      "id": "zhouxing_clinic",
+      "name": "周氏医馆",
+      "owner": "zhouxing",
+      "location": "qixiazhen",
+      "type": "clinic",
+      "description": "周神医的医馆，医术高明，收费公道",
+      "operating_hours": {
+        "open": "卯时",
+        "close": "戌时"
+      },
+      "services": [
+        {
+          "type": "heal",
+          "name": "治疗",
+          "description": "治疗伤势",
+          "price": 30,
+          "effects": {
+            "heal_hp": 100
+          }
+        },
+        {
+          "type": "cure_poison",
+          "name": "解毒",
+          "description": "解除中毒状态",
+          "price": 100,
+          "effects": {
+            "cure_poison": true
+          }
+        }
+      ],
+      "items": [
+        {
+          "item_id": "health_potion_small",
+          "price": 12,
+          "stock": 30,
+          "restock_hours": 6
+        },
+        {
+          "item_id": "health_potion_medium",
+          "price": 50,
+          "stock": 10,
+          "restock_hours": 12
+        },
+        {
+          "item_id": "detox_pill",
+          "price": 35,
+          "stock": 15,
+          "restock_hours": 24
+        },
+        {
+          "item_id": "herb_ginseng",
+          "price": 250,
+          "stock": 5,
+          "restock_hours": 48
+        }
+      ],
+      "special_service": {
+        "name": "传授医术",
+        "requirement": {
+          "relationship": 50,
+          "quest_completed": "wine_for_secret"
+        },
+        "effect": {
+          "skill": "医术",
+          "level_gain": 5
+        }
+      }
+    },
+    {
+      "id": "blacksmith_qixia",
+      "name": "七侠铁匠铺",
+      "owner": "",
+      "location": "qixiazhen",
+      "type": "blacksmith",
+      "description": "镇上的铁匠铺，可以买到基础装备",
+      "operating_hours": {
+        "open": "辰时",
+        "close": "酉时"
+      },
+      "services": [
+        {
+          "type": "repair",
+          "name": "修理装备",
+          "description": "恢复装备耐久度",
+          "price_formula": "item_price * 0.1"
+        },
+        {
+          "type": "forge",
+          "name": "打造武器",
+          "description": "使用材料打造武器",
+          "requires_materials": true
+        }
+      ],
+      "items": [
+        {
+          "item_id": "jian",
+          "price": 50,
+          "stock": 5,
+          "restock_hours": 24
+        },
+        {
+          "item_id": "cloth_armor",
+          "price": 20,
+          "stock": 5,
+          "restock_hours": 24
+        },
+        {
+          "item_id": "leather_armor",
+          "price": 150,
+          "stock": 3,
+          "restock_hours": 48
+        },
+        {
+          "item_id": "iron_ore",
+          "price": 15,
+          "stock": 20,
+          "restock_hours": 12
+        }
+      ]
+    },
+    {
+      "id": "jingcheng_pawn",
+      "name": "京城当铺",
+      "owner": "",
+      "location": "jingcheng",
+      "type": "pawn",
+      "description": "京城最大的当铺，什么都能卖",
+      "operating_hours": {
+        "open": "卯时",
+        "close": "亥时"
+      },
+      "services": [
+        {
+          "type": "pawn",
+          "name": "典当",
+          "description": "将物品典当换取银两",
+          "price_formula": "item_price * 0.5"
+        },
+        {
+          "type": "redeem",
+          "name": "赎回",
+          "description": "赎回之前典当的物品"
+        }
+      ],
+      "items": [],
+      "buy_anything": true,
+      "buy_rate": 0.6
+    },
+    {
+      "id": "secret_shop",
+      "name": "神秘商店",
+      "owner": "",
+      "location": "random",
+      "type": "secret",
+      "description": "行踪不定的神秘商人，出售稀有物品",
+      "operating_hours": {
+        "random": true
+      },
+      "spawn_conditions": {
+        "locations": ["qixiazhen", "jingcheng", "wudangshan"],
+        "probability": 0.1,
+        "duration_hours": 2
+      },
+      "items": [
+        {
+          "item_id": "herb_lotus",
+          "price": 2500,
+          "stock": 1
+        },
+        {
+          "item_id": "golden_silk_armor",
+          "price": 6000,
+          "stock": 1
+        },
+        {
+          "item_id": "qingfengjian",
+          "price": 800,
+          "stock": 1
+        }
+      ],
+      "gossip": [
+        "我这可都是好货，过了这村就没这店了！",
+        "这些东西来路...咳咳，你懂的。",
+        "识货的人自然懂这价格公道。"
+      ]
+    }
+  ]
+}

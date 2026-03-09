@@ -1,0 +1,75 @@
+{
+  "version": "1.0",
+  "description": "嵌入模型配置 - 用于NPC记忆系统的语义检索",
+
+  "_comments": {
+    "provider_priority": "按顺序尝试的提供商列表",
+    "providers": "支持的提供商: ollama, openai_compatible, hash_fallback",
+    "ollama": "本地Ollama服务，无需网络，推荐本地部署",
+    "openai_compatible": "OpenAI兼容API，如oh.ido.mom，需要API Key",
+    "hash_fallback": "哈希回退，无外部依赖，质量一般但稳定"
+  },
+
+  "provider_priority": ["ollama", "openai_compatible", "hash_fallback"],
+
+  "providers": {
+    "ollama": {
+      "enabled": true,
+      "base_url": "http://localhost:11434",
+      "model": "nomic-embed-text",
+      "dim": 768,
+      "timeout": 10,
+      "description": "本地Ollama服务"
+    },
+
+    "openai_compatible": {
+      "enabled": false,
+      "base_url": "https://oh.ido.mom/v1",
+      "model": "text-embedding-3-small",
+      "api_key": "",
+      "dim": 1536,
+      "timeout": 30,
+      "description": "OpenAI兼容API站点"
+    },
+
+    "hash_fallback": {
+      "enabled": true,
+      "dim": 768,
+      "description": "哈希回退，无外部依赖"
+    }
+  },
+
+  "alternative_providers": {
+    "ollama_mxbai": {
+      "provider": "ollama",
+      "base_url": "http://localhost:11434",
+      "model": "mxbai-embed-large",
+      "dim": 1024,
+      "description": "Ollama + 高质量嵌入模型"
+    },
+
+    "api_text_embedding_3_large": {
+      "provider": "openai_compatible",
+      "base_url": "https://oh.ido.mom/v1",
+      "model": "text-embedding-3-large",
+      "dim": 3072,
+      "description": "API站点 + 高质量嵌入模型"
+    },
+
+    "siliconflow": {
+      "provider": "openai_compatible",
+      "base_url": "https://api.siliconflow.cn/v1",
+      "model": "BAAI/bge-large-zh-v1.5",
+      "dim": 1024,
+      "description": "SiliconFlow API，中文嵌入效果好"
+    }
+  },
+
+  "performance": {
+    "cache_enabled": true,
+    "cache_size": 1000,
+    "batch_size": 32,
+    "retry_attempts": 2,
+    "retry_delay": 1.0
+  }
+}

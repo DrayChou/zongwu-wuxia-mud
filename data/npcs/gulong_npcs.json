@@ -1,0 +1,450 @@
+{
+  "version": "1.0",
+  "description": "古龙武侠世界角色",
+  "npcs": [
+    {
+      "id": "chuliuxiang",
+      "name": "楚留香",
+      "title": "盗帅",
+      "age": 30,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "盗帅",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 85,
+        "agility": 100,
+        "constitution": 80,
+        "intelligence": 95,
+        "charm": 100
+      },
+      "skills": {
+        "弹指神通": 100,
+        "轻功": 100,
+        "盗术": 100,
+        "折扇": 90
+      },
+      "internal_skill": "明玉功",
+      "internal_level": 9,
+      "personality": {
+        "正义": 85,
+        "勇敢": 90,
+        "贪婪": 30,
+        "忠诚": 80,
+        "智慧": 95,
+        "社交": 100
+      },
+      "dialogue": {
+        "greeting": "卿本佳人，奈何做贼？",
+        "topics": ["轻功", "美酒", "红颜知己"]
+      }
+    },
+    {
+      "id": "hudiefei",
+      "name": "胡铁花",
+      "title": "花蝴蝶",
+      "age": 32,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "游侠",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 90,
+        "agility": 85,
+        "constitution": 85,
+        "intelligence": 70,
+        "charm": 80
+      },
+      "skills": {
+        "醉拳": 95,
+        "刀法": 90,
+        "饮酒": 100
+      },
+      "internal_skill": "混元功",
+      "internal_level": 8,
+      "personality": {
+        "正义": 80,
+        "勇敢": 95,
+        "贪婪": 40,
+        "忠诚": 95,
+        "智慧": 60,
+        "社交": 90
+      },
+      "dialogue": {
+        "greeting": "来喝酒！不喝酒的不是朋友！",
+        "topics": ["酒", "楚留香", "江湖"]
+      }
+    },
+    {
+      "id": "zhongyuan yidianhong",
+      "name": "中原一点红",
+      "title": "天下第一杀手",
+      "age": 35,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "杀手",
+      "current_location": "qixiazhen",
+      "attributes": {
+        "strength": 85,
+        "agility": 95,
+        "constitution": 80,
+        "intelligence": 75,
+        "charm": 60
+      },
+      "skills": {
+        "剑法": 100,
+        "刺杀": 100,
+        "轻功": 90
+      },
+      "internal_skill": "杀气诀",
+      "internal_level": 9,
+      "personality": {
+        "正义": 50,
+        "勇敢": 90,
+        "贪婪": 60,
+        "忠诚": 70,
+        "智慧": 70,
+        "社交": 40
+      },
+      "dialogue": {
+        "greeting": "我杀人，一剑封喉。",
+        "topics": ["杀人", "剑", "目标"]
+      }
+    },
+    {
+      "id": "luxiaofeng",
+      "name": "陆小凤",
+      "title": "四条眉毛",
+      "age": 28,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "游侠",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 85,
+        "agility": 95,
+        "constitution": 85,
+        "intelligence": 95,
+        "charm": 90
+      },
+      "skills": {
+        "灵犀一指": 100,
+        "凤舞九天": 95,
+        "轻功": 90
+      },
+      "internal_skill": "心法",
+      "internal_level": 9,
+      "personality": {
+        "正义": 90,
+        "勇敢": 85,
+        "贪婪": 30,
+        "忠诚": 85,
+        "智慧": 95,
+        "社交": 95
+      },
+      "dialogue": {
+        "greeting": "我这灵犀一指，能夹住天下所有武器。",
+        "topics": ["灵犀一指", "美酒", "朋友"]
+      }
+    },
+    {
+      "id": "ximenchuixue",
+      "name": "西门吹雪",
+      "title": "剑神",
+      "age": 30,
+      "gender": "男",
+      "country": "大明",
+      "sect": "万梅山庄",
+      "position": "庄主",
+      "current_location": "wudangshan",
+      "attributes": {
+        "strength": 90,
+        "agility": 95,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 80
+      },
+      "skills": {
+        "剑法": 100,
+        "无情剑": 100,
+        "剑意": 100
+      },
+      "internal_skill": "无情剑诀",
+      "internal_level": 10,
+      "personality": {
+        "正义": 70,
+        "勇敢": 100,
+        "贪婪": 10,
+        "忠诚": 60,
+        "智慧": 85,
+        "社交": 20
+      },
+      "dialogue": {
+        "greeting": "剑，就是我的生命。",
+        "topics": ["剑", "决斗", "叶孤城"]
+      }
+    },
+    {
+      "id": "yegucheng",
+      "name": "叶孤城",
+      "title": "白云城主",
+      "age": 35,
+      "gender": "男",
+      "country": "大明",
+      "sect": "白云城",
+      "position": "城主",
+      "current_location": "tianshan",
+      "attributes": {
+        "strength": 90,
+        "agility": 95,
+        "constitution": 85,
+        "intelligence": 90,
+        "charm": 85
+      },
+      "skills": {
+        "天外飞仙": 100,
+        "剑法": 100,
+        "轻功": 95
+      },
+      "internal_skill": "天外心法",
+      "internal_level": 10,
+      "personality": {
+        "正义": 60,
+        "勇敢": 100,
+        "贪婪": 50,
+        "忠诚": 50,
+        "智慧": 90,
+        "社交": 40
+      },
+      "dialogue": {
+        "greeting": "天外飞仙，一剑西来。",
+        "topics": ["天外飞仙", "紫禁之巅", "西门吹雪"]
+      }
+    },
+    {
+      "id": "fuhongxue",
+      "name": "傅红雪",
+      "title": "魔刀",
+      "age": 28,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "刀客",
+      "current_location": "shangjing",
+      "attributes": {
+        "strength": 90,
+        "agility": 85,
+        "constitution": 90,
+        "intelligence": 70,
+        "charm": 60
+      },
+      "skills": {
+        "拔刀术": 100,
+        "刀法": 100,
+        "复仇": 100
+      },
+      "internal_skill": "魔刀心法",
+      "internal_level": 9,
+      "personality": {
+        "正义": 60,
+        "勇敢": 95,
+        "贪婪": 20,
+        "忠诚": 70,
+        "智慧": 60,
+        "社交": 30
+      },
+      "dialogue": {
+        "greeting": "我的刀，只为复仇而生。",
+        "topics": ["刀", "复仇", "翠浓"]
+      }
+    },
+    {
+      "id": "yuhuabohua",
+      "name": "花满楼",
+      "title": "花家七童",
+      "age": 28,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "富家公子",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 60,
+        "agility": 70,
+        "constitution": 60,
+        "intelligence": 90,
+        "charm": 95
+      },
+      "skills": {
+        "听声辨位": 100,
+        "心法": 85,
+        "音乐": 100
+      },
+      "internal_skill": "心法",
+      "internal_level": 8,
+      "personality": {
+        "正义": 95,
+        "勇敢": 70,
+        "贪婪": 5,
+        "忠诚": 90,
+        "智慧": 90,
+        "社交": 85
+      },
+      "dialogue": {
+        "greeting": "我虽然看不见，但我能感受到世间美好。",
+        "topics": ["花", "音乐", "陆小凤"]
+      }
+    },
+    {
+      "id": "gongzi yu",
+      "name": "公子羽",
+      "title": "天涯明月刀",
+      "age": 40,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "神秘人",
+      "current_location": "heimuya",
+      "attributes": {
+        "strength": 95,
+        "agility": 90,
+        "constitution": 85,
+        "intelligence": 95,
+        "charm": 90
+      },
+      "skills": {
+        "天地交征阴阳大悲赋": 100,
+        "孔雀翎": 100,
+        "刀法": 95
+      },
+      "internal_skill": "大悲赋",
+      "internal_level": 10,
+      "personality": {
+        "正义": 40,
+        "勇敢": 90,
+        "贪婪": 80,
+        "忠诚": 50,
+        "智慧": 95,
+        "社交": 80
+      },
+      "dialogue": {
+        "greeting": "我就是公子羽，也是傅红雪。",
+        "topics": ["权力", "孔雀翎", "傅红雪"]
+      }
+    },
+    {
+      "id": "shangguan xiaoxian",
+      "name": "上官小仙",
+      "title": "金钱帮少主",
+      "age": 25,
+      "gender": "女",
+      "country": "大明",
+      "sect": "金钱帮",
+      "position": "少主",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 70,
+        "agility": 85,
+        "constitution": 65,
+        "intelligence": 95,
+        "charm": 90
+      },
+      "skills": {
+        "暗器": 95,
+        "心计": 100,
+        "金钱": 100
+      },
+      "internal_skill": "心计",
+      "internal_level": 9,
+      "personality": {
+        "正义": 30,
+        "勇敢": 70,
+        "贪婪": 90,
+        "忠诚": 40,
+        "智慧": 95,
+        "社交": 90
+      },
+      "dialogue": {
+        "greeting": "金钱帮的力量，你想象不到。",
+        "topics": ["金钱", "权力", "叶开"]
+      }
+    },
+    {
+      "id": "sun xiulan",
+      "name": "孙秀青",
+      "title": "峨眉弟子",
+      "age": 22,
+      "gender": "女",
+      "country": "大明",
+      "sect": "峨眉派",
+      "position": "弟子",
+      "current_location": "emei",
+      "attributes": {
+        "strength": 60,
+        "agility": 75,
+        "constitution": 60,
+        "intelligence": 75,
+        "charm": 85
+      },
+      "skills": {
+        "峨眉剑法": 85,
+        "情意绵绵": 90
+      },
+      "internal_skill": "峨眉心法",
+      "internal_level": 7,
+      "personality": {
+        "正义": 80,
+        "勇敢": 70,
+        "贪婪": 20,
+        "忠诚": 85,
+        "智慧": 75,
+        "社交": 80
+      },
+      "dialogue": {
+        "greeting": "西门吹雪...我会等你。",
+        "topics": ["西门吹雪", "峨眉", "情"]
+      }
+    },
+    {
+      "id": "shi guanyin",
+      "name": "石观音",
+      "title": "大沙漠之主",
+      "age": 40,
+      "gender": "女",
+      "country": "吐蕃",
+      "sect": "",
+      "position": "主人",
+      "current_location": "tufan",
+      "attributes": {
+        "strength": 90,
+        "agility": 90,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 95
+      },
+      "skills": {
+        "男人见不得": 100,
+        "轻功": 95,
+        "毒功": 90
+      },
+      "internal_skill": "心经",
+      "internal_level": 9,
+      "personality": {
+        "正义": 20,
+        "勇敢": 80,
+        "贪婪": 70,
+        "忠诚": 30,
+        "智慧": 85,
+        "社交": 80
+      },
+      "dialogue": {
+        "greeting": "这世上没有什么男人我得不到。",
+        "topics": ["美貌", "男人", "大沙漠"]
+      }
+    }
+  ]
+}

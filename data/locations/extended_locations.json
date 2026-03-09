@@ -1,0 +1,462 @@
+{
+  "version": "2.0",
+  "description": "综武世界扩展地点 - 补充小说中的更多城市和门派",
+  "locations": [
+    {
+      "id": "guangyangfu",
+      "name": "广阳府",
+      "pinyin": "guangyang",
+      "description": "七侠镇所属的府城，大明境内重要行政中心。",
+      "location_type": "city",
+      "country": "daming",
+      "x": 410,
+      "y": 160,
+      "danger_level": 2,
+      "connections": {
+        "qixiazhen": 60,
+        "jingcheng": 240
+      }
+    },
+    {
+      "id": "shibalipu",
+      "name": "十八里铺",
+      "pinyin": "shibali",
+      "description": "平谷县下辖的镇子，七侠镇周边的重要驿站。",
+      "location_type": "town",
+      "country": "daming",
+      "x": 395,
+      "y": 155,
+      "danger_level": 1,
+      "connections": {
+        "qixiazhen": 30
+      }
+    },
+    {
+      "id": "tongfukezhan",
+      "name": "同福客栈",
+      "pinyin": "tongfu",
+      "description": "七侠镇唯一客栈，原名尚儒客栈。佟湘玉掌管，白展堂、郭芙蓉等人所在。",
+      "location_type": "building",
+      "country": "daming",
+      "x": 401,
+      "y": 151,
+      "danger_level": 1,
+      "connections": {
+        "qixiazhen": 5
+      }
+    },
+    {
+      "id": "jiuxingge",
+      "name": "久行阁",
+      "pinyin": "jiuxing",
+      "description": "周行开设的医馆，悬壶济世之地。",
+      "location_type": "building",
+      "country": "daming",
+      "x": 402,
+      "y": 150,
+      "danger_level": 1,
+      "connections": {
+        "qixiazhen": 5
+      }
+    },
+    {
+      "id": "daming_shaolin",
+      "name": "大明少林寺",
+      "pinyin": "shaolin_dm",
+      "description": "大明境内少林分支，武林泰山北斗。空见神僧、了结神僧等高僧所在。",
+      "location_type": "sect",
+      "country": "daming",
+      "x": 380,
+      "y": 140,
+      "danger_level": 3,
+      "connections": {
+        "jingcheng": 200,
+        "guangmingding": 150
+      }
+    },
+    {
+      "id": "zhongnanshan",
+      "name": "终南山",
+      "pinyin": "zhongnan",
+      "description": "全真教和古墓派所在地，活死人墓在此山中。",
+      "location_type": "mountain",
+      "country": "daming",
+      "x": 350,
+      "y": 145,
+      "danger_level": 4,
+      "connections": {
+        "daming_shaolin": 100,
+        "qixiazhen": 400
+      }
+    },
+    {
+      "id": "erengu",
+      "name": "恶人谷",
+      "pinyin": "erengu",
+      "description": "十大恶人聚居之地，位于山谷之中，地势险要，易守难攻。",
+      "location_type": "dungeon",
+      "country": "daming",
+      "x": 360,
+      "y": 180,
+      "danger_level": 7,
+      "connections": {
+        "zhongnanshan": 200,
+        "heimuya": 150
+      }
+    },
+    {
+      "id": "wanmeishanzhuang",
+      "name": "万梅山庄",
+      "pinyin": "wanmei",
+      "description": "西门吹雪的居所，剑道圣地。庄内梅花万株，剑气纵横。",
+      "location_type": "sect",
+      "country": "daming",
+      "x": 370,
+      "y": 130,
+      "danger_level": 6,
+      "connections": {
+        "jingcheng": 150,
+        "daming_shaolin": 100
+      }
+    },
+    {
+      "id": "shenhoufu",
+      "name": "神侯府",
+      "pinyin": "shenhou",
+      "description": "诸葛正我所在地，四大名捕的驻地。",
+      "location_type": "building",
+      "country": "daming",
+      "x": 425,
+      "y": 125,
+      "danger_level": 4,
+      "connections": {
+        "jingcheng": 30,
+        "hulongshanzhuang": 80
+      }
+    },
+    {
+      "id": "feimamuchang",
+      "name": "飞马牧场",
+      "pinyin": "feima",
+      "description": "商秀珣的牧场，盛产良马，鲁妙子曾在此隐居。",
+      "location_type": "building",
+      "country": "daming",
+      "x": 390,
+      "y": 165,
+      "danger_level": 3,
+      "connections": {
+        "qixiazhen": 100,
+        "chang_an": 500
+      }
+    },
+    {
+      "id": "yinwushan",
+      "name": "隐雾山",
+      "pinyin": "yinwu",
+      "description": "飞仙阁所在地，周行最终携美飞升之地。天下第一大派的圣地。",
+      "location_type": "mountain",
+      "country": "daming",
+      "x": 385,
+      "y": 175,
+      "danger_level": 5,
+      "connections": {
+        "erengu": 100,
+        "heimuya": 80
+      }
+    },
+    {
+      "id": "shenwuxiagu",
+      "name": "神武峡谷",
+      "pinyin": "shenwu",
+      "description": "周行与朱无视决战之地，十五位高手葬身于此。",
+      "location_type": "dungeon",
+      "country": "daming",
+      "x": 395,
+      "y": 140,
+      "danger_level": 8,
+      "connections": {
+        "jingcheng": 150,
+        "qixiazhen": 200
+      }
+    },
+    {
+      "id": "hengshan",
+      "name": "衡山派",
+      "pinyin": "heng",
+      "description": "五岳剑派之一，莫太冲、画画老人所在门派。",
+      "location_type": "sect",
+      "country": "dasong",
+      "x": 180,
+      "y": 165,
+      "danger_level": 3,
+      "connections": {
+        "shaolin_dasong": 80,
+        "songshan": 50
+      }
+    },
+    {
+      "id": "jiaxing",
+      "name": "嘉兴",
+      "pinyin": "jiaxing",
+      "description": "大宋境内名城，陆家庄所在地，烟雨江南。",
+      "location_type": "city",
+      "country": "dasong",
+      "x": 190,
+      "y": 175,
+      "danger_level": 2,
+      "connections": {
+        "bianjing": 150,
+        "hengshan": 100
+      }
+    },
+    {
+      "id": "xingzilin",
+      "name": "杏子林",
+      "pinyin": "xingzi",
+      "description": "丐帮聚会之地，乔峰身世曝光之地，江湖风云际会之处。",
+      "location_type": "wild",
+      "country": "dasong",
+      "x": 165,
+      "y": 145,
+      "danger_level": 3,
+      "connections": {
+        "bianjing": 100,
+        "wudangshan": 150
+      }
+    },
+    {
+      "id": "yanziwu",
+      "name": "燕子坞",
+      "pinyin": "yanzi",
+      "description": "姑苏慕容氏所在地，参合庄，以彼之道还施彼身的慕容复家族。",
+      "location_type": "sect",
+      "country": "dasong",
+      "x": 195,
+      "y": 180,
+      "danger_level": 4,
+      "connections": {
+        "jiaxing": 50,
+        "bianjing": 200
+      }
+    },
+    {
+      "id": "dongtinghu",
+      "name": "洞庭湖",
+      "pinyin": "dongting",
+      "description": "五圣飞仙之地，缺德道人、独孤求败、黄裳、葵花老祖、逍遥子曾在此。",
+      "location_type": "wild",
+      "country": "dasong",
+      "x": 175,
+      "y": 185,
+      "danger_level": 5,
+      "connections": {
+        "yanziwu": 100,
+        "jiaxing": 150
+      }
+    },
+    {
+      "id": "xiakedao",
+      "name": "侠客岛",
+      "pinyin": "xiake",
+      "description": "海外仙岛，龙木二岛主所在，太玄经藏于此。每十年邀天下高手赏腊八粥。",
+      "location_type": "dungeon",
+      "country": "overseas",
+      "x": 450,
+      "y": 200,
+      "danger_level": 9,
+      "connections": {
+        "jingcheng": 500
+      }
+    },
+    {
+      "id": "cihangjingzhai",
+      "name": "慈航静斋",
+      "pinyin": "cihang",
+      "description": "正道圣地，师妃暄所在门派，每隔数代出一位绝世高手，代天选帝。",
+      "location_type": "sect",
+      "country": "dasui",
+      "x": 45,
+      "y": 125,
+      "danger_level": 5,
+      "connections": {
+        "chang_an": 80
+      }
+    },
+    {
+      "id": "yinguipai",
+      "name": "阴癸派",
+      "pinyin": "yingui",
+      "description": "魔门第一大派，婠婠所在门派，天魔策传承地。",
+      "location_type": "sect",
+      "country": "dasui",
+      "x": 50,
+      "y": 155,
+      "danger_level": 6,
+      "connections": {
+        "chang_an": 100
+      }
+    },
+    {
+      "id": "xiejizong",
+      "name": "邪极宗",
+      "pinyin": "xieji",
+      "description": "魔门宗派，道心种魔大法传承地，向雨田所在门派。",
+      "location_type": "sect",
+      "country": "dasui",
+      "x": 55,
+      "y": 145,
+      "danger_level": 6,
+      "connections": {
+        "chang_an": 60,
+        "yinguipai": 50
+      }
+    },
+    {
+      "id": "yangongbaoku",
+      "name": "杨公宝库",
+      "pinyin": "baoku",
+      "description": "长安城地下宝藏，鲁妙子设计建造，藏有富可敌国的财宝和邪帝舍利。",
+      "location_type": "dungeon",
+      "country": "dasui",
+      "x": 62,
+      "y": 142,
+      "danger_level": 5,
+      "connections": {
+        "chang_an": 10
+      }
+    },
+    {
+      "id": "wuliangshan",
+      "name": "无量山",
+      "pinyin": "wuliang",
+      "description": "大理境内名山，逍遥派遗址，北冥神功、凌波微步发现于此。",
+      "location_type": "mountain",
+      "country": "dali",
+      "x": 310,
+      "y": 240,
+      "danger_level": 4,
+      "connections": {
+        "dali_city": 100,
+        "tianlongsi": 80
+      }
+    },
+    {
+      "id": "jingangzong",
+      "name": "密宗金刚宗",
+      "pinyin": "jingang",
+      "description": "蒙元境内密宗门派，金轮法王所在，龙象般若功闻名天下。",
+      "location_type": "sect",
+      "country": "mengyuan",
+      "x": 280,
+      "y": 20,
+      "danger_level": 5,
+      "connections": {
+        "dad": 100,
+        "shangjing": 200
+      }
+    },
+    {
+      "id": "xingqing",
+      "name": "兴庆",
+      "pinyin": "xingqing",
+      "description": "西夏国都，西夏一品堂所在地，招揽天下高手。",
+      "location_type": "city",
+      "country": "xixia",
+      "x": 230,
+      "y": 90,
+      "danger_level": 3,
+      "connections": {
+        "lingjiugong": 100,
+        "dad": 200
+      }
+    },
+    {
+      "id": "yipintang",
+      "name": "西夏一品堂",
+      "pinyin": "yipin",
+      "description": "西夏招揽天下高手的组织，赫连铁树为首，四大恶人等曾效力于此。",
+      "location_type": "building",
+      "country": "xixia",
+      "x": 235,
+      "y": 85,
+      "danger_level": 5,
+      "connections": {
+        "xingqing": 20,
+        "lingjiugong": 80
+      }
+    },
+    {
+      "id": "ningmaipai",
+      "name": "宁玛派",
+      "pinyin": "ningma",
+      "description": "吐蕃境内密宗教派，鸠摩智所在，火焰刀等密宗绝学传承地。",
+      "location_type": "sect",
+      "country": "tufan",
+      "x": 260,
+      "y": 210,
+      "danger_level": 4,
+      "connections": {
+        "luoxie": 50,
+        "dali_city": 200
+      }
+    },
+    {
+      "id": "bianfudao",
+      "name": "蝙蝠岛",
+      "pinyin": "bianfu",
+      "description": "原随云创建的神秘岛屿，地下交易场所，贩卖情报、武功秘籍、珍奇物品。",
+      "location_type": "dungeon",
+      "country": "overseas",
+      "x": 470,
+      "y": 180,
+      "danger_level": 7,
+      "connections": {
+        "xiakedao": 150
+      }
+    },
+    {
+      "id": "yihuagong",
+      "name": "移花宫",
+      "pinyin": "yihua",
+      "description": "绣玉谷中神秘宫阙，邀月、怜星所在，移花接玉绝学传承地。",
+      "location_type": "sect",
+      "country": "daming",
+      "x": 375,
+      "y": 185,
+      "danger_level": 8,
+      "connections": {
+        "erengu": 100,
+        "heimuya": 120
+      }
+    },
+    {
+      "id": "shenshuigong",
+      "name": "神水宫",
+      "pinyin": "shenshui",
+      "description": "水域之中的神秘宫阙，水母阴姬所在，易守难攻。",
+      "location_type": "sect",
+      "country": "overseas",
+      "x": 430,
+      "y": 210,
+      "danger_level": 7,
+      "connections": {
+        "yihuagong": 200
+      }
+    },
+    {
+      "id": "dongmingpai",
+      "name": "东溟派",
+      "pinyin": "dongming",
+      "description": "琉球海岛上的门派，擅长铸造兵器，每年十月派船登临大隋海岸贸易。",
+      "location_type": "sect",
+      "country": "overseas",
+      "x": 460,
+      "y": 230,
+      "danger_level": 4,
+      "connections": {
+        "chang_an": 600,
+        "bianfudao": 100
+      }
+    }
+  ]
+}

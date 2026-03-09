@@ -1,0 +1,553 @@
+{
+  "version": "1.0",
+  "description": "扩展敌人配置 - 更多武侠经典敌人",
+  "enemies": [
+    {
+      "id": "black_bear",
+      "name": "黑熊",
+      "type": "beast",
+      "level": 20,
+      "description": "力大无穷的黑熊，一掌可碎巨石",
+      "hp": 300,
+      "mp": 0,
+      "attributes": {
+        "strength": 60,
+        "agility": 30,
+        "constitution": 50
+      },
+      "skills": {
+        "熊掌": 25,
+        "咆哮": 15
+      },
+      "ai_behavior": "aggressive",
+      "spawn_locations": ["wudangshan", "tianshan"],
+      "spawn_time": "day",
+      "respawn_minutes": 20,
+      "loot_table": "bear_loot",
+      "exp_reward": 200,
+      "money_reward": 80
+    },
+    {
+      "id": "poison_spider",
+      "name": "毒蜘蛛",
+      "type": "beast",
+      "level": 12,
+      "description": "剧毒蜘蛛，被咬后需立即解毒",
+      "hp": 80,
+      "mp": 0,
+      "attributes": {
+        "strength": 15,
+        "agility": 40,
+        "constitution": 20
+      },
+      "skills": {
+        "毒液": 20,
+        "网缚": 15
+      },
+      "status_effects": ["poison"],
+      "ai_behavior": "coward",
+      "spawn_locations": ["leigushan", "tianshan"],
+      "spawn_time": "night",
+      "respawn_minutes": 5,
+      "loot_table": "spider_loot",
+      "exp_reward": 80,
+      "money_reward": 15
+    },
+    {
+      "id": "mountain_bandit",
+      "name": "山寨土匪",
+      "type": "bandit",
+      "level": 18,
+      "description": "占山为王的土匪，人数众多",
+      "hp": 200,
+      "mp": 50,
+      "attributes": {
+        "strength": 45,
+        "agility": 35,
+        "constitution": 40,
+        "intelligence": 25
+      },
+      "equipment": {
+        "weapon": "dadao",
+        "armor": "leather_armor"
+      },
+      "skills": {
+        "乱刀砍": 25,
+        "围攻": 20
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["qixiazhen", "songshan"],
+      "spawn_time": "any",
+      "respawn_minutes": 15,
+      "loot_table": "bandit_loot",
+      "exp_reward": 180,
+      "money_reward": 100
+    },
+    {
+      "id": "wudang_traitor",
+      "name": "武当叛徒",
+      "type": "human",
+      "level": 35,
+      "description": "背叛武当的弟子，偷学邪功",
+      "hp": 450,
+      "mp": 300,
+      "attributes": {
+        "strength": 55,
+        "agility": 60,
+        "constitution": 50,
+        "intelligence": 50
+      },
+      "equipment": {
+        "weapon": "qingfengjian",
+        "armor": "cloth_armor"
+      },
+      "skills": {
+        "武当剑法": 40,
+        "邪功": 35
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["wudangshan"],
+      "spawn_time": "night",
+      "respawn_minutes": 30,
+      "loot_table": "traitor_loot",
+      "exp_reward": 400,
+      "money_reward": 200
+    },
+    {
+      "id": "shaolin_renegade",
+      "name": "少林弃徒",
+      "type": "human",
+      "level": 40,
+      "description": "被逐出少林的僧人，心怀怨恨",
+      "hp": 550,
+      "mp": 350,
+      "attributes": {
+        "strength": 70,
+        "agility": 50,
+        "constitution": 65,
+        "intelligence": 45
+      },
+      "skills": {
+        "罗汉拳": 50,
+        "破戒刀法": 45,
+        "金刚伏魔": 40
+      },
+      "ai_behavior": "berserk",
+      "spawn_locations": ["shaolin"],
+      "spawn_time": "any",
+      "respawn_minutes": 45,
+      "loot_table": "renegade_loot",
+      "exp_reward": 550,
+      "money_reward": 300
+    },
+    {
+      "id": "demonic_guard",
+      "name": "魔教护法",
+      "type": "human",
+      "level": 45,
+      "description": "日月神教的护法，武功高强",
+      "hp": 600,
+      "mp": 400,
+      "attributes": {
+        "strength": 70,
+        "agility": 65,
+        "constitution": 65,
+        "intelligence": 60
+      },
+      "equipment": {
+        "weapon": "dadao",
+        "armor": "chain_armor"
+      },
+      "skills": {
+        "魔教刀法": 55,
+        "血刀": 50,
+        "狂化": 40
+      },
+      "ai_behavior": "berserk",
+      "spawn_locations": ["heimuya"],
+      "spawn_time": "any",
+      "respawn_minutes": 30,
+      "loot_table": "demonic_loot",
+      "exp_reward": 700,
+      "money_reward": 400
+    },
+    {
+      "id": "mongol_soldier",
+      "name": "蒙古士兵",
+      "type": "human",
+      "level": 25,
+      "description": "蒙古精锐士兵，骑射双绝",
+      "hp": 350,
+      "mp": 100,
+      "attributes": {
+        "strength": 50,
+        "agility": 55,
+        "constitution": 45,
+        "intelligence": 35
+      },
+      "equipment": {
+        "weapon": "jian",
+        "armor": "leather_armor"
+      },
+      "skills": {
+        "骑射": 40,
+        "弯刀": 35,
+        "冲锋": 30
+      },
+      "ai_behavior": "aggressive",
+      "spawn_locations": ["shangjing", "dad"],
+      "spawn_time": "any",
+      "respawn_minutes": 10,
+      "loot_table": "mongol_loot",
+      "exp_reward": 300,
+      "money_reward": 150
+    },
+    {
+      "id": "mongol_general",
+      "name": "蒙古将军",
+      "type": "boss",
+      "level": 45,
+      "description": "蒙古大军中的猛将，战功赫赫",
+      "hp": 800,
+      "mp": 300,
+      "attributes": {
+        "strength": 80,
+        "agility": 60,
+        "constitution": 70,
+        "intelligence": 50
+      },
+      "equipment": {
+        "weapon": "qingfengjian",
+        "armor": "chain_armor"
+      },
+      "skills": {
+        "蒙古刀法": 60,
+        "战吼": 50,
+        "指挥": 45
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["shangjing"],
+      "spawn_time": "any",
+      "respawn_minutes": 60,
+      "is_boss": true,
+      "loot_table": "general_loot",
+      "exp_reward": 1000,
+      "money_reward": 800
+    },
+    {
+      "id": "tibetan_monk",
+      "name": "密宗僧人",
+      "type": "human",
+      "level": 30,
+      "description": "密宗修行者，内力深厚",
+      "hp": 400,
+      "mp": 400,
+      "attributes": {
+        "strength": 55,
+        "agility": 45,
+        "constitution": 60,
+        "intelligence": 55
+      },
+      "skills": {
+        "大手印": 45,
+        "密宗心法": 40,
+        "念咒": 35
+      },
+      "ai_behavior": "defensive",
+      "spawn_locations": ["luoxie"],
+      "spawn_time": "any",
+      "respawn_minutes": 20,
+      "loot_table": "tibetan_loot",
+      "exp_reward": 350,
+      "money_reward": 200
+    },
+    {
+      "id": "ninja",
+      "name": "东瀛忍者",
+      "type": "human",
+      "level": 38,
+      "description": "来自东瀛的神秘忍者，擅长暗杀",
+      "hp": 320,
+      "mp": 250,
+      "attributes": {
+        "strength": 50,
+        "agility": 80,
+        "constitution": 40,
+        "intelligence": 60
+      },
+      "skills": {
+        "忍术": 50,
+        "暗器": 55,
+        "隐身": 45,
+        "暗杀": 50
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["jingcheng", "random"],
+      "spawn_time": "night",
+      "respawn_minutes": 30,
+      "loot_table": "ninja_loot",
+      "exp_reward": 500,
+      "money_reward": 400
+    },
+    {
+      "id": "zombie",
+      "name": "僵尸",
+      "type": "demon",
+      "level": 35,
+      "description": "古墓中复活的尸体，刀枪不入",
+      "hp": 500,
+      "mp": 100,
+      "attributes": {
+        "strength": 65,
+        "agility": 20,
+        "constitution": 80,
+        "intelligence": 10
+      },
+      "skills": {
+        "尸毒": 40,
+        "撕咬": 35,
+        "不死": 50
+      },
+      "status_effects": ["poison"],
+      "ai_behavior": "aggressive",
+      "spawn_locations": ["dungeon", "gumu"],
+      "spawn_time": "night",
+      "respawn_minutes": 20,
+      "loot_table": "zombie_loot",
+      "exp_reward": 450,
+      "money_reward": 100
+    },
+    {
+      "id": "corpse_demon",
+      "name": "尸魔",
+      "type": "demon",
+      "level": 50,
+      "description": "千年古尸修炼成魔，极其凶残",
+      "hp": 800,
+      "mp": 500,
+      "attributes": {
+        "strength": 85,
+        "agility": 50,
+        "constitution": 90,
+        "intelligence": 60
+      },
+      "skills": {
+        "尸毒": 60,
+        "吸血": 55,
+        "召唤": 50,
+        "尸爆": 45
+      },
+      "status_effects": ["poison", "fear"],
+      "ai_behavior": "berserk",
+      "spawn_locations": ["dungeon"],
+      "spawn_time": "night",
+      "respawn_minutes": 60,
+      "is_boss": true,
+      "loot_table": "demon_loot",
+      "exp_reward": 1200,
+      "money_reward": 600
+    },
+    {
+      "id": "jiumozhi_boss",
+      "name": "鸠摩智",
+      "type": "boss",
+      "level": 60,
+      "description": "吐蕃国师，武功绝顶",
+      "hp": 1200,
+      "mp": 800,
+      "attributes": {
+        "strength": 90,
+        "agility": 85,
+        "constitution": 85,
+        "intelligence": 90
+      },
+      "skills": {
+        "火焰刀": 80,
+        "小无相功": 75,
+        "少林七十二绝技": 70,
+        "密宗心法": 80
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["luoxie"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 3000,
+      "money_reward": 3000
+    },
+    {
+      "id": "dingchunqiu_boss",
+      "name": "丁春秋",
+      "type": "boss",
+      "level": 58,
+      "description": "星宿老仙，化功大法威震江湖",
+      "hp": 1100,
+      "mp": 700,
+      "attributes": {
+        "strength": 85,
+        "agility": 80,
+        "constitution": 85,
+        "intelligence": 85
+      },
+      "skills": {
+        "化功大法": 80,
+        "星宿毒功": 75,
+        "三笑逍遥散": 70
+      },
+      "status_effects": ["poison"],
+      "ai_behavior": "tactical",
+      "spawn_locations": ["xingxiu"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 2800,
+      "money_reward": 2500
+    },
+    {
+      "id": "murongfu_boss",
+      "name": "慕容复",
+      "type": "boss",
+      "level": 55,
+      "description": "南慕容，以彼之道还施彼身",
+      "hp": 1000,
+      "mp": 600,
+      "attributes": {
+        "strength": 85,
+        "agility": 90,
+        "constitution": 80,
+        "intelligence": 85
+      },
+      "skills": {
+        "斗转星移": 75,
+        "参合指": 70,
+        "百家武学": 65
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["suzhou"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 2500,
+      "money_reward": 2000
+    },
+    {
+      "id": "zuolengchan_boss",
+      "name": "左冷禅",
+      "type": "boss",
+      "level": 56,
+      "description": "五岳盟主，寒冰真气独步武林",
+      "hp": 1050,
+      "mp": 650,
+      "attributes": {
+        "strength": 90,
+        "agility": 75,
+        "constitution": 90,
+        "intelligence": 85
+      },
+      "skills": {
+        "寒冰真气": 78,
+        "嵩山剑法": 75,
+        "大嵩阳神掌": 70,
+        "五岳剑法": 65
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["songshan"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 2600,
+      "money_reward": 2200
+    },
+    {
+      "id": "yuelingshan_boss",
+      "name": "岳不群",
+      "type": "boss",
+      "level": 55,
+      "description": "君子剑，实则伪君子",
+      "hp": 980,
+      "mp": 600,
+      "attributes": {
+        "strength": 85,
+        "agility": 85,
+        "constitution": 80,
+        "intelligence": 90
+      },
+      "skills": {
+        "辟邪剑法": 80,
+        "紫霞神功": 75,
+        "华山剑法": 70
+      },
+      "ai_behavior": "tactical",
+      "spawn_locations": ["huashan"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 2500,
+      "money_reward": 2000
+    },
+    {
+      "id": "miejue_boss",
+      "name": "灭绝师太",
+      "type": "boss",
+      "level": 57,
+      "description": "峨眉掌门，倚天剑在手",
+      "hp": 1000,
+      "mp": 700,
+      "attributes": {
+        "strength": 85,
+        "agility": 80,
+        "constitution": 85,
+        "intelligence": 80
+      },
+      "equipment": {
+        "weapon": "yitianjian"
+      },
+      "skills": {
+        "峨眉九阳功": 78,
+        "灭绝双剑": 75,
+        "佛光普照": 70
+      },
+      "ai_behavior": "defensive",
+      "spawn_locations": ["emei"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 2700,
+      "money_reward": 2300
+    },
+    {
+      "id": "jinlunfawang_boss",
+      "name": "金轮法王",
+      "type": "boss",
+      "level": 62,
+      "description": "密宗国师，龙象般若功第十层",
+      "hp": 1300,
+      "mp": 800,
+      "attributes": {
+        "strength": 100,
+        "agility": 85,
+        "constitution": 95,
+        "intelligence": 85
+      },
+      "skills": {
+        "龙象般若功": 85,
+        "密宗大手印": 80,
+        "五轮大转": 75
+      },
+      "ai_behavior": "berserk",
+      "spawn_locations": ["dad"],
+      "spawn_time": "any",
+      "is_unique": true,
+      "respawn_hours": 24,
+      "loot_table": "legendary_loot",
+      "exp_reward": 3500,
+      "money_reward": 3500
+    }
+  ]
+}

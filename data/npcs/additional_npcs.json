@@ -1,0 +1,219 @@
+{
+  "version": "1.0",
+  "description": "额外NPC配置",
+  "npcs": [
+    {
+      "id": "guojing",
+      "name": "郭靖",
+      "title": "北侠",
+      "age": 35,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "丐帮",
+      "position": "帮主",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 95,
+        "agility": 70,
+        "constitution": 90,
+        "intelligence": 60,
+        "charm": 80
+      },
+      "skills": {
+        "降龙十八掌": 100,
+        "九阴真经": 90,
+        "左右互搏": 85,
+        "空明拳": 80
+      },
+      "personality": {
+        "正义": 100,
+        "勇敢": 100,
+        "贪婪": 10,
+        "忠诚": 100,
+        "智慧": 60,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "这位朋友，可需要帮忙？",
+        "topics": ["武功", "侠义", "江湖"]
+      }
+    },
+    {
+      "id": "huangrong",
+      "name": "黄蓉",
+      "title": "女中诸葛",
+      "age": 32,
+      "gender": "女",
+      "country": "大宋",
+      "sect": "桃花岛",
+      "position": "岛主之女",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 50,
+        "agility": 85,
+        "constitution": 60,
+        "intelligence": 100,
+        "charm": 95
+      },
+      "skills": {
+        "打狗棒法": 100,
+        "桃花岛武功": 90,
+        "五行八卦": 100,
+        "厨艺": 100
+      },
+      "personality": {
+        "正义": 85,
+        "勇敢": 75,
+        "贪婪": 30,
+        "忠诚": 90,
+        "智慧": 100,
+        "社交": 95
+      },
+      "dialogue": {
+        "greeting": "这位公子/姑娘，有何贵干？",
+        "topics": ["美食", "奇门遁甲", "桃花岛"]
+      }
+    },
+    {
+      "id": "yangguo",
+      "name": "杨过",
+      "title": "神雕大侠",
+      "age": 28,
+      "gender": "男",
+      "country": "大宋",
+      "sect": "古墓派",
+      "position": "传人",
+      "current_location": "wudangshan",
+      "attributes": {
+        "strength": 90,
+        "agility": 95,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 90
+      },
+      "skills": {
+        "黯然销魂掌": 100,
+        "玄铁剑法": 95,
+        "玉女心经": 90,
+        "九阴真经": 85
+      },
+      "personality": {
+        "正义": 80,
+        "勇敢": 95,
+        "贪婪": 20,
+        "loyal": 100,
+        "智慧": 85,
+        "社交": 75
+      },
+      "dialogue": {
+        "greeting": "...有什么事吗？",
+        "topics": ["神雕", "小龙女", "武功"]
+      }
+    },
+    {
+      "id": "zhangwuji",
+      "name": "张无忌",
+      "title": "明教教主",
+      "age": 25,
+      "gender": "男",
+      "country": "大元",
+      "sect": "明教",
+      "position": "教主",
+      "current_location": "shaolin",
+      "attributes": {
+        "strength": 85,
+        "agility": 80,
+        "constitution": 95,
+        "intelligence": 80,
+        "charm": 85
+      },
+      "skills": {
+        "九阳神功": 100,
+        "乾坤大挪移": 95,
+        "太极拳": 90,
+        "圣火令武功": 85
+      },
+      "personality": {
+        "正义": 90,
+        "勇敢": 80,
+        "贪婪": 15,
+        "loyal": 85,
+        "智慧": 75,
+        "社交": 70
+      },
+      "dialogue": {
+        "greeting": "江湖恩怨，何时能了...",
+        "topics": ["明教", "医术", "太极拳"]
+      }
+    },
+    {
+      "id": "lixunhuan",
+      "name": "李寻欢",
+      "title": "小李飞刀",
+      "age": 40,
+      "gender": "男",
+      "country": "大明",
+      "sect": "",
+      "position": "游侠",
+      "current_location": "qixiazhen",
+      "attributes": {
+        "strength": 60,
+        "agility": 90,
+        "constitution": 70,
+        "intelligence": 95,
+        "charm": 90
+      },
+      "skills": {
+        "小李飞刀": 100,
+        "轻功": 90,
+        "点穴": 85
+      },
+      "personality": {
+        "正义": 85,
+        "勇敢": 85,
+        "贪婪": 10,
+        "loyal": 80,
+        "智慧": 95,
+        "社交": 80
+      },
+      "dialogue": {
+        "greeting": "来，喝一杯？",
+        "topics": ["飞刀", "美酒", "友情"]
+      }
+    },
+    {
+      "id": "shangguan",
+      "name": "上官金虹",
+      "title": "金钱帮帮主",
+      "age": 50,
+      "gender": "男",
+      "country": "大明",
+      "sect": "金钱帮",
+      "position": "帮主",
+      "current_location": "jingcheng",
+      "attributes": {
+        "strength": 90,
+        "agility": 85,
+        "constitution": 85,
+        "intelligence": 85,
+        "charm": 70
+      },
+      "skills": {
+        "龙凤双环": 100,
+        "暗器": 90
+      },
+      "personality": {
+        "正义": 30,
+        "勇敢": 90,
+        "贪婪": 90,
+        "loyal": 40,
+        "智慧": 85,
+        "社交": 60
+      },
+      "dialogue": {
+        "greeting": "有钱能使鬼推磨，你有吗？",
+        "topics": ["金钱", "权力", "武功"]
+      }
+    }
+  ]
+}

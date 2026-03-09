@@ -1,0 +1,11 @@
+# 综武MUD 记忆系统 v2.0 依赖
+# 安装命令: pip install -r requirements-memory.txt
+
+# 向量存储 (必需)
+sqlite-vec>=0.1.0
+
+# 嵌入模型 (推荐)
+sentence-transformers>=2.2.0
+
+# 可选: 使用OpenAI Embedding
+# openai>=1.0.0

@@ -1,0 +1,63 @@
+{
+  "version": "1.0",
+  "description": "UI文本配置",
+  "menus": {
+    "main_menu": {
+      "title": "综武世界 MUD",
+      "subtitle": "开局七侠镇，美酒换秘籍",
+      "options": [
+        {"key": "N", "text": "开始新游戏"},
+        {"key": "L", "text": "加载存档"},
+        {"key": "S", "text": "设置"},
+        {"key": "Q", "text": "退出"}
+      ]
+    },
+    "game_menu": {
+      "title": "游戏菜单",
+      "options": [
+        {"key": "C", "text": "角色信息"},
+        {"key": "I", "text": "物品栏"},
+        {"key": "S", "text": "技能"},
+        {"key": "Q", "text": "任务"},
+        {"key": "M", "text": "地图"},
+        {"key": "O", "text": "系统设置"},
+        {"key": "X", "text": "保存并退出"}
+      ]
+    }
+  },
+  "common": {
+    "confirm": "确定",
+    "cancel": "取消",
+    "back": "返回",
+    "close": "关闭",
+    "yes": "是",
+    "no": "否",
+    "loading": "加载中...",
+    "saving": "保存中...",
+    "success": "成功",
+    "failure": "失败",
+    "error": "错误"
+  },
+  "combat": {
+    "attack": "攻击",
+    "defend": "防御",
+    "skill": "武功",
+    "item": "物品",
+    "escape": "逃跑",
+    "victory": "战斗胜利！",
+    "defeat": "战斗失败...",
+    "exp_gained": "获得经验：{exp}",
+    "money_gained": "获得银两：{money}",
+    "item_dropped": "掉落物品：{item}",
+    "level_up": "等级提升！"
+  },
+  "dialogue": {
+    "talk": "对话",
+    "quest": "任务",
+    "trade": "交易",
+    "gift": "送礼",
+    "goodbye": "告别",
+    "relationship_increased": "与{name}的关系提升了！",
+    "relationship_decreased": "与{name}的关系下降了..."
+  }
+}
